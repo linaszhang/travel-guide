@@ -752,17 +752,22 @@
       {
         "num": 2,
         "id": "v2-revised-2",
-        "title": "赫尔辛基 ✈️ 特罗姆瑟 · 萨米集市、驯鹿竞速与缆车蓝调",
-        "date": "2月7日（周日） · 08:35 抵达，上午自由活动，12:30 前到赛道旁，13:00 开赛",
+        "title": "赫尔辛基 ✈️ 特罗姆瑟 · 雪林、萨米集市、驯鹿竞速与缆车蓝调",
+        "date": "2月7日（周日） · 08:35 抵达，取车后去 Prestvannet 湖与雪林，12:30 前到赛道旁，13:00 开赛",
         "tags": [
           "✈️ 07:35 - 08:35（2h）",
-          "🚗 约 1h 30m"
+          "🚗 约 1h 40m"
         ],
         "photos": [
           {
             "label": "Storgata 冬日街景",
             "src": "../nordic/assets/day-04-2.jpg",
             "source": "https://depuertoenpuerto.com/un-breve-paseo-invernal-por-tromso/"
+          },
+          {
+            "label": "Prestvannet · 湖畔雪林",
+            "src": "https://d2exd72xrrp1s7.cloudfront.net/www/000/1ka/kk/kkxjqhpgoh7w4o2a6rd5mqup5p3wf6as-uhi98432466/0?crop=true&height=576&width=768",
+            "source": "https://www.komoot.com/fr-fr/smarttour/21061205"
           },
           {
             "src": "../nordic-v2/assets/dining/raketten-1.webp",
@@ -806,7 +811,7 @@
           {
             "time": [
               "上午",
-              "08:35 - 10:30"
+              "08:35 - 10:15"
             ],
             "emoji": "🚗",
             "title": "抵达特罗姆瑟 · 早餐与取车",
@@ -816,7 +821,7 @@
                 "links": []
               },
               {
-                "t": "取车后开往市中心的 Fjellet P-hus。停车后步行逛市区、看比赛，观赛后再取车去缆车站。木柴、木炭和引火块等补给可稍后再买。",
+                "t": "预计 10:15 从取车点出发去湖边。若取车延误，缩短拍照时间或直接前往市中心的 Fjellet P-hus。木柴、木炭和引火块可稍后再买。",
                 "links": []
               }
             ],
@@ -833,7 +838,69 @@
           {
             "time": [
               "上午",
-              "10:30 - 12:10"
+              "10:30 - 11:10"
+            ],
+            "emoji": "🌲",
+            "title": "Prestvannet 湖与雪林 · 散步拍照",
+            "body": [
+              {
+                "t": "导航至南岸步道入口附近的 Langnesvegen 10，按现场标志停在 Bymyra 或沿路划定车位。",
+                "links": []
+              },
+              {
+                "t": "沿步道往东南岸走一段，拍完雪林原路返回，不必环湖。走行人区，避开压好的双槽雪道，不上冰面。",
+                "links": []
+              },
+              {
+                "t": "10:50 左右折返，11:10 开车去 Fjellet P-hus，预留 25 分钟进城、停车和步行到集市。",
+                "links": []
+              },
+              {
+                "name": "拍照点",
+                "c": [
+                  {
+                    "t": "东南岸的老桦树、林间小径和覆雪湖面",
+                    "links": []
+                  }
+                ]
+              }
+            ],
+            "navigation": {
+              "locations": [
+                {
+                  "label": "Prestvannet 湖与雪林",
+                  "query": "Langnesvegen 10, 9012 Tromsø, Norway"
+                }
+              ],
+              "parking": [
+                {
+                  "label": "Langnesvegen 10",
+                  "query": "Langnesvegen 10, 9012 Tromsø, Norway"
+                }
+              ],
+              "sources": [
+                "https://www.tromso.kommune.no/tema/tur-og-friluftsliv/ut-pa-tur-i-tromso",
+                "https://ut.no/turforslag/117070/gatur-rundt-prestvannet",
+                "https://www.visittromso.no/top-8-places-explore-foot-skiing-snowshoeing",
+                "https://www.visittromso.no/ski-and-snowshoeing"
+              ],
+              "description": ""
+            },
+            "drives": [
+              {
+                "from": "取车点",
+                "to": "Prestvannet",
+                "duration": "15m",
+                "origin": "Sjølundveien 1, 9016 Tromsø, Norway",
+                "destination": "Langnesvegen 10, 9012 Tromsø, Norway",
+                "label": "🚗 取车点 → Prestvannet · 15m"
+              }
+            ]
+          },
+          {
+            "time": [
+              "上午",
+              "11:35 - 12:10"
             ],
             "emoji": "🛍️",
             "title": "市中心自由活动 · 萨米冬季集市（可选）",
@@ -843,7 +910,7 @@
                 "links": []
               },
               {
-                "t": "建议 11:00–12:10 逛集市，看看萨米传统手工艺品和当地小吃。主办方暂未公布当天开摊时间，若摊位还没开，可先在主街喝咖啡、吃简餐。",
+                "t": "留约 35 分钟看萨米手工艺品、买当地小吃。若摊位还没开，可在主街喝咖啡、吃简餐。",
                 "links": []
               },
               {
@@ -881,12 +948,12 @@
             },
             "drives": [
               {
-                "from": "取车点",
+                "from": "Prestvannet",
                 "to": "Fjellet P-hus",
-                "duration": "20m",
-                "origin": "Sjølundveien 1, 9016 Tromsø, Norway",
+                "duration": "15m",
+                "origin": "Langnesvegen 10, 9012 Tromsø, Norway",
                 "destination": "Fjellet P-hus Tromso",
-                "label": "🚗 取车点 → Fjellet P-hus · 20m"
+                "label": "🚗 Prestvannet → Fjellet P-hus · 15m"
               }
             ]
           },
@@ -2109,6 +2176,10 @@
       {
         "label": "Kvaløysletta",
         "query": "69.684458,18.791863"
+      },
+      {
+        "label": "Langnesvegen 10",
+        "query": "Langnesvegen 10, 9012 Tromsø, Norway"
       }
     ]
   },

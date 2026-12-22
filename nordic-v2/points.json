@@ -1485,6 +1485,35 @@
     "imageReference": false
   },
   {
+    "id": "p-prestvannet",
+    "name": "Prestvannet 湖与雪林",
+    "query": "Langnesvegen 10, 9012 Tromsø, Norway",
+    "coord": [
+      18.93404,
+      69.65541
+    ],
+    "days": [
+      2
+    ],
+    "kind": "nature",
+    "countryId": "norway",
+    "countryName": "挪威",
+    "image": "https://d2exd72xrrp1s7.cloudfront.net/www/000/1ka/kk/kkxjqhpgoh7w4o2a6rd5mqup5p3wf6as-uhi98432466/0?crop=true&height=576&width=768",
+    "imageLabel": "Prestvannet 冬日湖岸 · Komoot",
+    "imageSource": "https://www.komoot.com/fr-fr/smarttour/21061205",
+    "description": "2 月 7 日 10:30–11:10 散步拍照。地图标在南岸步道入口附近，自驾导航至 Langnesvegen 10 附近，按标志停在 Bymyra 或沿路划定车位。沿步道向东南岸走，10:50 左右折返，11:10 前往 Fjellet P-hus。",
+    "rating": null,
+    "searchTerms": [
+      "雪林",
+      "湖畔雪林",
+      "特罗姆瑟",
+      "Langnesvegen 10",
+      "Bymyra",
+      "Prestvatnet",
+      "Tromsøya"
+    ]
+  },
+  {
     "id": "p-sami-market",
     "name": "Stortorget · 萨米冬季集市",
     "query": "69.65135,18.95859",
@@ -1501,7 +1530,7 @@
     "image": "../nordic-v2/assets/dining/raketten-1.webp",
     "imageLabel": "Stortorget 广场旁 · 火箭小亭",
     "imageSource": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
-    "description": "2 月 7 日上午自由活动。集市位于 Stortorget 中心广场，靠近 Raketten 火箭小亭。建议 11:00–12:10 逛集市，实际开摊时间以现场为准。随后步行去 Grønnegata 看驯鹿竞速。",
+    "description": "2 月 7 日 11:35–12:10 逛萨米冬季集市。Stortorget 中心广场靠近 Raketten 火箭小亭，开摊时间以现场为准。12:10 从广场步行去 Tromsø Kulturhus 附近看驯鹿竞速。",
     "rating": null,
     "searchTerms": [
       "萨米集市",
