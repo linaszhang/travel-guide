@@ -88,7 +88,7 @@
     "location": "特罗姆瑟 · 驯鹿营地",
     "duration": "总行程约4h；雪橇25–30分钟",
     "price": 1534.2,
-    "intro": "上午自主滑雪，下午参加已预订的25–30分钟驯鹿雪橇，包含喂食、萨米文化和热餐。",
+    "intro": "2 月 8 日下午乘巴士去驯鹿营地，坐 25–30 分钟雪橇，喂驯鹿、听萨米故事，再吃一顿热餐。",
     "meeting": "2月8日12:40到Prostneset巴士总站集合；13:00出发，总行程约4小时，约17:00返回同一地点。",
     "includes": [
       "短程驯鹿雪橇与喂食体验",
@@ -123,80 +123,42 @@
     "booked": true
   },
   {
-    "id": "independent-ski-rental",
+    "id": "reindeer-racing",
     "country": "norway",
-    "day": 3,
-    "title": "自主越野滑雪 · 雪具租赁",
-    "location": "Tromsøya · Charlottenlund附近压雪道",
-    "duration": "滑雪约1–1.5h；雪具租赁按1天／最长24h",
-    "price": 325.5,
-    "intro": "2月7日下午先取雪具，2月8日天亮后约09:00–10:30自主滑雪，11:00前后归还，再参加下午驯鹿。",
-    "meeting": "2月7日约13:00–13:30取具，2月8日约11:00归还，订单租期不超过24小时。",
+    "day": 2,
+    "title": "挪威驯鹿竞速锦标赛",
+    "location": "特罗姆瑟 · Grønnegata",
+    "duration": "计划观赛约 40 分钟",
+    "price": 175,
+    "intro": "萨米周的压轴比赛在特罗姆瑟市中心举行。驯鹿拉着脚踩雪板的选手沿街冲刺，201 米的赛程有时要靠终点照片才能分出胜负。",
+    "meeting": "2027 年 2 月 7 日（周日），特罗姆瑟当地时间 13:00 开赛。建议 12:30 前到 Grønnegata。车停 Fjellet P-hus，步行至 Tromsø Kulturhus 附近，按现场标识找到观众入口。",
     "includes": [
-      "入门越野雪板、雪鞋和雪杖一套",
-      "单人装备租赁1天，最长24小时"
+      "已购 2 张成人观赛票",
+      "现场观看挪威驯鹿竞速锦标赛（NM i Reinkappkjøring）"
     ],
     "notes": [
-      "租赁1天最长24小时；须提前预订跨日取还时间。",
-      "当前冬季每天10:00–17:00营业，早上滑雪不需要等开门，归还则在营业时间内。",
-      "行李随租车携带。"
+      "两张票的票面时段均为 08:00–22:00。主办方赛程列明 13:00 开赛，未公布结束时间。",
+      "提前把双页电子票存到手机，每人一页。户外观赛记得带保暖手套。",
+      "计划 13:40 左右离场去坐缆车。若想看完比赛，可顺延上山时间。"
     ],
-    "priceNote": "Tromsø Outdoor官网Beginner Cross Country Ski Package当前参考465 NOK／套／天，含雪板、雪鞋和雪杖。按1 NOK≈0.7 RMB折合¥325.5／人，两人¥651。按1天租赁计费，短时使用也不按小时折算；2027年实际报价以预订页为准。",
-    "url": "https://rental.tromsooutdoor.no/en/products/1649/beginner-cross-country-ski-package",
-    "operator": "Tromsø Outdoor",
+    "priceNote": "已购票，250 NOK／人，两张共 500 NOK。按攻略汇率 1 NOK ≈ ¥0.70 估算，约 ¥175／人。",
+    "url": "https://msm.no/en/sami-week/program-samisk-uke/",
+    "operator": "Midnight Sun Marathon",
     "photos": [
       {
-        "src": "../nordic-v2/assets/experiences/ski-9.webp",
-        "label": "越野滑雪 · 林间平缓雪道参考",
-        "source": "https://cdn.prod.website-files.com/629491782628c6ea7bd13b58/66389ecf2a557b6e87bff055_IMG_2327-.jpg"
+        "src": "https://images.citybreak.com/image.aspx?ImageId=3130654&crop=1&height=300",
+        "label": "萨米周 · 驯鹿竞速（MSM）",
+        "source": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing"
       },
       {
-        "src": "../nordic/assets/experiences/cross-country-ski.jpg",
-        "label": "Tromsøya越野滑雪 · 雪道景观参考"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/4ddecac3f94df9e43ef94e58d8bf77466197bd4174b6722146bada55775245bc.png",
-        "label": "越野滑雪 · 雪道入门教学参考",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/19f61ecac2a3e31462b39e54dd9850c4cd322aa1d724c5feb15bcfaa6e88545c.jpeg",
-        "label": "越野滑雪 · 雾凇林间雪道",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/5601ad5cea5d253ece556099b4b376927b7bff68aeb7f391273bcc6272737111.jpeg",
-        "label": "越野滑雪 · 暮色林间滑行",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/f2e8c10ff973e4046149a851937a36339022df1c4b2f647ed4d1551188d8c16c.jpg",
-        "label": "越野滑雪 · 向导讲解场景参考",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/e78726834b520106776daaeaf70b82b54aaf962c5c1761c8aa9e54d33edd2df2.png",
-        "label": "越野滑雪 · 小组练习场景参考",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/27b272c49c904d3c15cd19135a60dc72d54635a5120e3f02caa8d1d79b6f228a.png",
-        "label": "越野滑雪 · 林间下坡滑行",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/501ed716d0464c03813405838aae1f22c1451e64cf56be3221320f10c441143a.png",
-        "label": "越野滑雪 · 雪道合影",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
-      },
-      {
-        "src": "https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cheight=770%2Cdpr=2/tour_img/7a17bf623357ed24016152fd7a902ca11ff611c5afb65abd1537bc2c198dd429.jpg",
-        "label": "越野滑雪 · 雪具与站姿准备",
-        "source": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
+        "src": "https://images.citybreak.com/image.aspx?ImageId=3217919&crop=1&height=300",
+        "label": "驯鹿竞速 · 往届现场（Truls Tiller）",
+        "source": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing"
       }
     ],
-    "imageCredit": "Tromsø Outdoor／GetYourGuide 越野滑雪场景参考（课程照片仅供场景参考，当前安排为自主租具滑雪）",
-    "imageSource": "https://www.getyourguide.com/zh-cn/tromso-l32375/tromso-try-cross-country-skiing-beginner-ski-course-t938931/"
+    "imageCredit": "Visit Tromsø（MSM、Truls Tiller）",
+    "imageSource": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing",
+    "booked": true
   },
   {
     "id": "lofoten-fishing",

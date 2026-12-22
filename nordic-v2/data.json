@@ -227,10 +227,6 @@
         "query": "Ersfjordbotn viewpoint parking Norway"
       },
       {
-        "label": "Tromsø Outdoor",
-        "query": "Tromsø Outdoor Fredrik Langes gate 14 Tromso"
-      },
-      {
         "label": "Fjellet P-hus",
         "query": "Fjellet P-hus Tromso"
       },
@@ -249,14 +245,6 @@
       {
         "label": "EIRA Fjord Stay",
         "query": "Fagernesvegen 220 9027 Ramfjordbotn Norway"
-      },
-      {
-        "label": "Charlottenlund",
-        "query": "Charlottenlund aktivitets og friluftspark Tromso"
-      },
-      {
-        "label": "Charlottenlund停车区",
-        "query": "Charlottenlund aktivitets og friluftspark parking Tromso"
       },
       {
         "label": "Prostneset巴士总站",
@@ -639,10 +627,6 @@
         "query": "Killengreens gate 7 Tromso"
       },
       {
-        "label": "Fredrik Langes gate 14",
-        "query": "Tromsø Outdoor Fredrik Langes gate 14 Tromso"
-      },
-      {
         "label": "Solliveien 12",
         "query": "Fjellheisen Solliveien 12 Tromsdalen"
       },
@@ -768,8 +752,8 @@
       {
         "num": 2,
         "id": "v2-revised-2",
-        "title": "赫尔辛基 ✈️ 特罗姆瑟 · 峡湾自驾与缆车蓝调",
-        "date": "2月7日（周日） · 07:35 - 08:35 直飞抵达，白天看峡湾，15:00前登顶等蓝调",
+        "title": "赫尔辛基 ✈️ 特罗姆瑟 · 鲸岛、驯鹿竞速与缆车蓝调",
+        "date": "2月7日（周日） · 08:35 抵达，12:30 前到 Grønnegata，13:00 驯鹿竞速开赛",
         "tags": [
           "✈️ 07:35 - 08:35（2h）",
           "🚗 2h"
@@ -781,9 +765,9 @@
             "source": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T"
           },
           {
-            "label": "特罗姆瑟 · 港湾",
-            "src": "../nordic/assets/day-04-1.jpg",
-            "source": "https://www.bronwyntownsend.com/blog/3-day-tromso-itinerary"
+            "src": "https://images.citybreak.com/image.aspx?ImageId=3130654&crop=1&height=300",
+            "label": "Grønnegata · 驯鹿竞速（MSM）",
+            "source": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing"
           },
           {
             "label": "Storgata 冬日街景",
@@ -822,13 +806,17 @@
           {
             "time": [
               "上午",
-              "08:35 - 09:30"
+              "08:35 - 10:30"
             ],
             "emoji": "🚗",
-            "title": "机场取车 · 早餐与补给",
+            "title": "抵达特罗姆瑟 · 早餐与取车",
             "body": [
               {
-                "t": "在特罗姆瑟机场取车、验车，确认冬胎与保险\n购买水和简餐，Europris Langnes 购买袋装木柴（Ved）、烧烤木炭（Grillkull）和引火块（Tennbriketter）",
+                "t": "取行李后联系租车门店，确认机场外接驳。先吃早餐、准备水和简餐，10:00 按预约取车，拍照验车并确认冬胎与保险。",
+                "links": []
+              },
+              {
+                "t": "若取车延误或路况不佳，直接进城观赛。木柴、木炭和引火块等补给可稍后再买。",
                 "links": []
               }
             ],
@@ -844,18 +832,18 @@
           },
           {
             "time": [
-              "白天",
-              "09:30 - 13:00"
+              "上午",
+              "10:30 - 11:15"
             ],
             "emoji": "🏔️",
-            "title": "鲸岛 Kvaløya · Ersfjordbotn 峡湾自驾",
+            "title": "鲸岛 Kvaløya · Ersfjordbotn 峡湾短途自驾（可选）",
             "body": [
               {
-                "t": "Tromsø → Kvaløysletta → Ersfjordbotn → Grøtfjord → Tromvik → Ersfjordbotn → Tromsø",
+                "t": "取车顺利的话，经 Kvaløysletta 前往 Ersfjordbotn，在有标示的停车区短停，步行拍摄峡湾尽头的雪峰和倒影。",
                 "links": []
               },
               {
-                "t": "Ersfjordbotn 峡湾：鲸岛最经典的峡湾观景点之一，狭长峡湾深入群山之间，两侧陡峭雪山直抵海面，适合拍摄雪山、海湾与倒影。\nGrøtfjord Beach：被高耸雪山环绕的北极海滩，冬季白雪覆盖海岸，深蓝海水与山体形成鲜明对比，是鲸岛非常值得停留的摄影点。\nTromvik 渔村：位于鲸岛西北海岸的小型渔村，彩色木屋、渔船与开阔海湾构成典型的北挪威海岸风光，适合拍摄渔村生活与海边雪山。\nKvaløysletta：位于特罗姆瑟岛西侧、连接鲸岛的沿海居民区，可眺望海峡与周围雪山，适合作为出城后的顺路观景点。\nKaldfjord 峡湾：沿海岸公路欣赏平静海面与连绵雪山，冬季峡湾两岸覆雪，适合沿途拍摄北挪威的峡湾公路风光。\nStorvatnet 湖：通往 Grøtfjord 的山间湖泊，冬季湖面可能结冰，周围雪山与蜿蜒公路构成安静、开阔的冰雪景观。\nGrøtfjord Viewpoint：从高处俯瞰 Grøtfjord 海滩、海湾与周围雪山，比海滩平视角度更适合拍摄峡湾全景。",
+                "t": "最晚 11:15 返城，给午餐、停车和步行入场留出时间。Grøtfjord 海滩和 Tromvik 渔村留作有整段空闲时的备选。",
                 "links": []
               },
               {
@@ -886,52 +874,45 @@
             },
             "drives": [
               {
-                "label": "🚗 自驾环线 · 3h",
-                "duration": "3h",
-                "url": "https://www.google.com/maps/search/?api=1&query=%E8%87%AA%E9%A9%BE%E7%8E%AF%E7%BA%BF"
+                "from": "取车点",
+                "to": "Ersfjordbotn",
+                "duration": "30m",
+                "origin": "Sjølundveien 1, 9016 Tromsø, Norway",
+                "destination": "Ersfjordbotn Norway",
+                "label": "🚗 取车点 → Ersfjordbotn · 30m"
               }
             ]
           },
           {
             "time": [
-              "下午",
-              "13:00 - 13:40"
+              "中午",
+              "12:30 到场\n13:00 开赛"
             ],
-            "emoji": "🎿",
-            "title": "Tromsø Outdoor 取雪具（可选）",
+            "emoji": "🦌",
+            "title": "萨米周 · 挪威驯鹿竞速锦标赛",
             "body": [
               {
-                "t": "门店在Fredrik Langes gate 14，可将车停在Fjellet P-hus后步行取还雪具。",
+                "t": "观赛地点在特罗姆瑟市中心 Grønnegata。建议当地时间 12:30 前到赛道旁。",
                 "links": []
               },
               {
-                "name": "Background",
-                "c": [
-                  {
-                    "name": "Paragraph",
-                    "c": [
-                      {
-                        "t": "租雪板、雪鞋和雪杖（10:00–17:00）",
-                        "links": []
-                      },
-                      {
-                        "t": "¥325.5/人",
-                        "links": []
-                      },
-                      {
-                        "t": "2.7下午取 → 2.8约11:00还",
-                        "links": []
-                      }
-                    ]
-                  }
-                ]
+                "t": "车停 Fjellet P-hus，步行到 Tromsø Kulturhus 附近，按现场指示进入观众区。两张电子票在同一份 PDF 里，每人一页，提前离线保存。",
+                "links": []
+              },
+              {
+                "t": "驯鹿拉着选手在雪道上冲刺 201 米。计划 13:40 左右离场去坐缆车，赛事结束时间未公布。",
+                "links": []
               }
             ],
             "navigation": {
               "locations": [
                 {
-                  "label": "Tromsø Outdoor",
-                  "query": "Tromsø Outdoor Fredrik Langes gate 14 Tromso"
+                  "label": "Grønnegata",
+                  "query": "Grønnegata, Tromsø, Norway"
+                },
+                {
+                  "label": "Tromsø Kulturhus",
+                  "query": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway"
                 }
               ],
               "parking": [
@@ -940,36 +921,46 @@
                   "query": "Fjellet P-hus Tromso"
                 }
               ],
-              "note": "门店地址Fredrik Langes gate 14；停好车后步行取还装备。",
+              "walking": {
+                "origin": "Fjellet P-hus Tromso",
+                "destination": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway"
+              },
+              "note": "Tromsø Kulturhus 仅作赛道附近的步行定位参考，入口以现场标识为准。",
               "sources": [
-                "https://www.tromsooutdoor.no/no/kontakt",
-                "https://www.visittromso.no/travel/getting-around/parking"
+                "https://msm.no/en/sami-week/program-samisk-uke/",
+                "https://msm.no/en/product/samisk-uke-biletter/",
+                "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing"
               ],
               "description": ""
+            },
+            "infoCard": {
+              "type": "experience",
+              "experienceId": "reindeer-racing",
+              "time": "13:00 开赛 · 已购 2 张",
+              "price": "250 NOK／人",
+              "note": "票面标注 08:00–22:00，正式开赛时间以主办方公布的 13:00 为准。"
             },
             "drives": [
               {
                 "from": "Ersfjordbotn",
-                "to": "Tromsø Outdoor",
+                "to": "Fjellet P-hus",
                 "duration": "35m",
                 "origin": "Ersfjordbotn Norway",
-                "destination": "Tromsø Outdoor Fredrik Langes gate 14 Tromso",
-                "routeDistanceKm": 23.1,
-                "checkedAt": "2026-11-10",
-                "label": "🚗 Ersfjordbotn → Tromsø Outdoor · 35m"
+                "destination": "Fjellet P-hus Tromso",
+                "label": "🚗 Ersfjordbotn → Fjellet P-hus · 35m"
               }
             ]
           },
           {
             "time": [
               "下午",
-              "14:00 - 16:30"
+              "14:15 - 16:30"
             ],
             "emoji": "🚠",
             "title": "Fjellheisen 缆车 · 日落与蓝调",
             "body": [
               {
-                "t": "14:00前到Fjellheisen下站（Solliveien 12），将车停在Solstrandvegen 30临时停车场，步行约5分钟到站；15:00前登顶拍摄蓝调时刻，约16:00下山。",
+                "t": "观赛后步行回停车场取车，开到 Solstrandvegen 30 临时停车场，再步行约 5 分钟到 Fjellheisen 下站（Solliveien 12）。争取 15:00 前登顶拍蓝调，若观赛时间延长或缆车排队，顺延上山时间。",
                 "links": []
               },
               {
@@ -987,7 +978,7 @@
                         "links": []
                       },
                       {
-                        "t": "14:00–16:00",
+                        "t": "14:15–16:30",
                         "links": []
                       }
                     ]
@@ -1025,14 +1016,12 @@
             },
             "drives": [
               {
-                "from": "Tromsø Outdoor",
+                "from": "Fjellet P-hus",
                 "to": "缆车临时停车场",
                 "duration": "15m",
-                "origin": "Tromsø Outdoor Fredrik Langes gate 14 Tromso",
+                "origin": "Fjellet P-hus Tromso",
                 "destination": "Solstrandvegen 30 Tromsdalen Norway",
-                "routeDistanceKm": 11.2,
-                "checkedAt": "2026-11-10",
-                "label": "🚗 Tromsø Outdoor → 缆车临时停车场 · 15m"
+                "label": "🚗 Fjellet P-hus → 缆车临时停车场 · 15m"
               }
             ]
           },
@@ -1093,8 +1082,8 @@
       {
         "num": 3,
         "id": "v2-revised-3",
-        "title": "特罗姆瑟 · 滑雪 → 驯鹿雪橇 → 海港桑拿",
-        "date": "2月8日（周一） · 天亮后滑雪，下午25–30分钟驯鹿雪橇，晚上桑拿",
+        "title": "特罗姆瑟 · 驯鹿雪橇与海港桑拿",
+        "date": "2月8日（周一） · 上午自由活动，12:40 到 Prostneset 集合，13:00 出发前往驯鹿营地",
         "tags": [
           "🚗 1.5h"
         ],
@@ -1105,9 +1094,9 @@
             "source": "https://tromsoarcticreindeer.com/short-reindeer-sledding"
           },
           {
-            "label": "自主越野滑雪 · 雪道参考",
-            "src": "../nordic/assets/experiences/cross-country-ski.jpg",
-            "source": "https://www.tromsooutdoor.no/activities/002-guided-cross-country-ski-trip-beginner-ski-course-tromso-outdoor"
+            "label": "特罗姆瑟 · 港湾",
+            "src": "../nordic/assets/day-04-1.jpg",
+            "source": "https://www.bronwyntownsend.com/blog/3-day-tromso-itinerary"
           },
           {
             "label": "特罗姆瑟 · 海港夜间散步参考",
@@ -1119,49 +1108,39 @@
           {
             "time": [
               "上午",
-              "09:00 - 11:15"
+              "11:15 前"
             ],
-            "emoji": "🎿",
-            "title": "Tromsøbadet · 越野滑雪（可选）",
+            "emoji": "☕",
+            "title": "自由活动 · 进城午餐",
             "body": [
               {
-                "t": "雪具前一天下午取好；Tromsøbadet → Vardentoppen 向北滑行，顺看公园森林雪景。 约 11:00 还装备，再午餐、换衣，提前到驯鹿集合点。",
-                "links": []
-              },
-              {
-                "t": "还装备时停Fjellet P-hus，步行到Tromsø Outdoor。",
+                "t": "上午在民宿休息，建议 11:15 前出发进城。把车停在 Fjellet P-hus，吃份简餐，换好保暖衣物，步行到 Prostneset 巴士总站。",
                 "links": []
               }
             ],
             "navigation": {
               "locations": [
                 {
-                  "label": "Charlottenlund",
-                  "query": "Charlottenlund aktivitets og friluftspark Tromso"
-                },
-                {
-                  "label": "Tromsø Outdoor",
-                  "query": "Tromsø Outdoor Fredrik Langes gate 14 Tromso"
+                  "label": "Prostneset巴士总站",
+                  "query": "Tromsø Havn Prostneset Samuel Arnesens gate 5 Tromso"
                 }
               ],
               "parking": [
-                {
-                  "label": "Charlottenlund停车区",
-                  "query": "Charlottenlund aktivitets og friluftspark parking Tromso"
-                },
                 {
                   "label": "Fjellet P-hus",
                   "query": "Fjellet P-hus Tromso"
                 }
               ],
-              "note": "滑雪后开回租赁店还装备；公园只使用标示停车位。",
               "description": ""
             },
             "drives": [
               {
-                "label": "🚗 EIRA民宿 → Tromsøbadet · 40m",
+                "from": "EIRA民宿",
+                "to": "Fjellet P-hus",
                 "duration": "40m",
-                "url": "https://www.google.com/maps/search/?api=1&query=EIRA%E6%B0%91%E5%AE%BF%20%E2%86%92%20Troms%C3%B8badet"
+                "origin": "Fagernesvegen 220 9027 Ramfjordbotn Norway",
+                "destination": "Fjellet P-hus Tromso",
+                "label": "🚗 EIRA民宿 → Fjellet P-hus · 40m"
               }
             ]
           },
@@ -2040,7 +2019,16 @@
       }
     ],
     "notes": [],
-    "mapAliases": []
+    "mapAliases": [
+      {
+        "label": "Grønnegata",
+        "query": "Grønnegata, Tromsø, Norway"
+      },
+      {
+        "label": "Tromsø Kulturhus",
+        "query": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway"
+      }
+    ]
   },
   {
     "id": "iceland",
@@ -2355,7 +2343,7 @@
                 "duration": "1h",
                 "origin": "Reykjavik Residence Hotel Vatnsstigur 2 Reykjavik Iceland",
                 "destination": "Thingvellir National Park P1 parking Iceland",
-                "routeDistanceKm": 50,
+                "routeDistanceKm": 50.0,
                 "checkedAt": "2026-11-15",
                 "label": "🚗 雷克雅未克公寓酒店 → 辛格维利尔 · 1h"
               }
@@ -2396,7 +2384,7 @@
                 "duration": "1h",
                 "origin": "Thingvellir National Park P1 parking Iceland",
                 "destination": "Geysir parking Iceland",
-                "routeDistanceKm": 60,
+                "routeDistanceKm": 60.0,
                 "checkedAt": "2026-11-11",
                 "label": "🚗 辛格维利尔 → 间歇泉 · 1h，雪天另留余量"
               }
@@ -2437,7 +2425,7 @@
                 "duration": "15m",
                 "origin": "Geysir parking Iceland",
                 "destination": "Gullfoss upper parking Iceland",
-                "routeDistanceKm": 10,
+                "routeDistanceKm": 10.0,
                 "checkedAt": "2026-11-11",
                 "label": "🚗 间歇泉 → 黄金瀑布 · 15m"
               }
@@ -2497,7 +2485,7 @@
                 "duration": "2h",
                 "origin": "Gullfoss upper parking Iceland",
                 "destination": "Seljalandsfoss parking Iceland",
-                "routeDistanceKm": 119,
+                "routeDistanceKm": 119.0,
                 "checkedAt": "2026-11-11",
                 "label": "🚗 黄金瀑布 → 塞里雅兰瀑布 · 2h"
               },
@@ -2593,7 +2581,7 @@
                 "duration": "40m",
                 "origin": "Skogafoss parking Iceland",
                 "destination": "Black Beach Suites Iceland",
-                "routeDistanceKm": 29,
+                "routeDistanceKm": 29.0,
                 "checkedAt": "2026-11-11",
                 "label": "🚗 斯科加瀑布 → Black Beach Suites · 40m"
               }
@@ -2825,7 +2813,7 @@
                 "duration": "20m",
                 "origin": "Hotel Jokulsarlon Glacier Lagoon Hotel Iceland",
                 "destination": "Diamond Beach Parking South Iceland",
-                "routeDistanceKm": 15,
+                "routeDistanceKm": 15.0,
                 "checkedAt": "2026-11-14",
                 "label": "🚗 冰川湖酒店 → 钻石沙滩 · 20m"
               }
@@ -2936,7 +2924,7 @@
                 "duration": "1h",
                 "origin": "Jokulsarlon Main Parking Iceland",
                 "destination": "REY Stays House Hofn Iceland",
-                "routeDistanceKm": 65,
+                "routeDistanceKm": 65.0,
                 "checkedAt": "2026-11-12",
                 "label": "🚗 Jokulsarlon → REY Stays · 1h"
               }

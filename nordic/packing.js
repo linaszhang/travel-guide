@@ -60,7 +60,7 @@
   },
   {
     "id": "activities",
-    "title": "徒步、滑雪与温泉",
+    "title": "徒步、观赛与温泉",
     "items": [
       [
         "daypack",

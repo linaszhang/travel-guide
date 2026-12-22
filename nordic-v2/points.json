@@ -273,7 +273,7 @@
     "image": "../nordic/assets/day-04-0.jpg",
     "imageLabel": "Ersfjordbotn 峡湾",
     "imageSource": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T",
-    "description": "拍照记录车况、确认冬胎与保险，再采购水、零食等公路补给。\n选择一个峡湾村庄和沿途合法停车点，体验海岸雪山。只走 Ersfjordbotn 一线，不在落地日再绕完整个鲸岛与夏日岛。",
+    "description": "2 月 7 日取车后若时间充裕，沿鲸岛公路到 Ersfjordbotn 看峡湾。最晚 11:15 返城，预留停车和步行观赛时间。",
     "rating": null
   },
   {
@@ -1478,29 +1478,28 @@
     "image": "../nordic/assets/experiences/reindeer-sledding.jpg",
     "imageLabel": "驯鹿雪橇 · 短程体验",
     "imageSource": "https://tromsoarcticreindeer.com/short-reindeer-sledding",
-    "description": "2月8日上午自主滑雪、下午25–30分钟驯鹿雪橇。13:00场需重新确认；地图为市区集合或雪道区域参考。",
+    "description": "2 月 8 日 12:40 到 Tromsø Havn Prostneset 一楼巴士总站集合，13:00 出发，约 17:00 返回。雪橇体验约 25–30 分钟。",
     "rating": null,
     "imageReference": false
   },
   {
-    "id": "p-ski",
-    "name": "Tromsø Outdoor · 备选滑雪装备租赁",
-    "query": "Fredrik Langes gate 14 Tromso",
+    "id": "p-reindeer-racing",
+    "name": "Grønnegata · 驯鹿竞速（观赛区附近）",
+    "query": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway",
     "coord": [
-      18.9553,
-      69.6493
+      18.956747,
+      69.651296
     ],
     "days": [
-      2,
-      3
+      2
     ],
-    "kind": "optional",
+    "kind": "sight",
     "countryId": "norway",
     "countryName": "挪威",
-    "image": "../nordic/assets/experiences/cross-country-ski.jpg",
-    "imageLabel": "越野滑雪 · 入门课程（二选一）",
-    "imageSource": "https://www.tromsooutdoor.no/activities/002-guided-cross-country-ski-trip-beginner-ski-course-tromso-outdoor",
-    "description": "2月7日约13:00–13:30取雪具，2月8日约11:00归还，租期控制24小时内。",
+    "image": "https://images.citybreak.com/image.aspx?ImageId=3130654&crop=1&height=300",
+    "imageLabel": "萨米周 · 驯鹿竞速（MSM）",
+    "imageSource": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing",
+    "description": "2 月 7 日（周日）13:00 在特罗姆瑟市中心 Grønnegata 开赛，建议 12:30 前到。图钉标在赛道附近的 Tromsø Kulturhus，观众入口以现场标识为准。自驾先停 Fjellet P-hus。",
     "rating": null,
     "imageReference": false
   },
@@ -1589,27 +1588,6 @@
     "imageCredit": "Laura Stamer / Royal Danish Library"
   },
   {
-    "id": "p-charlottenlund",
-    "name": "Charlottenlund · 备选越野滑雪区域",
-    "query": "Charlottenlund aktivitets og friluftspark Tromso",
-    "coord": [
-      18.95255,
-      69.66508
-    ],
-    "days": [
-      3
-    ],
-    "kind": "optional",
-    "countryId": "norway",
-    "countryName": "挪威",
-    "image": "../nordic/assets/experiences/cross-country-ski.jpg",
-    "imageLabel": "Tromsøya越野滑雪 · 区域景观参考",
-    "imageReference": true,
-    "imageSource": "https://www.tromsooutdoor.no/activities/002-guided-cross-country-ski-trip-beginner-ski-course-tromso-outdoor",
-    "description": "2月8日上午自主滑雪、下午25–30分钟驯鹿雪橇。13:00场需重新确认；地图为市区集合或雪道区域参考。",
-    "rating": null
-  },
-  {
     "id": "p-fjellheisen",
     "name": "Fjellheisen 缆车下站",
     "query": "Fjellheisen Solliveien 12 Tromsdalen Norway",
@@ -1624,7 +1602,7 @@
     "countryId": "norway",
     "countryName": "挪威",
     "rating": null,
-    "description": "2月7日约14:00到下站，目标14:30前后上山、15:00前登顶，等日落与城市亮灯的蓝调；约16:30下山。运营和停车按当日公告确认。"
+    "description": "2 月 7 日观赛后前往缆车下站。争取 15:00 前登顶拍蓝调，约 16:30 下山，视排队和天气调整。"
   },
   {
     "id": "p-pust",

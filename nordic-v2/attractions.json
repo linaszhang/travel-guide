@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-22",
   "items": [
     {
       "id": "central-station",
@@ -509,8 +509,8 @@
         2
       ],
       "summary": "海湾尽头的雪峰与小渔村，适合开场拍峡湾。",
-      "route": "机场取车后的第一站，之后返城取雪具；到有标示的观景停车区后步行，不占私人车道。",
-      "duration": "45–60分钟",
+      "route": "2 月 7 日取车顺利再去。只在标示停车区短停，11:15 前返城，留足时间到 Grønnegata 观赛。",
+      "duration": "短停约 15 分钟",
       "query": "Ersfjordbotn Norway",
       "source": {
         "label": "Visit Tromsø",
@@ -634,7 +634,7 @@
         2
       ],
       "summary": "俯瞰海峡、城市与大桥，日落蓝调是重点。",
-      "route": "接在Tromsø Outdoor之后。下站Solliveien 12目前不可停车；使用Solstrandvegen 30临时停车场，出发前复核调整。",
+      "route": "2 月 7 日观赛后从 Fjellet P-hus 取车。下站 Solliveien 12 目前不可停车，使用 Solstrandvegen 30 临时停车场，出发前复核调整。",
       "duration": "1.5–2.5小时",
       "query": "Fjellheisen Solliveien 12 Tromsdalen",
       "source": {
@@ -902,11 +902,9 @@
       "group": "特罗姆瑟 · 雪地与海港",
       "name": "Charlottenlund 雪地公园",
       "score": 8.0,
-      "days": [
-        3
-      ],
-      "summary": "自主越野滑雪与雪林，适合不想跑远的雪地体验。",
-      "route": "按原行程上午滑雪，之后进城还装备和参加驯鹿团；使用公园标示停车位。",
+      "days": [],
+      "summary": "靠近市区的雪林公园，可沿步道短途散步。",
+      "route": "本次未安排。若临时前往，使用公园标示停车位，遵守步道分区指引。",
       "duration": "1.5–2小时",
       "query": "Charlottenlund aktivitets og friluftspark Tromso",
       "source": {
@@ -915,14 +913,13 @@
       },
       "photos": [
         {
-          "label": "自主越野滑雪 · 雪道参考",
+          "label": "Charlottenlund 周边雪林 · 场景参考",
           "src": "../nordic/assets/experiences/cross-country-ski.jpg",
           "source": "https://www.tromsooutdoor.no/activities/002-guided-cross-country-ski-trip-beginner-ski-course-tromso-outdoor"
         }
       ],
       "description": [
-        "Charlottenlund 属于特罗姆瑟岛上贴近日常生活的户外活动空间，与周边步道和滑雪线路联系紧密。它的吸引力不在纪念性建筑，而在于看到居民如何把雪地运动放进城市生活。",
-        "在较平缓的地形上体验越野滑雪，可以留意树林、雪道与住宅区之间几乎没有刻意分隔的关系。对第一次接触越野滑雪的人来说，这种日常、轻松的场景，也能帮助理解北欧户外文化为何常常从家门口开始。"
+        "Charlottenlund 是特罗姆瑟岛上的户外公园。林间步道紧邻住宅区，冬天可以看到当地居民在家门口进行雪地运动。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/no/topp-8-turer-til-fots-ski-truger"
