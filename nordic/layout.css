@@ -1,4 +1,4 @@
-@font-face{font-family:'Noto Serif SC';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/noto-serif-sc-headings.woff2') format('woff2')}
+@font-face{font-family:'Noto Serif SC';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/noto-serif-sc-headings.woff2?v=2') format('woff2')}
 .mobile-title{display:flex;align-items:center;min-width:0;margin-left:8px;margin-right:auto;font:600 16px/28px var(--serif);color:#26251f}.mobile-title .mobile-brand{font:inherit;white-space:nowrap;margin:0}.home-intro h1{white-space:nowrap}@media(max-width:860px){.home-intro h1{font-size:clamp(25px,6vw,38px)}}
 /* One scroller for the complete table; no frozen columns. */
 .stay-summary{overflow:hidden}
@@ -141,6 +141,51 @@ body.budget-calculation-open{overflow:hidden}
 
 .stay-detail.has-stay-options{border-top-left-radius:0;border-top-right-radius:0}
 
+/* Preserve the whole drive time when the same day also has a flight. */
+.media-day.home-day .overview-meta:has(.flight-text){grid-template-columns:max-content minmax(0,1fr)}
+.media-day.home-day .overview-meta .flight-text{overflow-wrap:break-word;text-wrap:pretty}
+
+/* Wrap room terms as units, without pushing the cancellation date off the card. */
+.budget-stay>.stay-budget-main{overflow-wrap:anywhere;text-wrap:balance}
+.budget-stay>.stay-budget-meta{flex-wrap:wrap;gap:3px 12px}
+.budget-stay>.stay-budget-meta small{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-wrap:pretty}
+.budget-stay .stay-budget-cancellation{margin-left:0;text-align:left}
+@media(max-width:600px){
+ .budget-stay>.stay-budget-meta{display:grid;grid-template-columns:minmax(0,1fr)}
+ .budget-stay>.stay-budget-meta small{font-size:11px}
+}
+.stay-photos-header>div{min-width:0}
+.stay-photos-header h2{white-space:normal;overflow-wrap:anywhere;text-wrap:pretty;max-width:none}
+.experience-thumbnails{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+
+/* A map name or Nordic compound can be wider than the space beside a rating. */
+.attraction-row-title h3,.attraction-detail-title h1,.attraction-neighbours>a,.point-body h2{min-width:0;overflow-wrap:anywhere}
+.attractions-current-stage,.hiking-row .attraction-included{white-space:normal;overflow-wrap:anywhere;text-wrap:balance;line-height:1.5}
+.attractions-current-stage{overflow:visible}
+.hiking-row .attraction-included{min-width:0;max-width:100%}
+
+/* Make captions readable without obscuring narrow 16:9 photos. */
+.detail-photos .photo-strip,.day-lodging>.day-stay-photos{container-type:inline-size}
+@container (max-width:700px){
+ .detail-photos .photo{aspect-ratio:auto;background:transparent;border-radius:0}
+ .detail-photos .photo img{height:auto;border-radius:6px}
+ .detail-photos .photo figcaption{position:static;transform:none;white-space:normal;text-align:center;text-wrap:balance;overflow-wrap:anywhere;font-size:10px;line-height:1.5;padding:5px 0 0;background:none;color:#68635c}
+}
+
+@container (max-width:340px){
+ .day-stay-photos figure{border-radius:0}
+ .day-stay-photos img{border-radius:6px}
+ .day-stay-photos figcaption{position:static;padding:4px 0 0;background:none;color:#57645b;white-space:normal;text-wrap:balance;line-height:1.5}
+}
+
+/* Fit all four country labels beside the three desktop shortcuts. */
+@media(min-width:861px){
+ .sidebar .side-switch{gap:4px}
+ .sidebar .side-switch #side-tabs{flex:1;min-width:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .sidebar .side-switch #side-tabs button{min-width:0;padding-inline:2px}
+ .sidebar .side-guide-card{padding-inline:4px}
+}
+
 /* 旅行备忘录 */
 .memo-entry,.memo-page{--memo-green:#345f50;--memo-muted:#746e65;--memo-tint:#e9f1ec}
 .memo-icon{flex:none;width:18px;height:18px;stroke-width:1.75}
@@ -151,7 +196,7 @@ body.budget-calculation-open{overflow:hidden}
 .memo-topics{margin-left:auto;color:var(--memo-muted);font-size:13px}
 .memo-entry>.memo-icon{color:var(--memo-green);width:17px;height:17px}
 .memo-page{max-width:940px}
-.memo-heading,.memo-foot,.memo-list-heading,.memo-group>header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.memo-heading,.memo-foot,.memo-list-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .memo-heading{padding-top:var(--page-heading-top);margin-bottom:14px}
 .memo-heading h1{font:600 var(--page-title-size)/var(--page-title-leading) var(--serif)}
 .memo-heading a,.memo-foot a{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:500;color:var(--memo-green);padding:8px 0}
@@ -165,11 +210,12 @@ body.budget-calculation-open{overflow:hidden}
 .memo-actions a,.memo-links a{display:inline-flex;align-items:center;gap:4px;font-weight:500}
 .memo-actions a{background:#e0ebe4;color:#244f40;min-height:38px;font-size:13px;padding:6px 13px;border-radius:9px}
 .memo-group{background:var(--paper);border-radius:18px;overflow:hidden;margin-bottom:22px;--memo-pad:26px}
-.memo-group>header{padding:19px var(--memo-pad) 17px;background:color-mix(in srgb,var(--memo-color) 10%,white);color:var(--memo-color)}
-.memo-group>header span{font-size:12px;font-weight:600;letter-spacing:.04em}
-.memo-group h2{font:600 21px/1.4 var(--serif);margin-top:2px}
+.memo-group>header{display:grid;align-items:baseline;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:19px var(--memo-pad) 17px;background:color-mix(in srgb,var(--memo-color) 10%,white);color:var(--memo-color)}
+.memo-group>header>div{display:contents}
+.memo-group>header span{grid-area:1/1;line-height:1.5;font-size:12px;font-weight:600;letter-spacing:.04em}
+.memo-group h2{grid-column:1/-1;grid-row:2;min-width:0;margin:0;font:600 21px/1.45 var(--serif);text-wrap:balance}
 .memo-group>header small,.memo-stop>small,.memo-list-heading small,.memo-foot{font-size:12px;font-variant-numeric:tabular-nums}
-.memo-group>header small{white-space:nowrap}
+.memo-group>header small{grid-area:1/2;line-height:1.5;white-space:nowrap}
 .memo-body{padding:0 var(--memo-pad)}
 .memo-note,.memo-stops,.memo-tail{padding:19px 0}
 .memo-body>*+*{border-top:1px solid var(--line)}
