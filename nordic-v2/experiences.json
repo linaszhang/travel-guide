@@ -131,7 +131,7 @@
     "duration": "计划观赛约 40 分钟",
     "price": 175,
     "intro": "萨米周的压轴比赛在特罗姆瑟市中心举行。驯鹿拉着脚踩雪板的选手沿街冲刺，201 米的赛程有时要靠终点照片才能分出胜负。",
-    "meeting": "2027 年 2 月 7 日（周日），特罗姆瑟当地时间 13:00 开赛。建议 12:30 前到 Grønnegata。车停 Fjellet P-hus，步行至 Tromsø Kulturhus 附近，按现场标识找到观众入口。",
+    "meeting": "2027 年 2 月 7 日（周日）特罗姆瑟当地时间 13:00 在 Grønnegata 开赛。车停 Fjellet P-hus，逛完 Stortorget 广场的萨米集市，建议 12:30 前步行到赛道旁。地图定位到附近的售票点 Tromsø Kulturhus（Erling Bangsunds plass 1, 9008 Tromsø），观众入口以现场标识为准。",
     "includes": [
       "已购 2 张成人观赛票",
       "现场观看挪威驯鹿竞速锦标赛（NM i Reinkappkjøring）"
@@ -158,7 +158,8 @@
     ],
     "imageCredit": "Visit Tromsø（MSM、Truls Tiller）",
     "imageSource": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing",
-    "booked": true
+    "booked": true,
+    "mapPointId": "p-reindeer-racing"
   },
   {
     "id": "lofoten-fishing",

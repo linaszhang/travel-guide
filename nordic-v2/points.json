@@ -251,18 +251,18 @@
     "countryName": "挪威",
     "countryId": "norway",
     "imageReference": true,
-    "image": "../nordic/assets/day-04-0.jpg",
-    "imageLabel": "Ersfjordbotn 峡湾",
-    "imageSource": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T",
+    "image": "../nordic/assets/day-04-2.jpg",
+    "imageLabel": "Storgata 冬日街景",
+    "imageSource": "https://depuertoenpuerto.com/un-breve-paseo-invernal-por-tromso/",
     "rating": null
   },
   {
     "query": "Ersfjordbotn Norway",
     "name": "Ersfjordbotn 峡湾",
     "days": [
-      2
+      3
     ],
-    "kind": "optional",
+    "kind": "nature",
     "coord": [
       18.6208344,
       69.6944118
@@ -273,7 +273,7 @@
     "image": "../nordic/assets/day-04-0.jpg",
     "imageLabel": "Ersfjordbotn 峡湾",
     "imageSource": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T",
-    "description": "2 月 7 日取车后若时间充裕，沿鲸岛公路到 Ersfjordbotn 看峡湾。最晚 11:15 返城，预留停车和步行观赛时间。",
+    "description": "2 月 8 日 09:00 从 EIRA 出发，预计 10:10 到 Ersfjordbotn。沿海湾散步拍照，10:55 左右原路返程，最晚 11:00 离开。12:40 在 Prostneset 集合。",
     "rating": null
   },
   {
@@ -332,9 +332,9 @@
     "countryName": "挪威",
     "countryId": "norway",
     "imageReference": true,
-    "image": "../nordic/assets/day-04-0.jpg",
-    "imageLabel": "Ersfjordbotn 峡湾",
-    "imageSource": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T",
+    "image": "../nordic/assets/day-04-1.jpg",
+    "imageLabel": "特罗姆瑟 · 港湾",
+    "imageSource": "https://www.bronwyntownsend.com/blog/3-day-tromso-itinerary",
     "rating": null
   },
   {
@@ -357,9 +357,11 @@
     "rating": null
   },
   {
-    "query": "Kvaløya Tromsø Norway",
-    "name": "Kvaløya 鲸岛",
-    "days": [],
+    "query": "69.684458,18.791863",
+    "name": "Kvaløya 鲸岛（途经 Kvaløysletta）",
+    "days": [
+      3
+    ],
     "kind": "nature",
     "coord": [
       18.791863,
@@ -371,7 +373,7 @@
     "image": "../nordic/assets/day-06-0.jpg",
     "imageLabel": "Kvaløya · 雪鞋山海景观",
     "imageSource": "https://www.visitnorway.com/listings/private-snowshoe-trip/270294/",
-    "description": "拍照记录车况、确认冬胎与保险，再采购水、零食等公路补给。\n选择一个峡湾村庄和沿途合法停车点，体验海岸雪山。只走 Ersfjordbotn 一线，不在落地日再绕完整个鲸岛与夏日岛。",
+    "description": "2 月 8 日从 EIRA 出发，经 Kvaløysletta 前往 Ersfjordbotn，沿途看海峡和雪山。",
     "rating": null
   },
   {
@@ -1483,9 +1485,40 @@
     "imageReference": false
   },
   {
+    "id": "p-sami-market",
+    "name": "Stortorget · 萨米冬季集市",
+    "query": "69.65135,18.95859",
+    "coord": [
+      18.95859,
+      69.65135
+    ],
+    "days": [
+      2
+    ],
+    "kind": "shopping",
+    "countryId": "norway",
+    "countryName": "挪威",
+    "image": "../nordic-v2/assets/dining/raketten-1.webp",
+    "imageLabel": "Stortorget 广场旁 · 火箭小亭",
+    "imageSource": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
+    "description": "2 月 7 日上午自由活动。集市位于 Stortorget 中心广场，靠近 Raketten 火箭小亭。建议 11:00–12:10 逛集市，实际开摊时间以现场为准。随后步行去 Grønnegata 看驯鹿竞速。",
+    "rating": null,
+    "searchTerms": [
+      "萨米集市",
+      "萨米市集",
+      "萨米冬季市集",
+      "Samisk vintermarked",
+      "Sámi Winter Market",
+      "特罗姆瑟中心广场",
+      "Tromsø",
+      "Raketten",
+      "火箭小亭"
+    ]
+  },
+  {
     "id": "p-reindeer-racing",
-    "name": "Grønnegata · 驯鹿竞速（观赛区附近）",
-    "query": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway",
+    "name": "Grønnegata · 驯鹿竞速（Tromsø Kulturhus 附近）",
+    "query": "69.651296,18.956747",
     "coord": [
       18.956747,
       69.651296
@@ -1499,9 +1532,17 @@
     "image": "https://images.citybreak.com/image.aspx?ImageId=3130654&crop=1&height=300",
     "imageLabel": "萨米周 · 驯鹿竞速（MSM）",
     "imageSource": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing",
-    "description": "2 月 7 日（周日）13:00 在特罗姆瑟市中心 Grønnegata 开赛，建议 12:30 前到。图钉标在赛道附近的 Tromsø Kulturhus，观众入口以现场标识为准。自驾先停 Fjellet P-hus。",
+    "description": "2 月 7 日 13:00 在 Grønnegata 开赛。地图定位到附近的售票点 Tromsø Kulturhus（Erling Bangsunds plass 1, 9008 Tromsø）。建议 12:30 前到达，观众入口以现场指示为准。",
     "rating": null,
-    "imageReference": false
+    "imageReference": false,
+    "placeId": "ChIJU0cmHlPExEURDsVqATrZGRA",
+    "searchTerms": [
+      "特罗姆瑟文化中心",
+      "Kulturhuset Tromsø",
+      "Tromsø Cultural Center",
+      "Erling Bangsunds plass 1, 9008 Tromsø",
+      "驯鹿竞赛"
+    ]
   },
   {
     "id": "p-frama",

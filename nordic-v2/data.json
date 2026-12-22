@@ -752,27 +752,27 @@
       {
         "num": 2,
         "id": "v2-revised-2",
-        "title": "赫尔辛基 ✈️ 特罗姆瑟 · 鲸岛、驯鹿竞速与缆车蓝调",
-        "date": "2月7日（周日） · 08:35 抵达，12:30 前到 Grønnegata，13:00 驯鹿竞速开赛",
+        "title": "赫尔辛基 ✈️ 特罗姆瑟 · 萨米集市、驯鹿竞速与缆车蓝调",
+        "date": "2月7日（周日） · 08:35 抵达，上午自由活动，12:30 前到赛道旁，13:00 开赛",
         "tags": [
           "✈️ 07:35 - 08:35（2h）",
-          "🚗 2h"
+          "🚗 约 1h 30m"
         ],
         "photos": [
           {
-            "label": "Ersfjordbotn 峡湾",
-            "src": "../nordic/assets/day-04-0.jpg",
-            "source": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T"
+            "label": "Storgata 冬日街景",
+            "src": "../nordic/assets/day-04-2.jpg",
+            "source": "https://depuertoenpuerto.com/un-breve-paseo-invernal-por-tromso/"
+          },
+          {
+            "src": "../nordic-v2/assets/dining/raketten-1.webp",
+            "label": "Stortorget 广场旁 · 火箭小亭",
+            "source": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c"
           },
           {
             "src": "https://images.citybreak.com/image.aspx?ImageId=3130654&crop=1&height=300",
             "label": "Grønnegata · 驯鹿竞速（MSM）",
             "source": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing"
-          },
-          {
-            "label": "Storgata 冬日街景",
-            "src": "../nordic/assets/day-04-2.jpg",
-            "source": "https://depuertoenpuerto.com/un-breve-paseo-invernal-por-tromso/"
           }
         ],
         "activities": [
@@ -816,7 +816,7 @@
                 "links": []
               },
               {
-                "t": "若取车延误或路况不佳，直接进城观赛。木柴、木炭和引火块等补给可稍后再买。",
+                "t": "取车后开往市中心的 Fjellet P-hus。停车后步行逛市区、看比赛，观赛后再取车去缆车站。木柴、木炭和引火块等补给可稍后再买。",
                 "links": []
               }
             ],
@@ -833,53 +833,60 @@
           {
             "time": [
               "上午",
-              "10:30 - 11:15"
+              "10:30 - 12:10"
             ],
-            "emoji": "🏔️",
-            "title": "鲸岛 Kvaløya · Ersfjordbotn 峡湾短途自驾（可选）",
+            "emoji": "🛍️",
+            "title": "市中心自由活动 · 萨米冬季集市（可选）",
             "body": [
               {
-                "t": "取车顺利的话，经 Kvaløysletta 前往 Ersfjordbotn，在有标示的停车区短停，步行拍摄峡湾尽头的雪峰和倒影。",
+                "t": "集市在 Stortorget 中心广场（9008 Tromsø），靠近 Storgata 主街的 Raketten 火箭小亭。点击广场名可直接打开地图。",
                 "links": []
               },
               {
-                "t": "最晚 11:15 返城，给午餐、停车和步行入场留出时间。Grøtfjord 海滩和 Tromvik 渔村留作有整段空闲时的备选。",
+                "t": "建议 11:00–12:10 逛集市，看看萨米传统手工艺品和当地小吃。主办方暂未公布当天开摊时间，若摊位还没开，可先在主街喝咖啡、吃简餐。",
                 "links": []
               },
               {
-                "name": "拍照点",
-                "c": [
-                  {
-                    "t": "峡湾尽头雪峰与海面层次",
-                    "links": []
-                  }
-                ]
+                "t": "12:10 左右从广场步行前往 Tromsø Kulturhus 附近，给找入口和选观赛位置留出时间。",
+                "links": []
               }
             ],
             "navigation": {
               "locations": [
                 {
-                  "label": "Ersfjordbotn",
-                  "query": "Ersfjordbotn Norway"
+                  "label": "Stortorget",
+                  "query": "69.65135,18.95859"
+                },
+                {
+                  "label": "Raketten",
+                  "query": "69.6514011,18.9576555"
                 }
               ],
               "parking": [
                 {
-                  "label": "Ersfjordbotn观景停车区",
-                  "query": "Ersfjordbotn viewpoint parking Norway"
+                  "label": "Fjellet P-hus",
+                  "query": "Fjellet P-hus Tromso"
                 }
               ],
-              "note": "到村口有标示的停车区后步行看峡湾；导航结果与现场标牌核对，勿停私人车道。",
+              "walking": {
+                "origin": "Fjellet P-hus Tromso",
+                "destination": "69.65135,18.95859",
+                "label": "停车场 → 萨米集市"
+              },
+              "sources": [
+                "https://msm.no/samisk-uke/samisk-vintermarked/",
+                "https://www.visittromso.no/no/stortorget"
+              ],
               "description": ""
             },
             "drives": [
               {
                 "from": "取车点",
-                "to": "Ersfjordbotn",
-                "duration": "30m",
+                "to": "Fjellet P-hus",
+                "duration": "20m",
                 "origin": "Sjølundveien 1, 9016 Tromsø, Norway",
-                "destination": "Ersfjordbotn Norway",
-                "label": "🚗 取车点 → Ersfjordbotn · 30m"
+                "destination": "Fjellet P-hus Tromso",
+                "label": "🚗 取车点 → Fjellet P-hus · 20m"
               }
             ]
           },
@@ -892,15 +899,15 @@
             "title": "萨米周 · 挪威驯鹿竞速锦标赛",
             "body": [
               {
-                "t": "观赛地点在特罗姆瑟市中心 Grønnegata。建议当地时间 12:30 前到赛道旁。",
+                "t": "比赛在特罗姆瑟市中心的 Grønnegata 举行。建议 12:30 前到达，13:00 正式开赛。",
                 "links": []
               },
               {
-                "t": "车停 Fjellet P-hus，步行到 Tromsø Kulturhus 附近，按现场指示进入观众区。两张电子票在同一份 PDF 里，每人一页，提前离线保存。",
+                "t": "步行导航到 Tromsø Kulturhus（特罗姆瑟文化中心），地址为 Erling Bangsunds plass 1, 9008 Tromsø。这里是现场售票点，观众入口按现场指示找。",
                 "links": []
               },
               {
-                "t": "驯鹿拉着选手在雪道上冲刺 201 米。计划 13:40 左右离场去坐缆车，赛事结束时间未公布。",
+                "t": "两张电子票在同一份 PDF 里，每人一页。比赛为 201 米冲刺，计划 13:40 左右离场去坐缆车，赛事结束时间未公布。",
                 "links": []
               }
             ],
@@ -908,11 +915,11 @@
               "locations": [
                 {
                   "label": "Grønnegata",
-                  "query": "Grønnegata, Tromsø, Norway"
+                  "query": "69.651296,18.956747"
                 },
                 {
                   "label": "Tromsø Kulturhus",
-                  "query": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway"
+                  "query": "69.651296,18.956747"
                 }
               ],
               "parking": [
@@ -922,14 +929,17 @@
                 }
               ],
               "walking": {
-                "origin": "Fjellet P-hus Tromso",
-                "destination": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway"
+                "origin": "69.65135,18.95859",
+                "destination": "69.651296,18.956747",
+                "label": "萨米集市 → 赛道附近的文化中心"
               },
               "note": "Tromsø Kulturhus 仅作赛道附近的步行定位参考，入口以现场标识为准。",
               "sources": [
                 "https://msm.no/en/sami-week/program-samisk-uke/",
                 "https://msm.no/en/product/samisk-uke-biletter/",
-                "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing"
+                "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing",
+                "https://msm.no/samisk-uke/praktisk-info-samisk-uke/",
+                "https://kulturhuset.tr.no/om-huset/"
               ],
               "description": ""
             },
@@ -939,17 +949,7 @@
               "time": "13:00 开赛 · 已购 2 张",
               "price": "250 NOK／人",
               "note": "票面标注 08:00–22:00，正式开赛时间以主办方公布的 13:00 为准。"
-            },
-            "drives": [
-              {
-                "from": "Ersfjordbotn",
-                "to": "Fjellet P-hus",
-                "duration": "35m",
-                "origin": "Ersfjordbotn Norway",
-                "destination": "Fjellet P-hus Tromso",
-                "label": "🚗 Ersfjordbotn → Fjellet P-hus · 35m"
-              }
-            ]
+            }
           },
           {
             "time": [
@@ -1082,21 +1082,21 @@
       {
         "num": 3,
         "id": "v2-revised-3",
-        "title": "特罗姆瑟 · 驯鹿雪橇与海港桑拿",
-        "date": "2月8日（周一） · 上午自由活动，12:40 到 Prostneset 集合，13:00 出发前往驯鹿营地",
+        "title": "特罗姆瑟 · 鲸岛自驾、驯鹿雪橇与海港桑拿",
+        "date": "2月8日（周一） · 09:00 出发去鲸岛，12:40 到 Prostneset 集合，13:00 前往驯鹿营地",
         "tags": [
-          "🚗 1.5h"
+          "🚗 约 2h 40m"
         ],
         "photos": [
+          {
+            "label": "Ersfjordbotn 峡湾",
+            "src": "../nordic/assets/day-04-0.jpg",
+            "source": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T"
+          },
           {
             "label": "驯鹿雪橇 · 25–30分钟选项",
             "src": "../nordic/assets/experiences/reindeer-sledding.jpg",
             "source": "https://tromsoarcticreindeer.com/short-reindeer-sledding"
-          },
-          {
-            "label": "特罗姆瑟 · 港湾",
-            "src": "../nordic/assets/day-04-1.jpg",
-            "source": "https://www.bronwyntownsend.com/blog/3-day-tromso-itinerary"
           },
           {
             "label": "特罗姆瑟 · 海港夜间散步参考",
@@ -1108,13 +1108,66 @@
           {
             "time": [
               "上午",
-              "11:15 前"
+              "09:00 - 10:55"
             ],
-            "emoji": "☕",
-            "title": "自由活动 · 进城午餐",
+            "emoji": "🏔️",
+            "title": "鲸岛 Kvaløya · Ersfjordbotn 峡湾短途自驾",
             "body": [
               {
-                "t": "上午在民宿休息，建议 11:15 前出发进城。把车停在 Fjellet P-hus，吃份简餐，换好保暖衣物，步行到 Prostneset 巴士总站。",
+                "t": "09:00 从 EIRA Fjord Stay 出发，经 Kvaløysletta 前往 Ersfjordbotn。预计 10:10 左右到达，在有标示的停车区停车，步行到海湾看雪峰和倒影。",
+                "links": []
+              },
+              {
+                "t": "预留约 40 分钟拍照。10:55 左右返城，最晚 11:00 离开。若遇风雪或堵车，缩短停留时间，优先保证 12:40 的驯鹿团集合。",
+                "links": []
+              },
+              {
+                "name": "拍照点",
+                "c": [
+                  {
+                    "t": "峡湾尽头雪峰与海面层次",
+                    "links": []
+                  }
+                ]
+              }
+            ],
+            "navigation": {
+              "locations": [
+                {
+                  "label": "Ersfjordbotn",
+                  "query": "Ersfjordbotn Norway"
+                }
+              ],
+              "parking": [
+                {
+                  "label": "Ersfjordbotn观景停车区",
+                  "query": "Ersfjordbotn viewpoint parking Norway"
+                }
+              ],
+              "note": "到村口有标示的停车区后步行看峡湾；导航结果与现场标牌核对，勿停私人车道。",
+              "description": ""
+            },
+            "drives": [
+              {
+                "from": "EIRA民宿",
+                "to": "Ersfjordbotn",
+                "duration": "1h 10m",
+                "origin": "Fagernesvegen 220 9027 Ramfjordbotn Norway",
+                "destination": "Ersfjordbotn Norway",
+                "label": "🚗 EIRA民宿 → Ersfjordbotn · 1h 10m"
+              }
+            ]
+          },
+          {
+            "time": [
+              "中午",
+              "10:55 - 12:40"
+            ],
+            "emoji": "☕",
+            "title": "返城 · 简餐与驯鹿团集合",
+            "body": [
+              {
+                "t": "从峡湾原路返城，预计 11:40 左右到 Fjellet P-hus。停车后步行到 Prostneset 一楼巴士总站，争取 12:15 前到。留时间吃简餐、换好保暖衣物，12:40 到巴士旁集合。",
                 "links": []
               }
             ],
@@ -1131,16 +1184,21 @@
                   "query": "Fjellet P-hus Tromso"
                 }
               ],
-              "description": ""
+              "description": "",
+              "walking": {
+                "origin": "Fjellet P-hus Tromso",
+                "destination": "Tromsø Havn Prostneset Samuel Arnesens gate 5 Tromso",
+                "label": "停车场 → Prostneset 巴士总站"
+              }
             },
             "drives": [
               {
-                "from": "EIRA民宿",
+                "from": "Ersfjordbotn",
                 "to": "Fjellet P-hus",
-                "duration": "40m",
-                "origin": "Fagernesvegen 220 9027 Ramfjordbotn Norway",
+                "duration": "45m",
+                "origin": "Ersfjordbotn Norway",
                 "destination": "Fjellet P-hus Tromso",
-                "label": "🚗 EIRA民宿 → Fjellet P-hus · 40m"
+                "label": "🚗 Ersfjordbotn → Fjellet P-hus · 45m"
               }
             ]
           },
@@ -1166,10 +1224,6 @@
               },
               {
                 "t": "随身准备：保暖衣物、手套、帽子和冬靴。",
-                "links": []
-              },
-              {
-                "t": "将车停在Fjellet P-hus后，步行到Prostneset巴士总站候车，营地段乘运营方巴士。",
                 "links": []
               },
               {
@@ -2022,11 +2076,39 @@
     "mapAliases": [
       {
         "label": "Grønnegata",
-        "query": "Grønnegata, Tromsø, Norway"
+        "query": "69.651296,18.956747"
       },
       {
         "label": "Tromsø Kulturhus",
-        "query": "Tromsø Kulturhus, Erling Bangsunds plass 1, Tromsø, Norway"
+        "query": "69.651296,18.956747"
+      },
+      {
+        "label": "Erling Bangsunds plass 1, 9008 Tromsø",
+        "query": "69.651296,18.956747"
+      },
+      {
+        "label": "Stortorget",
+        "query": "69.65135,18.95859"
+      },
+      {
+        "label": "Raketten",
+        "query": "69.6514011,18.9576555"
+      },
+      {
+        "label": "萨米冬季集市",
+        "query": "69.65135,18.95859"
+      },
+      {
+        "label": "萨米集市",
+        "query": "69.65135,18.95859"
+      },
+      {
+        "label": "驯鹿竞速",
+        "query": "69.651296,18.956747"
+      },
+      {
+        "label": "Kvaløysletta",
+        "query": "69.684458,18.791863"
       }
     ]
   },
