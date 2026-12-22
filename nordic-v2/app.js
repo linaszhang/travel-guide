@@ -56,7 +56,7 @@ function mapMarkup(id,title,pts){return `<div class="map-block"><div class="map-
 function getPoints(type,id){if(type==='home')return coreCities();if(type==='country'){const c=countryById(id);return points.filter(p=>p.coord&&p.countryId===c.id&&p.days.some(n=>c.days.some(d=>d.num===n)));}const excluded={9:['p0','p20'],14:['p51']};const ordered=countryDayStops[Number(id)]||[];return points.filter(p=>p.coord&&p.days.includes(Number(id))&&!(excluded[Number(id)]||[]).includes(p.id)).sort((a,b)=>{const ai=ordered.indexOf(a.id),bi=ordered.indexOf(b.id);return (ai<0?999:ai)-(bi<0?999:bi);});}
 function staySummaryTable(){const rows=[["2.6", "浦东✈️赫尔辛基", "约11h15m", ["2.6 上海 08:40 → 赫尔辛基 12:55 · 直飞 ¥6,141"]], ["2.7", "赫尔辛基✈️特罗姆瑟", "2h", ["2.7 赫尔辛基 07:35 → 特罗姆瑟 08:35 · 直飞 ¥2,265"]], ["2.7–2.14", "挪威北部", "—", []], ["2.14–2.19", "冰岛南岸", "7h30m（含转机）", ["2.14 特罗姆瑟 07:50 → 雷克雅未克 14:20 / 卑尔根中转2h50m · ¥1,487"]], ["2.19–2.20", "哥本哈根", "直飞3h15m", ["2.19 雷克雅未克 07:30 → 哥本哈根 11:45 · 直飞 ¥1,692"]], ["2.20–2.21", "哥本哈根✈️上海", "10h30m", ["2.20 哥本哈根 20:00 → 上海 次日13:30 · 直飞 ¥4,376"]]];return `<section class="stay-summary" aria-label="日期、地点与飞行时长"><div class="stay-table-scroll" role="region" aria-label="横向滚动完整行程表格" tabindex="0"><table><thead><tr><th scope="col">日期</th><th scope="col">地点</th><th scope="col"><span class="stay-flight-heading">飞行时长</span></th></tr></thead><tbody>${rows.map(([date,place,duration,details])=>`<tr class="stay-main-row"><td>${esc(date)}</td><td>${esc(place)}</td><td class="stay-flight-cell"><span>${esc(duration)}</span>${details.length?`<small class="stay-flight-options" tabindex="0" title="${esc(details.join(' / '))}">${esc(details.join(' / '))}</small>`:''}</td></tr>`).join('')}</tbody></table></div></section><p class="holiday-note">春节假期：2.5-2.13<span class="flight-local-time">航班时刻均为当地时间</span></p>`;}
 
-function renderHome(){const pts=getPoints('home');$('#main').innerHTML=`<div class="page-wrap"><header class="home-intro"><div><span class="eyebrow">NORDIC JOURNEY / 2027</span><h1>北欧<span>旅行计划</span></h1></div><div class="intro-meta"><strong>4 个国家 · 16 天</strong><br>2027.02.06 — 02.21</div></header>${mapMarkup('home-map','四国路线总览',pts)}${staySummaryTable()}<nav class="country-tabs" aria-label="国家电梯导航">${countries.map(c=>`<button data-home-country="${c.id}" style="--theme:${c.color}" aria-selected="false">${c.name}</button>`).join('')}</nav>${countries.map(c=>`<section class="country-card home-country-card" aria-label="${c.name}行程" id="section-${c.id}" data-country-section="${c.id}" style="--theme:${c.color}">${countryReferenceHTML(c)}${c.days.map(d=>mediaDay(d,c,true)).join('')}</section>`).join('')}</div>`;createMap('home-map',pts,'四国路线总览');setCountry(currentCountry);observer=new IntersectionObserver(entries=>{if(navLock)return;const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top);if(visible[0])setCountry(visible[0].target.dataset.countrySection);},{rootMargin:'-130px 0px -55% 0px',threshold:0});$$('[data-country-section]').forEach(n=>observer.observe(n));}
+function renderHome(){const pts=getPoints('home');$('#main').innerHTML=`<div class="page-wrap"><header class="home-intro"><div><span class="eyebrow">NORDIC JOURNEY / 2027</span><h1>北欧<span>旅行计划</span></h1></div><div class="intro-meta"><strong>4 个国家 · 16 天</strong><br>2027.02.06 — 02.21</div></header>${mapMarkup('home-map','四国路线总览',pts)}${staySummaryTable()}<nav class="country-tabs" aria-label="国家电梯导航">${countries.map(c=>`<button data-home-country="${c.id}" style="--theme:${c.color}" aria-selected="false">${c.name}</button>`).join('')}</nav>${countries.map(c=>`<section class="country-card home-country-card" aria-label="${c.name}行程" id="section-${c.id}" data-country-section="${c.id}" style="--theme:${c.color}">${countryReferenceHTML(c)}${c.days.map(d=>mediaDay(d,c,true)).join('')}</section>`).join('')}${memoEntryHTML()}</div>`;createMap('home-map',pts,'四国路线总览');setCountry(currentCountry);observer=new IntersectionObserver(entries=>{if(navLock)return;const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top);if(visible[0])setCountry(visible[0].target.dataset.countrySection);},{rootMargin:'-130px 0px -55% 0px',threshold:0});$$('[data-country-section]').forEach(n=>observer.observe(n));}
 function renderCountry(c){const pts=getPoints('country',c.id);$('#main').innerHTML=`<div class="page-wrap" style="--theme:${c.color}"><header class="country-cover"><span class="eyebrow">NORDIC JOURNEY / 2027</span><h1>${esc(c.cover[1])}<span>${c.subtitle}</span></h1></header>${mapMarkup('country-map',c.name+'路线总览',pts)}<section class="country-card">${countryReferenceHTML(c)}${c.days.map(d=>mediaDay(d,c,true)).join('')}</section>${c.notes.map(t=>`<p class="source-note">${esc(t)}</p>`).join('')}</div>`;createMap('country-map',pts,c.name+'路线总览',false,c.id);}
 function renderDay(d,c){const pts=getPoints('day',d.num),prev=days.find(x=>x.num===d.num-1),next=days.find(x=>x.num===d.num+1);$('#main').innerHTML=`<div class="page-wrap" style="--theme:${c.color}"><nav class="breadcrumb"><a href="#home">首页</a><span>/</span><a href="#country/${c.id}">${c.name}</a><span>/ DAY ${String(d.num).padStart(2,'0')}</span></nav><article class="detail-card"><header class="day-heading day-heading-flow"><span class="day-num">${String(d.num).padStart(2,'0')}</span><div class="heading-info"><h1>${placeText(d.title)}</h1><p>${esc(d.date)}</p>${d.tags.filter(t=>!t.includes('✈')).length?`<p class="day-drive-meta">${d.tags.filter(t=>!t.includes('✈')).map(esc).join(' · ')}</p>`:''}${d.activities.some(a=>a.drives?.length)?'<p class="drive-estimate-note">车程为规划参考，冬季以当天导航和路况为准，点击标签查看路线。</p>':''}${d.tags.some(t=>t.includes('✈'))?`<p class="day-flight-meta">${d.tags.filter(t=>t.includes('✈')).map(t=>esc(flightLabel(d,t))).join('<br>')}</p>`:''}</div></header>${dayPhotos(d).length?`<div class="detail-photos">${photoHTML(dayPhotos(d),false,true)}</div>`:''}<div class="timeline">${d.activities.map(a=>`<section class="activity${a.excluded?' is-excluded':''}"><div class="activity-time"><span>${esc(a.time[0]||'')}</span><strong>${esc(a.time.slice(1).join(' · '))}</strong></div><span class="activity-emoji">${esc(a.emoji)}</span><div class="activity-content"><h2>${placeText(a.title)}</h2>${a.body.filter(n=>!/拍照点/.test(n.name||'')&&!(a.infoCard&&isActivityInfoNode(n))).map(renderNode).join('')}${activityNavigationHTML(a)}${activityInfoHTML(a)}${activityDrivesHTML(a)}${a.body.filter(n=>/拍照点/.test(n.name||'')).map(renderNode).join('')}</div></section>`).join('')}</div>${dailyStayHTML(d)}</article><section class="map-section"><div class="map-heading"><h2 class="section-heading">当日地图</h2><small>${pts.length} 个点位 · 可缩放与展开</small></div>${mapMarkup('day-map',`DAY ${String(d.num).padStart(2,'0')} · 沿途点位`,pts)}</section><nav class="day-pagination">${prev?`<a href="#day/${prev.num}"><small>← 上一天 · DAY ${String(prev.num).padStart(2,'0')}</small>${esc(prev.title)}</a>`:'<span></span>'}${next?`<a href="#day/${next.num}"><small>下一天 · DAY ${String(next.num).padStart(2,'0')} →</small>${esc(next.title)}</a>`:''}</nav></div>`;createMap('day-map',pts,`DAY ${String(d.num).padStart(2,'0')} · 当日地图`,false,null,d.num);}
 const budget={"people": 2, "nights": 14, "nightly": 1000, "visa": 709, "insurance": 189.2, "flights": [["上海 → 赫尔辛基", 6141], ["赫尔辛基 → 特罗姆瑟", 2265], ["特罗姆瑟 → 雷克雅未克", 1487], ["雷克雅未克 → 哥本哈根", 1692], ["哥本哈根 → 上海", 4376]], "car": [["挪威租车", "2.7 10:00 – 2.14 10:00 · 7天", 5488], ["冰岛租车", "2.14 15:00 – 2.19 15:00 · 5天", 5213.395]], "activities": [["塞尼亚岛｜Hesten／Segla 自主徒步", 0], ["特罗姆瑟｜峡湾游船与海钓", 1358], ["特罗姆瑟｜驯鹿雪橇25–30分钟", 1534.2], ["特罗姆瑟｜挪威驯鹿竞速锦标赛", "已购 2 张 · 250 NOK／人", 175]], "excluded": [["罗弗敦｜传统渔船冬季海钓", 900], ["冰岛｜Blue Lagoon 蓝湖 · Comfort", 1059.8], ["冰岛｜Katla 冰洞＋超级吉普车", 1616.8], ["特罗姆瑟｜哈士奇雪橇", 2399], ["罗弗敦｜海鹰 RIB 与 Trollfjord", 560], ["特罗姆瑟｜Kvaløya 雪鞋登高徒步", 1054], ["冰岛｜Jökulsárlón 蓝冰洞＋冰川徒步", 2150.7]], "fuelByCountry": {"norway": 2000, "iceland": 2000}, "mixedStayOptions": {"reykjavik": null, "vik": "vik-apartments", "jokulsarlon-hotel": "jokulsarlon-family", "kef": "kef-castle-inn", "copenhagen": "copenhagen-attic"}};
@@ -114,7 +114,7 @@ async function route(){const request=++routeRequest,kind=location.hash.slice(1).
   try{await Promise.all([needsLodgings?ensureLodgings():null,needsExperiences?ensureExperiences():null]);}catch{if(request===routeRequest)loadingFailure();return;}
   if(request!==routeRequest)return;
  }
- closeStayPhotos();const restoreState=location.hash==='#budget'&&['experience','stay','car','flights'].includes(view.type)?budgetReturnState:null;if(view.type==='budget'&&(location.hash.startsWith('#experience/')||location.hash.startsWith('#stay/')||location.hash.startsWith('#car/')||location.hash==='#flights')&&budgetReturnState?.href!==location.hash)rememberBudgetPosition(location.hash);closeBudgetCalculation(true,false);closePoint();closeMap();if(!keepNavOnRoute)closeNav();keepNavOnRoute=false;if(observer){observer.disconnect();observer=null;}maps.forEach(x=>x.map.remove());maps=[];const hash=location.hash.slice(1).split('/');if(hash[0]==='hikes'&&countries.some(c=>c.id===hash[1])){view={type:'hikes',id:hash[1]};currentCountry=hash[1];renderHikes(hash[1]);}else if(hash[0]==='hike'&&hash[1]){view={type:'hike',id:hash[1]};renderHikes(currentCountry,hash[1]);}else if(hash[0]==='restaurants'&&countries.some(c=>c.id===hash[1])){view={type:'restaurants',id:hash[1]};currentCountry=hash[1];renderDining(hash[1]);}else if(hash[0]==='restaurant'&&hash[1]){view={type:'restaurant',id:hash[1]};renderDining(currentCountry,hash[1]);}else if(hash[0]==='attractions'&&countries.some(c=>c.id===hash[1])){view={type:'attractions',id:hash[1]};currentCountry=hash[1];renderAttractions(hash[1]);}else if(hash[0]==='country-intro'&&countries.some(c=>c.id===hash[1])){view={type:'country-intro',id:hash[1]};currentCountry=hash[1];renderCountryIntro(countryById(hash[1]));}else if(hash[0]==='attraction'&&hash[1]){view={type:'attraction',id:hash[1]};renderAttractions(currentCountry,hash[1]);}else if(hash[0]==='car'&&rentalCars.some(car=>car.id===hash[1])){const car=rentalCars.find(car=>car.id===hash[1]);view={type:'car',id:car.id};currentCountry=car.id;renderCar(car);document.title=car.title+' — 北欧旅行计划';}else if(hash[0]==='stay'&&stayRecords().some(x=>x.id===hash[1])){const item=stayRecords().find(x=>x.id===hash[1]);view={type:'stay',id:item.id,option:0};currentCountry=item.country;renderStay(item);document.title=item.options[0].name+' · 住宿 — 北欧旅行计划';}else if(hash[0]==='experience'&&experiences.some(x=>x.id===hash[1])){const item=experiences.find(x=>x.id===hash[1]);view={type:'experience',id:item.id};currentCountry=item.country;renderExperience(item);document.title=item.title+' — 北欧旅行计划';}else if(hash[0]==='flights'){view={type:'flights'};renderFlightMonitor();document.title='机票价格监测 — 北欧旅行计划';}else if(hash[0]==='packing'){view={type:'packing'};window.renderPacking();document.title='行李清单 — 北欧旅行计划';}else if(hash[0]==='budget'){view={type:'budget'};renderBudget();document.title='预算清单 — 北欧旅行计划';}else if(hash[0]==='day'&&days.some(d=>d.num===Number(hash[1]))){const d=days.find(d=>d.num===Number(hash[1]));view={type:'day',num:d.num};currentCountry=countryOf(d).id;renderDay(d,countryOf(d));document.title=`DAY ${d.num} · ${d.title} — 北欧旅行计划`;}else if(hash[0]==='country'&&countries.some(c=>c.id===hash[1])){view={type:'country',id:hash[1]};currentCountry=hash[1];renderCountry(countryById(hash[1]));document.title=countryById(hash[1]).name+' · 路线总览 — 北欧旅行计划';}else{view={type:'home'};renderHome();document.title='北欧旅行计划 · 2027';}sideRender();syncNavigationUI();if(restoreState)restoreBudgetPosition(restoreState);else window.scrollTo({top:0,behavior:'instant'});}
+ closeStayPhotos();const restoreState=location.hash==='#budget'&&['experience','stay','car','flights'].includes(view.type)?budgetReturnState:null;if(view.type==='budget'&&(location.hash.startsWith('#experience/')||location.hash.startsWith('#stay/')||location.hash.startsWith('#car/')||location.hash==='#flights')&&budgetReturnState?.href!==location.hash)rememberBudgetPosition(location.hash);closeBudgetCalculation(true,false);closePoint();closeMap();if(!keepNavOnRoute)closeNav();keepNavOnRoute=false;if(observer){observer.disconnect();observer=null;}maps.forEach(x=>x.map.remove());maps=[];const hash=location.hash.slice(1).split('/');if(hash[0]==='memo'){renderTravelMemo(hash[1]);}else if(hash[0]==='hikes'&&countries.some(c=>c.id===hash[1])){view={type:'hikes',id:hash[1]};currentCountry=hash[1];renderHikes(hash[1]);}else if(hash[0]==='hike'&&hash[1]){view={type:'hike',id:hash[1]};renderHikes(currentCountry,hash[1]);}else if(hash[0]==='restaurants'&&countries.some(c=>c.id===hash[1])){view={type:'restaurants',id:hash[1]};currentCountry=hash[1];renderDining(hash[1]);}else if(hash[0]==='restaurant'&&hash[1]){view={type:'restaurant',id:hash[1]};renderDining(currentCountry,hash[1]);}else if(hash[0]==='attractions'&&countries.some(c=>c.id===hash[1])){view={type:'attractions',id:hash[1]};currentCountry=hash[1];renderAttractions(hash[1]);}else if(hash[0]==='country-intro'&&countries.some(c=>c.id===hash[1])){view={type:'country-intro',id:hash[1]};currentCountry=hash[1];renderCountryIntro(countryById(hash[1]));}else if(hash[0]==='attraction'&&hash[1]){view={type:'attraction',id:hash[1]};renderAttractions(currentCountry,hash[1]);}else if(hash[0]==='car'&&rentalCars.some(car=>car.id===hash[1])){const car=rentalCars.find(car=>car.id===hash[1]);view={type:'car',id:car.id};currentCountry=car.id;renderCar(car);document.title=car.title+' — 北欧旅行计划';}else if(hash[0]==='stay'&&stayRecords().some(x=>x.id===hash[1])){const item=stayRecords().find(x=>x.id===hash[1]);view={type:'stay',id:item.id,option:0};currentCountry=item.country;renderStay(item);document.title=item.options[0].name+' · 住宿 — 北欧旅行计划';}else if(hash[0]==='experience'&&experiences.some(x=>x.id===hash[1])){const item=experiences.find(x=>x.id===hash[1]);view={type:'experience',id:item.id};currentCountry=item.country;renderExperience(item);document.title=item.title+' — 北欧旅行计划';}else if(hash[0]==='flights'){view={type:'flights'};renderFlightMonitor();document.title='机票价格监测 — 北欧旅行计划';}else if(hash[0]==='packing'){view={type:'packing'};window.renderPacking();document.title='行李清单 — 北欧旅行计划';}else if(hash[0]==='budget'){view={type:'budget'};renderBudget();document.title='预算清单 — 北欧旅行计划';}else if(hash[0]==='day'&&days.some(d=>d.num===Number(hash[1]))){const d=days.find(d=>d.num===Number(hash[1]));view={type:'day',num:d.num};currentCountry=countryOf(d).id;renderDay(d,countryOf(d));document.title=`DAY ${d.num} · ${d.title} — 北欧旅行计划`;}else if(hash[0]==='country'&&countries.some(c=>c.id===hash[1])){view={type:'country',id:hash[1]};currentCountry=hash[1];renderCountry(countryById(hash[1]));document.title=countryById(hash[1]).name+' · 路线总览 — 北欧旅行计划';}else{view={type:'home'};renderHome();document.title='北欧旅行计划 · 2027';}sideRender();syncNavigationUI();if(restoreState)restoreBudgetPosition(restoreState);else if(location.hash==='#home/memo')$('#memo-entry')?.scrollIntoView({block:'end',behavior:'instant'});else window.scrollTo({top:0,behavior:'instant'});}
 const icons={airport:'✈️',transport:'🚏',nature:'🏔️',sight:'📍',shopping:'🛍️',food:'🍽️',spa:'♨️',stay:'🏡',optional:'◌'};
 let mapLibraryRequest=null,clusterLibraryRequest=null;
 function loadMapScript(src){return new Promise((resolve,reject)=>{const el=document.createElement('script');el.src=src;el.onload=resolve;el.onerror=()=>{el.remove();reject(Error('map'));};document.head.append(el);});}
@@ -533,3 +533,478 @@ function renderHikeDetail(a,data){
  $('#main').innerHTML=`<div class="page-wrap attraction-detail-page hiking-detail-page" style="--theme:${c.color}"><nav class="attraction-breadcrumb"><a href="#hikes/${c.id}">← ${esc(c.name)} · 徒步路线</a></nav><article class="attraction-detail">${attractionGalleryHTML(a)}<div class="attraction-detail-body"><header class="attraction-detail-title"><h1>${esc(a.name)}</h1></header><p class="attraction-lead">${esc(a.summary)}</p><dl class="hiking-facts">${[['冬季预计',a.duration],['往返距离',a.distance],['海拔／爬升',a.elevation],['路线类型',a.type]].map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><p class="hiking-season-note">${esc(a.condition)}。${esc(a.winter)}</p><section class="hiking-section"><h2>沿途看什么</h2>${a.description.map(p=>`<p>${esc(p)}</p>`).join('')}</section><section class="hiking-section"><h2>怎么走</h2><ol>${a.steps.map(p=>`<li>${esc(p)}</li>`).join('')}</ol><a class="attraction-map-link" href="${mapsURL(a.query)}" target="_blank" rel="noopener noreferrer">起点 · Google Maps ↗</a><p class="hiking-map-note">地图链接用于导航到起点；步行线路以官方地形图、现场标识与向导判断为准。</p></section><section class="hiking-section"><h2>怎么放进行程</h2><p>${esc(a.plan)}</p><div class="attraction-day-links">${a.planDays.map(n=>`<a href="#day/${n}">DAY ${String(n).padStart(2,'0')} ↗</a>`).join('')}<a href="#stay/solsiden">Ballstad 住宿 ↗</a></div></section><section class="hiking-section"><h2>冬季准备与折返</h2><ul>${a.notes.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="hiking-weather-links"><a href="https://www.yr.no/en" target="_blank" rel="noopener noreferrer">天气与阵风 · Yr ↗</a><a href="https://www.varsom.no/en/" target="_blank" rel="noopener noreferrer">雪崩预警 · Varsom ↗</a></div></section>${a.guides?.length?`<section class="hiking-section"><h2>向导与预约</h2>${a.guides.map(g=>`<p><a href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(g.name)} ↗</a> · ${esc(g.note)}</p>`).join('')}</section>`:''}${hikingSources(a)}</div></article><nav class="attraction-neighbours" aria-label="浏览徒步路线">${prev?`<a href="#hike/${prev.id}"><small>上一条路线</small><span>← ${esc(prev.name)}</span></a>`:'<span></span>'}${next?`<a href="#hike/${next.id}"><small>下一条路线</small><span>${esc(next.name)} →</span></a>`:'<span></span>'}</nav></div>`;
 }
 document.addEventListener('click',e=>{if(e.target.closest('a.hiking-row')&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&(e.button===0||e.button===undefined))hikingListReturn={hash:location.hash,y:window.scrollY};if(e.target.closest('[data-retry-hikes]'))renderHikes(currentCountry,view.type==='hike'?view.id:null);});
+
+// Travel memo: keep the local notes available when a linked service is offline.
+const memoReferences = {
+  easy: ["EasyPark 下载","https://www.easypark.com/en-no"],
+  senja: ["塞尼亚停车","https://www.senja.kommune.no/tjenester/vann-avlop-vei-renovasjon-og-renhold/vei-og-trafikk/parkering/"],
+  vagan: ["Vågan 停车","https://vagan.kommune.no/narmiljo-og-infrastruktur/parkering/finn-parkering-priser-og-betaling/"],
+  fjellet: ["停车场说明","https://tromso-parkering.no/parkeringshus/"],
+  parka: ["Parka 游客指南","https://parka.app/tourist-info"],
+  parkingWeb: ["Parka 网页缴费","https://parka.app/pay-for-parking"],
+  rvk: ["雷市停车","https://reykjavik.is/en/parking/payment-apps"],
+  checkit: ["Check-it 说明","https://www.checkit.is/spurt-og-svarad"],
+  thingpay: ["辛格维利尔","https://www.checkit.is/en-gb/thingvellir"],
+  geysir: ["间歇泉","https://parka.is/pay/geysir/"],
+  gullfoss: ["黄金瀑布","https://parka.is/pay/gullfoss/"],
+  selja: ["塞里雅兰瀑布","https://www.checkit.is/en-gb/seljalandsfoss"],
+  skoga: ["斯科加瀑布","https://parka.is/pay/skogafoss/"],
+  reynis: ["黑沙滩","https://www.parka.is/pay/reynisfjara/"],
+  jokul: ["冰河湖与钻石沙滩","https://parka.is/pay/jokulsarlon/"],
+  thingpark: ["公园停车区","https://www.thingvellir.is/en/service/parking-service/"],
+  jokulRule: ["冰河湖计费规则","https://parka.is/pay/jokulsarlon/"],
+  hel: ["赫尔辛基停车","https://www.hel.fi/en/urban-environment-and-traffic/parking/parking-areas-prices-and-payment-methods"],
+  cph: ["哥本哈根停车","https://international.kk.dk/live/transport-and-parking/parking-in-copenhagen/public-parking-in-copenhagen/parking-apps"],
+  elton: ["下载 Elton","https://elton.app/home"],
+  elmap: ["挪威充电地图","https://elbil.no/lade/ladestasjoner/"],
+  elhelp: ["充电帮助","https://elton.app/en/faq"],
+  kopledrop: ["Kople 信用卡付款","https://www.kople.no/dropin"],
+  kopletromso: ["特罗姆瑟站点","https://www.kople.no/tromso/"],
+  kople: ["付款说明","https://www.kople.no/en/charging-support"],
+  finn: ["Finnsnes","https://www.tesla.com/findus/location/supercharger/34093"],
+  evenes: ["Evenes","https://www.tesla.com/no_NO/findus/location/supercharger/305074"],
+  leknes: ["Leknes","https://www.tesla.com/en_GB/findus/location/supercharger/413771"],
+  svol: ["Svolvær","https://www.tesla.com/en_EU/findus/location/supercharger/teslasvolvr8carolineharveysvei"],
+  operators: ["Elton 合作网络","https://elton.app/operators"],
+  on: ["ON App","https://www.on.is/en/on-appid"],
+  isorka: ["Ísorka 官网","https://isorka.is/pages/hledsluappid"],
+  virta: ["Virta 官网","https://www.virta.global/ev-drivers"],
+  clever: ["Clever 充电","https://clever.dk/kontakt/charge-with-clever/"],
+  nomap: ["挪威空域图","https://dronesoner.no/"],
+  ismap: ["冰岛空域图","https://kort.gis.is/mapview/?app=dronar&lang=en"],
+  easaClass: ["机型与飞行类别","https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones"],
+  easaExam: ["培训要求","https://www.easa.europa.eu/en/faq/116457"],
+  noReg: ["挪威登记","https://flydrone.no/"],
+  isReg: ["冰岛登记","https://www.flydrone.is/"],
+  easaReg: ["跨国登记说明","https://www.easa.europa.eu/en/the-agency/faqs/i-am-non-eu-visitor-and-i-want-fly-drone-europe"],
+  noOpen: ["挪威开放类","https://www.luftfartstilsynet.no/en/drones/veiledning/open-category/"],
+  isOpen: ["冰岛开放类","https://island.is/en/open-category"],
+  nsm: ["NSM 申报与禁摄图","https://registrering.sensor.nsm.cloudgis.no/?initialLang=en"],
+  noVisit: ["访挪须知","https://www.luftfartstilsynet.no/en/drones/flying-in-norway"],
+  noZones: ["挪威禁飞区","https://www.luftfartstilsynet.no/en/drones/no-drone-zones"],
+  tromso: ["特罗姆瑟管制图","https://www.avinor.no/en/practical-info/drone/Drone-ban-advice/"],
+  notam: ["临时通告","https://ippc.no/"],
+  lofoten: ["Lofotodden 规定","https://www.nasjonalparkstyre.no/Lofotodden/soknader/drone-2"],
+  noNature: ["保护区查询","https://www.miljodirektoratet.no/ansvarsomrader/vernet-natur/regler-for-droner-i-naturen/"],
+  vatna: ["公园红区图 · 第 IV 类","https://www.vatnajokulsthjodgardur.is/en/thenationalpark/drone-rules"],
+  isZones: ["冰岛机场限制","https://island.is/en/drone-map"],
+  thingDrone: ["辛格维利尔地图","https://www.thingvellir.is/en/administration/licensing/droneflying-for-personal-use"],
+  protected: ["保护区规定","https://www.nattura.is/en/agency/drones-in-protected-areas"],
+  south: ["南岸航拍指南","https://www.south.is/en/travel-info/newsblog/guide-drone-flying-south-iceland"],
+  vestra: ["蝙蝠山官网","https://www.vestrahorn.is/photography"],
+  day12: ["查看 2.17 行程","#day/12"],
+  parkaApp: ["下载 Parka","https://parka.app/"]
+};
+const memoTopics = {
+  "parking": {
+    "lead": "取车时拍下车牌，付款前核对停车区号。还车前结束计时、关闭自动扣费并移除车牌。",
+    "groups": [
+      {
+        "area": "挪威",
+        "heading": "特罗姆瑟、塞尼亚与罗弗敦",
+        "badge": "2.7–2.14",
+        "color": "norway",
+        "notes": [
+          [
+            "EasyPark",
+            "在标有 EasyPark 的车位，按标牌核对区号，选好车牌和时长再启动计时。离场时检查是否已结束。塞尼亚和罗弗敦的私人停车场另看标牌。",
+            [
+              "senja",
+              "vagan"
+            ]
+          ],
+          [
+            "Fjellet P-hus 停车场",
+            "逛萨米集市或去码头集合时，进场按键取票，离场前在缴费机刷卡。也可以在出口刷卡。保留票根至驶出。",
+            ["fjellet"]
+          ]
+        ]
+      },
+      {
+        "area": "冰岛",
+        "heading": "雷克雅未克、黄金圈与南岸",
+        "badge": "2.14–2.19",
+        "color": "iceland",
+        "notes": [
+          [
+            "Parka 和 EasyPark",
+            "雷克雅未克市政车位两者都可用。南岸停车场按入口标牌选平台。Parka 可直接在网页输入车牌付款，海外 Visa 和 Mastercard 通常可用。",
+            [
+              "parka",
+              "rvk"
+            ]
+          ],
+          [
+            "Check-it",
+            "辛格维利尔国家公园和塞里雅兰瀑布用 Check-it 网页或现场机器缴费，无需下载 App。在这两处用 Parka 或 EasyPark 付款都不算缴清。",
+            ["checkit"]
+          ]
+        ],
+        "listTitle": "沿途停车缴费",
+        "listHint": "点景点名称打开缴费页",
+        "rows": [
+          [
+            "2.15",
+            "辛格维利尔国家公园",
+            "Þingvellir",
+            "Check-it",
+            "thingpay"
+          ],
+          [
+            "2.15",
+            "间歇泉",
+            "Geysir",
+            "Parka 8201",
+            "geysir"
+          ],
+          [
+            "2.15",
+            "黄金瀑布",
+            "Gullfoss",
+            "Parka 8220",
+            "gullfoss"
+          ],
+          [
+            "2.15",
+            "塞里雅兰瀑布",
+            "Seljalandsfoss",
+            "Check-it",
+            "selja"
+          ],
+          [
+            "2.15",
+            "斯科加瀑布",
+            "Skógafoss",
+            "Parka 8205",
+            "skoga"
+          ],
+          [
+            "2.16",
+            "黑沙滩",
+            "Reynisfjara",
+            "Parka 8207",
+            "reynis"
+          ],
+          [
+            "2.17",
+            "冰河湖与钻石沙滩",
+            "Jökulsárlón · Fellsfjara",
+            "Parka 7202",
+            "jokul"
+          ]
+        ],
+        "tail": "同一天在辛格维利尔 P1、P2、P5 之间换停只付一次。冰河湖与钻石沙滩东西两侧停车场也共用一笔当日停车费。",
+        "tailLinks": [
+          "thingpark",
+          "jokulRule"
+        ]
+      },
+      {
+        "area": "芬兰与丹麦",
+        "heading": "市区停车备选",
+        "badge": "行程无自驾",
+        "color": "finland",
+        "notes": [
+          [
+            "赫尔辛基与哥本哈根",
+            "两地市政停车都支持 EasyPark、ParkMan。按这次行程，两城都不用提前装停车 App。",
+            [
+              "hel",
+              "cph"
+            ]
+          ]
+        ]
+      }
+    ],
+    "quick": [
+      "easy",
+      "parkaApp",
+      "parkingWeb"
+    ]
+  },
+  "charging": {
+    "lead": "挪威预订的是纯电车，建议出发前装好 Elton。冰岛订的是 RAV4 或同组车，取车时确认动力类型和充电接口。",
+    "groups": [
+      {
+        "area": "挪威",
+        "heading": "EX30 或同组纯电车",
+        "badge": "2.7–2.14",
+        "color": "norway",
+        "notes": [
+          [
+            "Elton",
+            "可以用邮箱或手机验证。出发前绑定支付卡，按车辆接口筛选快充。到站核对桩号和单价，按提示启动，确认车辆已开始充电。",
+            [
+              "operators",
+              "elhelp"
+            ]
+          ],
+          [
+            "Kople 备用付款",
+            "遇到 Kople 充电桩，可以用信用卡在官网临时付款，无需注册。离开前确认充电已停止，另看车位是否收费。",
+            [
+              "kopledrop",
+              "kopletromso",
+              "kople"
+            ]
+          ]
+        ],
+        "listTitle": "沿线快充备选",
+        "listHint": "点站名查看官方站点",
+        "rows": [
+          [
+            "2.9",
+            "Finnsnes",
+            "Sjøgata 43",
+            "进塞尼亚",
+            "finn"
+          ],
+          [
+            "2.11",
+            "Evenes",
+            "Normann Skoglunds vei 19",
+            "跨岛途中",
+            "evenes"
+          ],
+          [
+            "2.11–12",
+            "Leknes",
+            "Leknessletta 2",
+            "Ballstad 附近",
+            "leknes"
+          ],
+          [
+            "2.13",
+            "Svolvær",
+            "Caroline Harveys vei 8",
+            "长途返程",
+            "svol"
+          ]
+        ],
+        "tail": "这四处 Tesla 超充向兼容 CCS 的其他品牌车辆开放。可在 Elton 查询支持的桩。冬季长途出发前，先选好下一站和备用站，实时可用性以当天为准。",
+        "tailLinks": ["elmap"]
+      },
+      {
+        "area": "冰岛",
+        "heading": "按实取车型决定",
+        "badge": "2.14–2.19",
+        "color": "iceland",
+        "notes": [
+          [
+            "ON App",
+            "拿到需要外接充电的车时，可用 ON 查站、启动和结算。没有冰岛身份号也可以创建账号，或使用 48 小时临时账号。普通油车和非插电混动无需充电。",
+            ["on"]
+          ],
+          [
+            "Ísorka",
+            "遇到标有 Ísorka 的充电桩，用对应 App 查看站点、价格和充电状态。",
+            ["isorka"]
+          ]
+        ]
+      },
+      {
+        "area": "芬兰与丹麦",
+        "heading": "临时用车备选",
+        "badge": "行程无自驾",
+        "color": "finland",
+        "notes": [
+          [
+            "赫尔辛基 · Virta",
+            "可查公共充电桩。临时充电可用银行卡单次付款。",
+            ["virta"]
+          ],
+          [
+            "哥本哈根 · Clever",
+            "可在 App 或官网使用银行卡、Apple Pay 或 Google Pay 付款。",
+            ["clever"]
+          ]
+        ]
+      }
+    ],
+    "quick": [
+      "elton",
+      "elmap"
+    ]
+  },
+  "drone": {
+    "lead": "按个人旅行、开放类飞行整理。空域、禁摄区和场地限制要分别查，起飞当天再核对临时通告及现场标牌。以下均为当地时间。",
+    "quick": [
+      "nomap",
+      "ismap",
+      "nsm"
+    ],
+    "groups": [
+      {
+        "area": "出发前",
+        "heading": "登记与飞行资格",
+        "badge": "挪威 · 冰岛",
+        "color": "finland",
+        "notes": [
+          [
+            "先看机身的欧盟等级标",
+            "非玩具航拍机即使低于 250 克，带相机也要登记运营人。C0 需读说明书，C1 需完成 A1/A3 在线培训和考试。新购无等级标的机型先核实开放类资格，不能只看重量。",
+            [
+              "easaClass",
+              "easaExam"
+            ]
+          ],
+          [
+            "首飞国登记一次",
+            "从欧洲以外来旅行，在首个计划实际飞行的 EASA 成员国登记。若芬兰不飞、首飞挪威，用 Flydrone.no。有效的运营人编号在冰岛也能用。把编号贴在机身，适用时录入远程识别系统。",
+            [
+              "noReg",
+              "isReg",
+              "easaReg"
+            ]
+          ],
+          [
+            "飞行时保持目视",
+            "离最近地表通常不得超过 120 米。山坡和悬崖处也要随地形控制高度。避开无关人员，禁止飞越密集人群。夜飞须保持目视并使用绿色闪灯。",
+            [
+              "noOpen",
+              "isOpen"
+            ]
+          ]
+        ]
+      },
+      {
+        "area": "挪威",
+        "heading": "先申报相机，再查空域",
+        "badge": "2.7–2.14",
+        "color": "norway",
+        "notes": [
+          [
+            "境外访客 · 航拍前另报 NSM",
+            "使用机载相机前，向挪威国家安全局（NSM）申报并查禁摄区。空域许可要单独确认，起降也需获得土地所有者同意。开放类总重低于 250 克免强制责任险，其他常规航拍机要核对保险要求。",
+            [
+              "nsm",
+              "noVisit",
+              "noZones"
+            ]
+          ],
+          [
+            "2.7–2.8 · 特罗姆瑟与鲸岛",
+            "特罗姆瑟市中心、缆车和 Kvaløysletta 在机场限制范围内，未获空管许可不飞。萨米集市和驯鹿竞速观众上方禁飞。鲸岛的 Ersfjordbotn 需另查具体起飞点。",
+            [
+              "tromso",
+              "notam"
+            ]
+          ],
+          [
+            "2.9–2.13 · 塞尼亚与罗弗敦",
+            "Hesten 和 Segla 先核对保护区边界，避开驯鹿和鸟群。Lofotodden 国家公园未经特批禁飞。留意 Leknes、Svolvær 两座机场，现行机场 5 公里规则可能调整，出发前再查。",
+            [
+              "lofoten",
+              "noNature",
+              "noZones"
+            ]
+          ]
+        ]
+      },
+      {
+        "area": "冰岛",
+        "heading": "南岸航拍时间与禁飞区",
+        "badge": "2.14–2.19",
+        "color": "iceland",
+        "notes": [
+          [
+            "2.17 · 冰河湖与钻石沙滩",
+            "原计划 12:30–14:30 到访，正好落在禁飞时段。2 月 17 日仅可考虑 11:00 前或 15:00 后，且须避开公园地图中全天禁飞的红区。避开游客和野生动物，给直升机让行。",
+            [
+              "vatna",
+              "day12"
+            ],
+            "原定到访时段禁飞"
+          ],
+          [
+            "2.14 · 雷克雅未克及机场",
+            "先查机场限制区。医院、警局、电站等敏感设施周围 150 米内，未获许可不飞。凯夫拉维克机场附近也要单独查图。",
+            [
+              "ismap",
+              "isZones",
+              "isOpen"
+            ]
+          ],
+          [
+            "2.15 · 黄金圈与双瀑布",
+            "辛格维利尔国家公园地图红框内 09:00–18:00 禁飞。斯科加瀑布保护区不向普通游客发放航拍许可。塞里雅兰瀑布先看现场告示，权限不明就用相机。",
+            [
+              "thingDrone",
+              "protected"
+            ]
+          ],
+          [
+            "2.16、2.18 · 黑沙滩与蝙蝠山",
+            "Reynisfjara 黑沙滩按地面拍摄安排，留意禁飞牌。蝙蝠山先在 Viking Café 询问起降范围，获准后仍要查空域，避开雷达设施。",
+            [
+              "south",
+              "vestra"
+            ]
+          ]
+        ],
+        "tail": "上述公园时段适用于个人休闲航拍。商业拍摄需另查许可要求。"
+      }
+    ]
+  }
+};
+
+function memoIcon(name) {
+  const paths = {
+    notebook:'<rect x="5.5" y="3" width="15" height="18" rx="2.5"/><path d="M3.5 7h4m-4 5h4m-4 5h4M11 8h6m-6 4h4"/>',
+    parking:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 17V7h3a3 3 0 0 1 0 6h-3"/>',
+    charging:'<path d="m14 2-10 12h7l-1 8 10-13h-7z"/>',
+    drone:'<circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><path d="m5 5 14 14M5 19 19 5"/><rect x="9" y="8.5" width="6" height="7" rx="2" fill="currentColor"/>',
+    chevron:'<path d="m9 5 7 7-7 7"/>',
+    external:'<path d="M6 18 18 6M7 6h11v11"/>',
+    back:'<path d="M20 12H4m7-7-7 7 7 7"/>'
+  };
+  return `<svg class="memo-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${paths[name]}</svg>`;
+}
+
+function memoEntryHTML() {
+  return `<a class="memo-entry" id="memo-entry" href="#memo">
+    <span class="memo-book">${memoIcon('notebook')}</span>
+    <strong>旅行备忘录</strong><span class="memo-topics">停车 · 充电 · 无人机</span>${memoIcon('chevron')}
+  </a>`;
+}
+
+function memoLinksHTML(keys, css='memo-links') {
+  if (!keys?.length) return '';
+  return `<div class="${css}">${keys.map(key=>{
+    const [label,url]=memoReferences[key], local=url.startsWith('#');
+    return `<a href="${esc(url)}"${local?'':' target="_blank" rel="noopener noreferrer"'}>${esc(label)}${memoIcon(local?'chevron':'external')}</a>`;
+  }).join('')}</div>`;
+}
+
+function memoGroupHTML(group) {
+  const {area,heading,badge,color,notes,rows,tail,tailLinks}=group;
+  const stops=rows?`<div class="memo-stops">
+    <div class="memo-list-heading"><h3>${esc(group.listTitle)}</h3><small>${esc(group.listHint)}</small></div>
+    ${rows.map(([date,title,detail,action,key])=>`<a class="memo-stop" href="${esc(memoReferences[key][1])}" target="_blank" rel="noopener noreferrer">
+      <small>${esc(date)}</small><span><strong>${esc(title)}</strong><small>${esc(detail)}</small></span>
+      <span class="memo-provider">${esc(action)}${memoIcon('external')}</span>
+    </a>`).join('')}
+  </div>`:'';
+  return `<section class="memo-group" style="--memo-color:${countryById(color).color}">
+    <header><div><span>${esc(area)}</span><h2>${esc(heading)}</h2></div><small>${esc(badge)}</small></header>
+    <div class="memo-body">${notes.map(([title,body,links,alert])=>`<div class="memo-note${alert?' memo-caution':''}">
+      ${alert?`<strong class="memo-warning">${esc(alert)}</strong>`:''}<h3>${esc(title)}</h3><p>${esc(body)}</p>${memoLinksHTML(links)}
+    </div>`).join('')}${stops}
+    ${tail?`<div class="memo-tail"><p>${esc(tail)}</p>${memoLinksHTML(tailLinks)}</div>`:''}</div>
+  </section>`;
+}
+
+function renderTravelMemo(key) {
+  const tabs=[['parking','停车'],['charging','充电'],['drone','无人机']];
+  if (!tabs.some(([id])=>id===key)) key='parking';
+  const {lead,quick,groups}=memoTopics[key];
+  view={type:'memo',id:key};
+  document.title=`旅行备忘录 · ${tabs.find(([id])=>id===key)[1]} — 北欧旅行计划`;
+  $('#main').innerHTML=`<div class="page-wrap memo-page">
+    <header class="memo-heading"><h1>旅行备忘录</h1><a href="#home/memo">${memoIcon('back')}返回行程</a></header>
+    <nav class="memo-nav" aria-label="备忘录分类">${tabs.map(([id,title])=>`<a href="#memo/${id}"${key===id?' aria-current="page"':''}>${memoIcon(id)}${title}</a>`).join('')}</nav>
+    <div class="memo-intro"><p>${esc(lead)}</p>${memoLinksHTML(quick,'memo-actions')}</div>
+    ${groups.map(memoGroupHTML).join('')}
+    <div class="memo-foot"><span>信息核对于 2026 年 12 月 22 日</span><a href="#home/memo">返回行程</a></div>
+  </div>`;
+}

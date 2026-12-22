@@ -140,3 +140,92 @@ body.budget-calculation-open{overflow:hidden}
 .stay-option-tab .stay-option-occupancy{margin-top:auto;padding-top:4px}.stay-option-tab .stay-option-occupancy>.stay-option-backup{display:inline;white-space:nowrap}
 
 .stay-detail.has-stay-options{border-top-left-radius:0;border-top-right-radius:0}
+
+/* 旅行备忘录 */
+.memo-entry,.memo-page{--memo-green:#345f50;--memo-muted:#746e65;--memo-tint:#e9f1ec}
+.memo-icon{flex:none;width:18px;height:18px;stroke-width:1.75}
+.memo-entry{display:flex;align-items:center;gap:13px;min-height:72px;padding:14px 24px;background:var(--paper);border-radius:18px}
+.memo-entry .memo-book{display:grid;place-items:center;background:var(--memo-tint);color:var(--memo-green);width:38px;height:38px;border-radius:12px}
+.memo-book .memo-icon{width:22px;height:22px}
+.memo-entry strong{font:600 18px/1.4 var(--serif)}
+.memo-topics{margin-left:auto;color:var(--memo-muted);font-size:13px}
+.memo-entry>.memo-icon{color:var(--memo-green);width:17px;height:17px}
+.memo-page{max-width:940px}
+.memo-heading,.memo-foot,.memo-list-heading,.memo-group>header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.memo-heading{padding-top:var(--page-heading-top);margin-bottom:14px}
+.memo-heading h1{font:600 var(--page-title-size)/var(--page-title-leading) var(--serif)}
+.memo-heading a,.memo-foot a{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:500;color:var(--memo-green);padding:8px 0}
+.memo-heading .memo-icon{width:16px;height:16px}
+.memo-nav{position:sticky;top:0;z-index:40;background:var(--bg);padding:10px 0;display:flex;gap:6px}
+.memo-nav a{display:flex;flex:1;align-items:center;justify-content:center;gap:8px;min-height:44px;border-radius:25px;background:#fff;font-size:15px;font-weight:500;color:#514e49}
+.memo-nav a[aria-current]{background:var(--memo-green);color:white}
+.memo-intro{padding:8px 2px 24px;color:#514e49;line-height:1.8}
+.memo-actions,.memo-links{display:flex;align-items:center;flex-wrap:wrap}
+.memo-actions{gap:8px;margin-top:12px}
+.memo-actions a,.memo-links a{display:inline-flex;align-items:center;gap:4px;font-weight:500}
+.memo-actions a{background:#e0ebe4;color:#244f40;min-height:38px;font-size:13px;padding:6px 13px;border-radius:9px}
+.memo-group{background:var(--paper);border-radius:18px;overflow:hidden;margin-bottom:22px;--memo-pad:26px}
+.memo-group>header{padding:19px var(--memo-pad) 17px;background:color-mix(in srgb,var(--memo-color) 10%,white);color:var(--memo-color)}
+.memo-group>header span{font-size:12px;font-weight:600;letter-spacing:.04em}
+.memo-group h2{font:600 21px/1.4 var(--serif);margin-top:2px}
+.memo-group>header small,.memo-stop>small,.memo-list-heading small,.memo-foot{font-size:12px;font-variant-numeric:tabular-nums}
+.memo-group>header small{white-space:nowrap}
+.memo-body{padding:0 var(--memo-pad)}
+.memo-note,.memo-stops,.memo-tail{padding:19px 0}
+.memo-body>*+*{border-top:1px solid var(--line)}
+.memo-group h3{font-size:16px;font-weight:600;line-height:1.55}
+.memo-note p,.memo-tail p{color:#524e48;font-size:14px;line-height:1.8;margin-top:5px;overflow-wrap:anywhere}
+.memo-links{margin:6px 0 -5px;gap:0 18px}
+.memo-links a,.memo-provider{color:var(--memo-color);font-size:13px}
+.memo-links a{min-height:34px;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--memo-color) 45%,white);text-underline-offset:4px}
+:is(.memo-actions,.memo-links,.memo-stop) .memo-icon{height:14px;width:14px}
+.memo-list-heading{margin-bottom:8px;flex-wrap:wrap;gap:3px 10px}
+.memo-list-heading small,.memo-stop small,.memo-foot{color:var(--memo-muted)}
+.memo-stop{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 0}
+.memo-stop+.memo-stop{border-top:1px solid var(--line)}
+.memo-stop strong,.memo-stop small{display:block;line-height:1.55;overflow-wrap:anywhere}
+.memo-stop strong{font-weight:550}
+.memo-stop span small{font-size:12px}
+.memo-provider{display:inline-flex;align-items:center;gap:6px;font-weight:550}
+.memo-tail p{font-size:13px;margin-top:0}
+.memo-stops{padding-bottom:4px}
+.memo-caution{background:#fbf2e8;margin:16px 0;padding:16px 18px;border-radius:12px;--memo-color:#86482b}
+.memo-caution+.memo-note{border:0;padding-top:2px}
+.memo-warning{display:block;font-size:12px;letter-spacing:.04em;color:var(--memo-color);margin-bottom:3px}
+@media(hover:hover){.memo-entry:hover{box-shadow:0 2px 16px #273e3312}.memo-nav a:not([aria-current]):hover,.memo-actions a:hover{background:#d8e6dd}.memo-stop:hover strong,.memo-links a:hover{color:var(--memo-color);text-decoration:underline;text-underline-offset:4px}}
+@media(max-width:860px){
+  .memo-entry{min-height:62px;padding:11px 15px;gap:10px;border-radius:15px}
+  .memo-entry .memo-book{width:32px;height:32px;border-radius:10px}
+  .memo-book .memo-icon{width:20px;height:20px}
+  .memo-entry strong{font-size:16px}
+  .memo-topics{font-size:12px}
+  .memo-entry>.memo-icon{width:15px;height:15px}
+  .memo-heading{margin-bottom:8px}
+  .memo-nav{top:57px;gap:5px}
+  .memo-nav a{font-size:14px;min-height:41px;gap:5px}
+  .memo-intro{font-size:13px;padding:6px 0 18px}
+  .memo-actions{gap:6px}
+  .memo-actions a{font-size:12px;padding:6px 10px}
+  .memo-group{--memo-pad:17px;border-radius:15px;margin-bottom:18px}
+  .memo-group>header{padding-block:15px}
+  .memo-group h2{font-size:18px}
+  .memo-group>header small,.memo-list-heading small,.memo-foot{font-size:11px}
+  .memo-group h3{font-size:15px}
+  .memo-note,.memo-tail{padding:16px 0}
+  .memo-note p,.memo-tail p{font-size:13px;line-height:1.8}
+  .memo-links{gap:0 14px}
+  .memo-links a,.memo-provider{font-size:12px}
+  .memo-stop{grid-template-columns:46px minmax(0,1fr) auto;gap:6px;font-size:13px}
+  .memo-stop small,.memo-stop span small{font-size:11px}
+  .memo-provider{gap:2px}
+  .memo-caution{padding:13px}
+}
+@media(max-width:380px){
+  .memo-entry{gap:7px;padding-inline:12px}
+  .memo-entry strong{font-size:15px}
+  .memo-topics{font-size:11px}
+  .memo-stop{grid-template-columns:minmax(0,1fr) auto;row-gap:1px}
+  .memo-stop>small{grid-column:1}
+  .memo-provider{grid-column:2;grid-row:1/3}
+  .memo-stop>span:first-of-type{grid-column:1}
+}
