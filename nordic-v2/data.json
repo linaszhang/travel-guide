@@ -71,6 +71,40 @@
           },
           {
             "time": [
+              "落地后"
+            ],
+            "emoji": "🧳",
+            "title": "赫尔辛基机场 → 市中心公寓",
+            "body": [
+              {
+                "t": "Vuorikatu 22，15:00 后入住。入口在 Puutarhakatu 一侧。",
+                "links": []
+              }
+            ],
+            "airportTransfer": {
+              "origin": "Helsinki Airport",
+              "destination": "Vuorikatu 22, 00100 Helsinki, Finland",
+              "transit": {
+                "label": "I / P 列车",
+                "minutes": "40–50",
+                "price": "两人 €9.20",
+                "route": "坐到中央车站，步行约 5 分钟到公寓。",
+                "source": "HSL App",
+                "url": "https://www.hsl.fi/en/travelling/visitors/airport-train",
+                "detail": "ABC 票 €4.60／人"
+              },
+              "taxi": {
+                "label": "打车",
+                "minutes": "30–35",
+                "price": "€38.05／车",
+                "source": "Taksi Helsinki",
+                "url": "https://taksihelsinki.fi/en/book-a-taxi/taxi-to-the-airport/",
+                "detail": "机场 2 号车道，固定价"
+              }
+            }
+          },
+          {
+            "time": [
               "下午",
               "15:00 - 17:30"
             ],
@@ -78,38 +112,12 @@
             "title": "赫尔辛基市中心漫步",
             "body": [
               {
-                "t": "机场列车到中央车站，先去酒店放行李。",
-                "links": []
-              },
-              {
                 "t": "参议院广场 → 赫尔辛基大教堂 → 港口街区 → Esplanadi 林荫大道",
                 "links": []
               },
               {
                 "t": "岩石教堂 Temppeliaukio · 维修闭馆，仅看外观\nOodi 中央图书馆 · 木立面与阅读层（08:00–21:00）\nPohjoisesplanadi 沿街设计店、Kämp Galleria\nMarimekko 市中心店（Aleksanterinkatu 50）与 Stockmann（Aleksanterinkatu 52）",
                 "links": []
-              },
-              {
-                "name": "Background",
-                "c": [
-                  {
-                    "name": "Paragraph",
-                    "c": [
-                      {
-                        "t": "机场 I／P 线",
-                        "links": []
-                      },
-                      {
-                        "t": "ABC 票约 ¥36／人",
-                        "links": []
-                      },
-                      {
-                        "t": "单程 27–32 分钟",
-                        "links": []
-                      }
-                    ]
-                  }
-                ]
               }
             ],
             "navigation": {
@@ -177,6 +185,10 @@
       {
         "label": "赫尔辛基机场",
         "query": "Helsinki Airport"
+      },
+      {
+        "label": "Vuorikatu 22",
+        "query": "Vuorikatu 22, 00100 Helsinki, Finland"
       },
       {
         "label": "中央车站",
@@ -547,8 +559,8 @@
         "query": "Copenhagen Airport"
       },
       {
-        "label": "Kongens Nytorv",
-        "query": "Kongens Nytorv metro Copenhagen"
+        "label": "Nørreport",
+        "query": "Nørreport Station, Copenhagen, Denmark"
       },
       {
         "label": "Aperon",
@@ -801,6 +813,35 @@
           }
         ],
         "activities": [
+          {
+            "time": [
+              "清晨"
+            ],
+            "emoji": "🧳",
+            "title": "市中心公寓 → 赫尔辛基机场",
+            "body": [],
+            "airportTransfer": {
+              "origin": "Vuorikatu 22, 00100 Helsinki, Finland",
+              "destination": "Helsinki Airport",
+              "transit": {
+                "label": "I 线列车",
+                "minutes": "50–60",
+                "price": "两人 €9.20",
+                "route": "04:15 出门，步行至中央车站。参考班次 04:36 → 05:03，行前查 HSL。",
+                "source": "HSL App",
+                "url": "https://www.hsl.fi/en/travelling/visitors/airport-train",
+                "detail": "ABC 票 €4.60／人"
+              },
+              "taxi": {
+                "label": "打车",
+                "minutes": "30–35",
+                "price": "€48／车",
+                "source": "FixuTaxi",
+                "url": "https://fixutaxi.fi/taksi-lentokentalle/",
+                "detail": "预约 04:45 出发，含 €10 预约费"
+              }
+            }
+          },
           {
             "time": [
               "上午",
@@ -3361,22 +3402,21 @@
           },
           {
             "time": [
-              "落地后",
-              "约1h"
+              "落地后"
             ],
-            "emoji": "🚇",
-            "title": "进城寄存行李",
+            "emoji": "🧳",
+            "title": "哥本哈根机场 → Aperon",
             "body": [
               {
-                "t": "乘地铁 M2 到 Kongens Nytorv，到 Aperon 寄存行李后去新港。",
+                "t": "在 Pustervig 8 寄存行李，再去新港。",
                 "links": []
               }
             ],
             "navigation": {
               "locations": [
                 {
-                  "label": "Kongens Nytorv",
-                  "query": "Kongens Nytorv metro Copenhagen"
+                  "label": "Nørreport",
+                  "query": "Nørreport Station, Copenhagen, Denmark"
                 },
                 {
                   "label": "Aperon",
@@ -3384,6 +3424,27 @@
                 }
               ],
               "description": ""
+            },
+            "airportTransfer": {
+              "origin": "Copenhagen Airport",
+              "destination": "Pustervig 8, 1126 København, Denmark",
+              "transit": {
+                "label": "M2 地铁",
+                "minutes": "25–35",
+                "price": "两人 100 DKK",
+                "route": "T3 往 Vanløse → Nørreport，步行 5 分钟。",
+                "source": "3 区票",
+                "url": "https://dinoffentligetransport.dk/en/how-to-travel/airport",
+                "detail": "50 DKK／人，含机场附加费"
+              },
+              "taxi": {
+                "label": "打车",
+                "minutes": "20–30",
+                "price": "约 290–370 DKK／车",
+                "source": "TAXA 4×35",
+                "url": "https://taxa.dk/en/prices/",
+                "detail": "周五日间，含机场接客费"
+              }
             }
           },
           {
@@ -3580,14 +3641,14 @@
           },
           {
             "time": [
-              "晚上",
-              "17:30"
+              "傍晚",
+              "原定 17:30"
             ],
             "emoji": "✈️",
-            "title": "取行李 → 哥本哈根机场 ✈️ 上海",
+            "title": "Aperon 取行李 → 哥本哈根机场",
             "body": [
               {
-                "t": "预计 18:00 到机场。",
+                "t": "20:00 飞上海，建议 16:15 取行李，17:00 前到机场。",
                 "links": []
               }
             ],
@@ -3604,13 +3665,27 @@
               ],
               "description": ""
             },
-            "drives": [
-              {
-                "label": "🚗 市中心 → 哥本哈根机场 · 30m",
-                "duration": "30m",
-                "url": "https://www.google.com/maps/search/?api=1&query=%E5%B8%82%E4%B8%AD%E5%BF%83%20%E2%86%92%20%E5%93%A5%E6%9C%AC%E5%93%88%E6%A0%B9%E6%9C%BA%E5%9C%BA"
+            "airportTransfer": {
+              "origin": "Pustervig 8, 1126 København, Denmark",
+              "destination": "Copenhagen Airport",
+              "transit": {
+                "label": "M2 地铁",
+                "minutes": "25–35",
+                "price": "两人 100 DKK",
+                "route": "步行约 5 分钟到 Nørreport，坐至 Lufthavnen（T3）。",
+                "source": "3 区票",
+                "url": "https://dinoffentligetransport.dk/en/how-to-travel/airport",
+                "detail": "50 DKK／人，含机场附加费"
+              },
+              "taxi": {
+                "label": "打车",
+                "minutes": "20–30",
+                "price": "约 320–410 DKK／车",
+                "source": "TAXA 4×35",
+                "url": "https://taxa.dk/en/prices/",
+                "detail": "周末计价"
               }
-            ]
+            }
           }
         ]
       },
@@ -3642,6 +3717,11 @@
       }
     ],
     "notes": [],
-    "mapAliases": []
+    "mapAliases": [
+      {
+        "label": "Pustervig 8",
+        "query": "Pustervig 8, 1126 København, Denmark"
+      }
+    ]
   }
 ]

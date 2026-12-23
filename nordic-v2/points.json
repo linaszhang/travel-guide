@@ -1335,15 +1335,16 @@
     "mapLabel": "阿美琳堡宫"
   },
   {
-    "query": "Kongens Nytorv Copenhagen",
-    "name": "Kongens Nytorv 地铁站",
+    "query": "Nørreport Station, Copenhagen, Denmark",
+    "name": "Nørreport 地铁站",
     "days": [
-      14
+      14,
+      15
     ],
     "kind": "transport",
     "coord": [
-      12.5859632,
-      55.6804191
+      12.57167,
+      55.68333
     ],
     "id": "p75",
     "countryName": "丹麦",
@@ -1352,9 +1353,9 @@
     "image": "../nordic/assets/day-15-0.jpg",
     "imageLabel": "Nyhavn 新港",
     "imageSource": "https://foreverkaren.com/travel/copenhagen-cruise-port/",
-    "description": "去新港坐 M2。地铁全天运行，班次查 Rejseplanen。往中央车站可坐火车。",
+    "description": "步行约 5 分钟到 Aperon。去机场坐 M2，往 Lufthavnen 方向。",
     "rating": null,
-    "mapLabel": "国王新广场站"
+    "mapLabel": "Nørreport 站"
   },
   {
     "query": "Copenhagen Central Station",

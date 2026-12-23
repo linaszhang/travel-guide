@@ -317,3 +317,23 @@ body.budget-calculation-open{overflow:hidden}
 .geo-city .city-label-name{font-size:11px;line-height:15px;font-weight:600}
 .geo-city .city-label-days{font-size:9px;line-height:13px;color:#bcdbd4;font-variant-numeric:tabular-nums}
 @media(max-width:860px){#home-map{height:385px}}
+
+/* Airport transfers in the daily timeline */
+.airport-transfer{margin:8px 0 0;padding:0 14px;border-radius:10px;background:#f6f5f0;font-size:12px;line-height:1.7;color:#645f56;font-variant-numeric:tabular-nums}
+.transfer-option{padding:11px 0;overflow-wrap:anywhere}
+.transfer-option+.transfer-option{border-top:1px solid #e1dfd6}
+.transfer-line{display:flex;align-items:baseline;gap:2px 10px;flex-wrap:wrap;color:var(--ink);font-size:13px}
+.transfer-line>*{white-space:nowrap}
+.transfer-mode{font-weight:600;color:var(--accent);text-decoration:none}
+.transfer-mode:hover,.transfer-mode:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.transfer-line strong{margin-left:auto;font-weight:600}
+.transfer-option p{margin:3px 0 0;text-wrap:pretty}
+@media(max-width:860px){
+  .airport-transfer{padding:0 10px}
+  .transfer-option{padding:9px 0}
+  .transfer-line{font-size:12px;column-gap:7px}
+}
+@media(max-width:370px){
+  .airport-transfer{margin-left:-36px;padding:0 8px}
+  .transfer-line{column-gap:4px}
+}
