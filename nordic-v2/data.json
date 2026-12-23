@@ -87,16 +87,16 @@
               "transit": {
                 "label": "I / P 列车",
                 "minutes": "40–50",
-                "price": "两人 €9.20",
+                "price": "两人约 ¥69",
                 "route": "坐到中央车站，步行约 5 分钟到公寓。",
                 "source": "HSL App",
                 "url": "https://www.hsl.fi/en/travelling/visitors/airport-train",
-                "detail": "ABC 票 €4.60／人"
+                "detail": "ABC 票约 ¥34.5／人"
               },
               "taxi": {
                 "label": "打车",
                 "minutes": "30–35",
-                "price": "€38.05／车",
+                "price": "约 ¥285／车",
                 "source": "Taksi Helsinki",
                 "url": "https://taksihelsinki.fi/en/book-a-taxi/taxi-to-the-airport/",
                 "detail": "机场 2 号车道，固定价"
@@ -826,19 +826,19 @@
               "transit": {
                 "label": "I 线列车",
                 "minutes": "50–60",
-                "price": "两人 €9.20",
+                "price": "两人约 ¥69",
                 "route": "04:15 出门，步行至中央车站。参考班次 04:36 → 05:03，行前查 HSL。",
                 "source": "HSL App",
                 "url": "https://www.hsl.fi/en/travelling/visitors/airport-train",
-                "detail": "ABC 票 €4.60／人"
+                "detail": "ABC 票约 ¥34.5／人"
               },
               "taxi": {
                 "label": "打车",
                 "minutes": "30–35",
-                "price": "€48／车",
+                "price": "约 ¥360／车",
                 "source": "FixuTaxi",
                 "url": "https://fixutaxi.fi/taksi-lentokentalle/",
-                "detail": "预约 04:45 出发，含 €10 预约费"
+                "detail": "预约 04:45 出发，含约 ¥75 预约费"
               }
             }
           },
@@ -3431,16 +3431,16 @@
               "transit": {
                 "label": "M2 地铁",
                 "minutes": "25–35",
-                "price": "两人 100 DKK",
+                "price": "两人约 ¥100",
                 "route": "T3 往 Vanløse → Nørreport，步行 5 分钟。",
                 "source": "3 区票",
                 "url": "https://dinoffentligetransport.dk/en/how-to-travel/airport",
-                "detail": "50 DKK／人，含机场附加费"
+                "detail": "约 ¥50／人，含机场附加费"
               },
               "taxi": {
                 "label": "打车",
                 "minutes": "20–30",
-                "price": "约 290–370 DKK／车",
+                "price": "约 ¥290–370／车",
                 "source": "TAXA 4×35",
                 "url": "https://taxa.dk/en/prices/",
                 "detail": "周五日间，含机场接客费"
@@ -3671,16 +3671,16 @@
               "transit": {
                 "label": "M2 地铁",
                 "minutes": "25–35",
-                "price": "两人 100 DKK",
+                "price": "两人约 ¥100",
                 "route": "步行约 5 分钟到 Nørreport，坐至 Lufthavnen（T3）。",
                 "source": "3 区票",
                 "url": "https://dinoffentligetransport.dk/en/how-to-travel/airport",
-                "detail": "50 DKK／人，含机场附加费"
+                "detail": "约 ¥50／人，含机场附加费"
               },
               "taxi": {
                 "label": "打车",
                 "minutes": "20–30",
-                "price": "约 320–410 DKK／车",
+                "price": "约 ¥320–410／车",
                 "source": "TAXA 4×35",
                 "url": "https://taxa.dk/en/prices/",
                 "detail": "周末计价"

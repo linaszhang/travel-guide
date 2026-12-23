@@ -328,7 +328,7 @@ function initializeItinerary(payload){flightMonitorData=payload['flight-monitor'
 Promise.resolve().then(async()=>{
  const inline=document.getElementById('itinerary-bootstrap');
  if(inline){const payload=JSON.parse(inline.textContent);inline.remove();initializeItinerary(payload);return;}
- const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=58'),loadItineraryJSON('../nordic-v2/points.json?v=33'),loadItineraryJSON('../nordic-v2/stays.json?v=37'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
+ const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=59'),loadItineraryJSON('../nordic-v2/points.json?v=33'),loadItineraryJSON('../nordic-v2/stays.json?v=37'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
  initializeItinerary({data,points,stays,experiences});
 }).catch(loadingFailure);
 
