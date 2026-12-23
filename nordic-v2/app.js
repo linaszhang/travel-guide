@@ -15,11 +15,54 @@ let placeAliases=[],placePattern=null;
 const mapPlaceIds=new Map();
 function mapPlaceParam(query,role){const id=mapPlaceIds.get(query);return id?'&'+role+'_place_id='+encodeURIComponent(id):'';}
 const mapsURL=query=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)+mapPlaceParam(query,'query');
+const shoppingLinks=new Map();
+function addShoppingLinks(aliases){
+  shoppingLinks.clear();
+  for(const point of points){
+    if(!point.shops)continue;
+    const register=(label,index)=>{
+      aliases.set(label,point.query);
+      shoppingLinks.set(label,{point,index});
+    };
+    for(const label of point.dailyLabels||[])register(label,0);
+    point.shops.forEach((shop,index)=>{
+      for(const label of shop.dailyLabels||[])register(label,index);
+    });
+  }
+}
 function buildPlaceLinks(){mapPlaceIds.clear();for(const p of points)if(p.placeId)mapPlaceIds.set(p.query,p.placeId);const cities=new Set(['Helsinki Finland','Rovaniemi Finland','Tromso Norway','Reykjavik Iceland','Copenhagen Denmark','Shanghai China','Milan Italy']);const aliases=new Map(),add=(label,query)=>{if(!cities.has(query)&&label&&(label.length>1||label==='Å')&&!aliases.has(label))aliases.set(label,query);};for(const c of countries)for(const p of c.mapAliases||[])add(p.label,p.query);for(const p of points){const name=p.name.replace(/（.*?）/g,'');add(name,p.query);const latin=name.match(/^([\p{Script=Latin}\d .’'／·()-]+?)\s+(?=[\u3400-\u9fff])/u);if(latin)add(latin[1].trim(),p.query);const chinese=name.match(/([\u3400-\u9fff][\u3400-\u9fff\s]*)$/);if(chinese&&chinese[1].trim().length>2&&!/^(海滩|观景台|渔村|购物街|地铁站|集合点|住宿区域|徒步起点|冰川徒步区域|峡湾|主街|百货|黄色渔屋|红色渔屋|桥梁)$/.test(chinese[1]))add(chinese[1].trim(),p.query);}
 const extra={'p1':['中央车站'],'p3':['大教堂外观'],'p4':['港口街区','赫尔辛基 · 南港'],'p5':['Esplanadi'],'p6':['Marimekko'],'p8':['Stockmann'],'p10':['Liberty or Death'],'p11':['老市场'],'p12':['Design District'],'p14':['岩石教堂','Temppeliaukio Church'],'p16':['树怪森林','Riisitunturi 森林公园'],'p18':['Apukka','Apukka 私人湖畔桑拿与冰浴'],'p19':['圣诞老人集市'],'p21':['Ersfjordbotn'],'p23':['Storgata'],'p25':['Radisson Blu'],'p26':['Kvaløya','鲸岛'],'p30':['Mefjordvær'],'p40':['斯沃尔维尔'],'p42':['亨宁斯维尔'],'p44':['雷纳'],'p49':['Å'],'p51':['凯夫拉维克机场（KEF）','凯夫拉维克机场'],'p52':['雷克雅未克'],'p55':['Seljalandsfoss'],'p56':['斯科加瀑布'],'p58':['维克','Vík'],'p63':['斯卡夫塔山'],'p65':['Hof 村','Hof'],'p68':['冰河湖'],'p69':['钻石沙滩'],'p71':['Blue Lagoon','蓝湖'],'p74':['阿美琳堡宫','Amalienborg','Amalienborg Palace'],'p77':['丹麦设计博物馆','Designmuseum Danmark'],'p78':['Strøget'],'p79':['路易斯安那现代艺术博物馆','Louisiana','Louisiana Museum of Modern Art'],'p80':['Torvehallerne','TorvehallerneKBH'],'p81':['Rosenborg'],'p83':['Nørrebro','Nørrebro／Jægersborggade'],'p84':['Vesterbro','Vesterbro／Istedgade']};for(const [id,labels] of Object.entries(extra)){const p=points.find(x=>x.id===id);if(p)labels.forEach(label=>add(label,p.query));}
 for(const [label,query] of Object.entries({'赫尔辛基':'Helsinki Finland','罗瓦涅米':'Rovaniemi Finland','特罗姆瑟':'Tromso Norway','塞尼亚岛':'Senja Norway','塞尼亚':'Senja Norway','罗弗敦群岛':'Lofoten Norway','罗弗敦岛':'Lofoten Norway','罗弗敦':'Lofoten Norway','哥本哈根':'Copenhagen Denmark','上海':'Shanghai China','米兰':'Milan Italy','Pohjoisesplanadi':'Pohjoisesplanadi Helsinki','Aleksanterinkatu 50':'Aleksanterinkatu 50 Helsinki','Aleksanterinkatu 52':'Aleksanterinkatu 52 Helsinki','Fredrikinkatu':'Fredrikinkatu Helsinki','Erottaja':'Erottaja Helsinki','Keramiker Inge Vincents':'Keramiker Inge Vincents Copenhagen','Ladyfingers':'Ladyfingers Copenhagen','Coffee Collective':'Coffee Collective Jaegersborggade Copenhagen','Kyoto':'Kyoto Istedgade 95 Copenhagen','Víkurkirkja 维克教堂外观':'Vikurkirkja Vik Iceland','Kirkjubæjarklaustur 教堂镇':'Kirkjubaejarklaustur Iceland'}))add(label,query);
+addShoppingLinks(aliases);
 placeAliases=[...aliases].sort((a,b)=>b[0].length-a[0].length);placePattern=new RegExp(placeAliases.map(([label])=>label.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'gu');}
-function placeText(text,links=[]){if(!placePattern)return esc(text);const lookup=new Map(placeAliases),pattern=new RegExp(placePattern.source,'gu');let html='',last=0;for(const match of text.matchAll(pattern)){const label=match[0],i=match.index,before=text[i-1]||'',after=text[i+label.length]||'';if((/[\p{Script=Latin}\d]/u.test(label[0])&&/[\p{Script=Latin}\d]/u.test(before))||(/[\p{Script=Latin}\d]/u.test(label.at(-1))&&/[\p{Script=Latin}\d]/u.test(after)))continue;html+=esc(text.slice(last,i))+`<a class="place-link" href="${esc(mapsURL(lookup.get(label)))}" target="_blank" rel="noopener" aria-label="在 Google Maps 中打开${esc(label)}">${esc(label)}</a>`;last=i+label.length;}return html+esc(text.slice(last));}
+function placeText(text,links=[]){
+  if(!placePattern)return esc(text);
+  const lookup=new Map(placeAliases),pattern=new RegExp(placePattern.source,'gu');
+  let html='',last=0;
+  for(const match of text.matchAll(pattern)){
+    const label=match[0],i=match.index,before=text[i-1]||'',after=text[i+label.length]||'';
+    const word=/[\p{Script=Latin}\d]/u;
+    if((word.test(label[0])&&word.test(before))||(word.test(label.at(-1))&&word.test(after)))continue;
+    // A numbered address inside a different venue's directions is not a shopping stop.
+    if(label==='Laugavegur'&&/^\s+\d/.test(text.slice(i+label.length)))continue;
+    if(label==='主街'&&view.num!==2)continue;
+    html+=esc(text.slice(last,i));
+    html+=shoppingLinks.has(label)
+      ?`<button type="button" class="place-link shop-stop" data-shop-stop="${esc(label)}" aria-haspopup="dialog" aria-label="查看${esc(label)}详情">${esc(label)}</button>`
+      :`<a class="place-link" href="${esc(mapsURL(lookup.get(label)))}" target="_blank" rel="noopener" aria-label="在 Google Maps 中打开${esc(label)}">${esc(label)}</a>`;
+    last=i+label.length;
+  }
+  return html+esc(text.slice(last));
+}
+document.addEventListener('click',event=>{
+  const trigger=event.target.closest('[data-shop-stop]');
+  if(!trigger)return;
+  const stop=shoppingLinks.get(trigger.dataset.shopStop);
+  if(!stop)return;
+  const {point,index}=stop;
+  const visitDays=[...new Set([...point.days,view.num].filter(Boolean))].sort((a,b)=>a-b);
+  openPoint({...point,days:visitDays},index,trigger);
+});
 function inlineText(text,links=[],emphasize=false){const colon=text.indexOf('：');if(emphasize&&colon>=0&&colon<75)return `<strong>${placeText(text.slice(0,colon+1),links)}</strong>${placeText(text.slice(colon+1),links)}`;return placeText(text,links);}
 function textHTML(node){return node.t.split('\n').map(line=>`<span class="text-line">${inlineText(line,node.links||[],true)}</span>`).join('');}
 function renderCopy(n){if(!n.t||/官网\s*[／/]\s*详情/.test(n.t))return '';const lines=n.t.split('\n').filter(Boolean);if(lines.length>1)return `<ul class="copy copy-list">${lines.map(line=>`<li>${inlineText(line,n.links||[],true)}</li>`).join('')}</ul>`;return `<p class="copy">${textHTML(n)}</p>`;}
@@ -304,7 +347,7 @@ for(const {point,numbers} of stopsByPlace.values()){
 updateRouteControl(obj);}
 
 function openMap(id){const origin=maps.find(x=>x.id===id);if(!origin)return;lastFocus=document.activeElement;expandedPoints=origin.activePoints||origin.pts;$('#map-modal').hidden=false;$('#map-modal-title').textContent=origin.title;$('#map-list').classList.toggle('closed',innerWidth<=860);$('#points-toggle').setAttribute('aria-expanded',String(innerWidth>860));$('#point-search').value='';document.body.style.overflow='hidden';const expandedMap=createMap('expanded-map',origin.pts,origin.title,true,origin.routeCountry?.id,origin.dayNumber);if(origin.routeVisible){expandedMap.routeDay=origin.routeDay;showCountryRoutes(expandedMap,true);}renderPointList();$('#map-close').focus();}
-function closeMap(){if($('#map-modal').hidden)return;if(expanded){expanded.map.remove();expanded=null;}$('#map-modal').hidden=true;document.body.style.overflow='';if(lastFocus?.isConnected)lastFocus.focus();}
+function closeMap(){if($('#map-modal').hidden)return;if(expanded){expanded.map.remove();expanded=null;}$('#map-modal').hidden=true;document.body.style.overflow='';if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true});}
 const foldPlace=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/ø/g,'o').trim();
 function renderPointList(query=''){const words=foldPlace(query).split(/\s+/);const found=expandedPoints.filter(p=>{const text=foldPlace([p.name,p.mapLabel,p.query,...(p.searchTerms||[])].join(' '));return words.every(w=>text.includes(w));});$('#point-count').textContent=`${found.length} 个`;$('#point-items').innerHTML=found.map(p=>`<button class="point-item" data-point="${p.id}"><img src="${p.image}" alt="${esc(p.imageLabel)}" loading="lazy"><span><strong>${esc(p.name)}</strong><small>${esc(p.kind==='optional'?'备选／冬季有条件开放':p.kind==='airport'?'机场':p.kind==='transport'?'交通与集合点':p.kind==='stay'?'住宿区域':'行程点位')} · DAY ${p.days.map(n=>String(n).padStart(2,'0')).join(' / ')}</small></span></button>`).join('')||'<p style="padding:24px">没有找到匹配的点位</p>';}
 function visitLink(text,query){
@@ -315,7 +358,7 @@ function pointVisitHTML(p){
   if(!v)return '';
   const anchor=p.core&&points.find(pt=>pt.id===cityVisitStops[p.id.slice(5)]);
   const title=anchor&&anchor.id!=='p-reystays'?`<strong>${esc(anchor.name)}</strong>`:'';
-  return `<dl class="visit-list"><dt>${p.core?'推荐':'玩法'}</dt><dd>${title}${esc(v.do)}</dd><dt>顺路</dt><dd>${visitLink(v.near,v.query)}</dd></dl>`;
+  return `<dl class="visit-list"><dt>${p.core?'推荐':'玩法'}</dt><dd>${title}${esc(v.do)}${p.hoursSource?` <a class="visit-link" href="${esc(p.hoursSource)}" target="_blank" rel="noopener noreferrer">营业时间 ↗</a>`:''}</dd><dt>顺路</dt><dd>${visitLink(v.near,v.query)}</dd></dl>`;
 }
 function pointStayHTML(p){
   if(p.core||!p.stayId)return '';
@@ -328,24 +371,27 @@ function shopLink(shop){
   return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)+(shop.placeId?'&query_place_id='+encodeURIComponent(shop.placeId):'');
 }
 function shopCaption(shop){
-  return `<span class="shop-name"><strong>${esc(shop.name)}</strong><small>${esc(shop.product)}</small></span><span class="shop-score">Google <span aria-hidden="true">★</span> <b>${shop.rating.toFixed(1)}</b> ↗</span>`;
+  return `<span class="shop-name"><strong>${esc(shop.name)}</strong><small>${esc(shop.product)}</small></span><a class="shop-score" href="${esc(shopLink(shop))}" aria-label="在 Google Maps 中查看${esc(shop.name)}，评分 ${shop.rating.toFixed(1)}" target="_blank" rel="noopener noreferrer">Google <span aria-hidden="true">★</span> <b>${shop.rating.toFixed(1)}</b> ↗</a>`;
 }
 function shopCredit(shop){
   return `<a href="${esc(shop.source)}" target="_blank" rel="noopener noreferrer">图源 · ${esc(shop.credit)} ↗</a><br>${esc(shop.location)} · Google 评分 · ${esc(shop.checked)}`;
 }
 function shopGalleryHTML(p,closeButton=''){
-  const first=p.shops[0],n=p.shops.length;
+  const first=p.shops[0],n=p.shops.length,oneStore=p.shops.every(s=>s.name===first.name);
   const control=(dir,label)=>`<button type="button" class="shop-step" data-shop-step="${dir}" aria-label="${label}"><span><svg viewBox="0 0 24 24" aria-hidden="true" width="19" height="19"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>`;
   return `<div class="point-cover shop-gallery" role="group" aria-roledescription="轮播图" aria-label="${esc(p.name)} · 店内商品" data-shop-index="0">
     ${closeButton}
-    <div class="shop-track" aria-hidden="true">${p.shops.map((s,i)=>`<img src="${esc(s.image)}" alt="${esc(s.name)} · ${esc(s.product)}" draggable="false" fetchpriority="${i?'low':'high'}" style="object-position:${esc(s.position||'50% 50%')}">`).join('')}</div>
-    ${p.shopContext?`<span class="shop-context">${esc(p.shopContext)}</span>`:''}
-    ${control(-1,'上一家')}${control(1,'下一家')}
-    <a class="shop-caption" href="${esc(shopLink(first))}" target="_blank" rel="noopener noreferrer" aria-live="polite" aria-atomic="true">${shopCaption(first)}</a>
-    <div class="shop-dots" role="group" aria-label="选择店铺">${p.shops.map((s,i)=>`<button type="button" data-shop-at="${i}" aria-label="第 ${i+1} 家，共 ${n} 家，${esc(s.name)}" aria-pressed="${i===0}"></button>`).join('')}</div>
+    <button type="button" class="shop-browse" aria-haspopup="dialog" aria-label="查看全部 ${n} 张商品照片">
+      <span class="shop-track" aria-hidden="true">${p.shops.map((s,i)=>`<img src="${esc(s.image)}" alt="${esc(s.name)} · ${esc(s.product)}" draggable="false" fetchpriority="${i?'low':'high'}" style="object-position:${esc(s.position||'50% 50%')}">`).join('')}</span>
+      <span class="shop-context">${p.shopContext?esc(p.shopContext)+' · ':''}全部 ${n} 张</span>
+    </button>
+    ${control(-1,oneStore?'上一张':'上一家')}${control(1,oneStore?'下一张':'下一家')}
+    <div class="shop-caption" aria-live="polite" aria-atomic="true">${shopCaption(first)}</div>
+    <div class="shop-dots" role="group" aria-label="选择商品照片">${p.shops.map((s,i)=>`<button type="button" data-shop-at="${i}" aria-label="第 ${i+1} 张，共 ${n} 张，${esc(s.name)} · ${esc(s.product)}" aria-pressed="${i===0}"></button>`).join('')}</div>
   </div>`;
 }
-function bindShopGallery(sheet,shops){
+function bindShopGallery(sheet,point,initial=0){
+  const shops=point.shops;
   const gallery=sheet.querySelector('.shop-gallery');
   if(!gallery)return;
   const track=gallery.querySelector('.shop-track'),caption=gallery.querySelector('.shop-caption'),credit=sheet.querySelector('.shop-credit');
@@ -358,9 +404,11 @@ function bindShopGallery(sheet,shops){
     track.style.transform=`translateX(${-100*current}%)`;
     dots.forEach((dot,i)=>dot.setAttribute('aria-pressed',String(i===current)));
     caption.innerHTML=shopCaption(shop);
-    caption.href=shopLink(shop);
     credit.innerHTML=shopCredit(shop);
   }
+  if(initial)show(initial);
+  const browse=gallery.querySelector('.shop-browse');
+  browse.addEventListener('click',()=>openPhotoGrid(point.name,shops,{onSelect:show,trigger:browse}));
   gallery.addEventListener('click',event=>{
     const btn=event.target.closest('[data-shop-step],[data-shop-at]');
     if(btn)show(btn.hasAttribute('data-shop-at')?Number(btn.dataset.shopAt):current+Number(btn.dataset.shopStep));
@@ -393,8 +441,8 @@ function pointImageCreditHTML(p){
   const main=!p.shops||p.shopInline?`<p style="font-size:10px">图片：${esc(p.imageLabel)}${p.imageReference?'（参考图）':''}${p.imageSource?` · <a href="${esc(p.imageSource)}" target="_blank" rel="noopener noreferrer">查看来源</a>`:''}</p>`:'';
   return main+(p.shops?`<p class="shop-credit">${shopCredit(p.shops[0])}</p>`:'');
 }
-function openPoint(p){
-  lastFocus=document.activeElement;
+function openPoint(p,initial=0,trigger=document.activeElement){
+  lastFocus=trigger;
   const sheet=$('#point-sheet');
   $('#point-scrim').hidden=false;
   sheet.hidden=false;
@@ -410,18 +458,18 @@ function openPoint(p){
     <a class="google-button" href="${esc(gmap)}" target="_blank" rel="noopener noreferrer">Google Maps · 位置与评分 ↗</a>
     <a class="secondary-google" href="${esc(directions)}" target="_blank" rel="noopener noreferrer">路线导航 ↗</a>
     ${pointImageCreditHTML(p)}</div>`;
-  if(p.shops)bindShopGallery(sheet,p.shops);
+  if(p.shops)bindShopGallery(sheet,p,initial);
   document.body.style.overflow='hidden';
   sheet.scrollTop=0;
   $('#point-sheet button').focus();
 }
-function closePoint(){if($('#point-sheet').hidden)return;$('#point-sheet').hidden=true;$('#point-scrim').hidden=true;if($('#map-modal').hidden)document.body.style.overflow='';if(lastFocus?.isConnected)lastFocus.focus();}
+function closePoint(){if($('#point-sheet').hidden)return;$('#point-sheet').hidden=true;$('#point-scrim').hidden=true;if($('#map-modal').hidden)document.body.style.overflow='';if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true});}
 function openNav(){$('#sidebar').classList.add('open');$('#nav-scrim').hidden=false;document.body.style.overflow='hidden';$('#sidebar .home-icon').focus();}
 function closeNav(){keepNavOnRoute=false;$('#sidebar').classList.remove('open');$('#nav-scrim').hidden=true;if($('#map-modal').hidden&&$('#point-sheet').hidden)document.body.style.overflow='';}
-document.addEventListener('click',e=>{const project=e.target.closest('a.budget-project,a.flight-monitor-entry');const budgetBack=e.target.closest('a[href="#budget"]');if(!e.defaultPrevented&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&(e.button===0||e.button===undefined)&&(project&&view.type==='budget'||budgetBack&&['stay','experience','car','flights'].includes(view.type))){const href=(project||budgetBack).getAttribute('href');if(project)rememberBudgetPosition(href);e.preventDefault();history.pushState(null,'',href);route();}const exp=e.target.closest('[data-expand]');if(exp)openMap(exp.dataset.expand);const pt=e.target.closest('[data-point]');if(pt){const p=expandedPoints.find(p=>p.id===pt.dataset.point)||points.find(p=>p.id===pt.dataset.point);if(expanded){expanded.map.flyTo([p.coord[1],p.coord[0]],Math.max(expanded.map.getZoom(),12),{duration:.5});}openPoint(p);}if(e.target.closest('[data-close-point]'))closePoint();const st=e.target.closest('[data-side-country]');if(st){setCountry(st.dataset.sideCountry);if(view.type!=='home'){const nextHash=(['hikes','hike'].includes(view.type)?'#hikes/':['restaurants','restaurant'].includes(view.type)?'#restaurants/':['attractions','attraction','country-intro'].includes(view.type)?'#attractions/':'#country/')+st.dataset.sideCountry;keepNavOnRoute=location.hash!==nextHash&&$('#sidebar').classList.contains('open');location.hash=nextHash;}else if(innerWidth>860){scrollCountry(st.dataset.sideCountry);}}const ht=e.target.closest('[data-home-country]');if(ht)scrollCountry(ht.dataset.homeCountry);if(e.target.closest('#sidebar a'))closeNav();});
+document.addEventListener('click',e=>{const project=e.target.closest('a.budget-project,a.flight-monitor-entry');const budgetBack=e.target.closest('a[href="#budget"]');if(!e.defaultPrevented&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&(e.button===0||e.button===undefined)&&(project&&view.type==='budget'||budgetBack&&['stay','experience','car','flights'].includes(view.type))){const href=(project||budgetBack).getAttribute('href');if(project)rememberBudgetPosition(href);e.preventDefault();history.pushState(null,'',href);route();}const exp=e.target.closest('[data-expand]');if(exp)openMap(exp.dataset.expand);const pt=e.target.closest('[data-point]');if(pt){const p=expandedPoints.find(p=>p.id===pt.dataset.point)||points.find(p=>p.id===pt.dataset.point);if(expanded){expanded.map.flyTo([p.coord[1],p.coord[0]],Math.max(expanded.map.getZoom(),12),{duration:.5});}openPoint(p);}if(e.target.closest('[data-close-point]')||e.target.closest('[data-point-day]')?.hash===location.hash)closePoint();const st=e.target.closest('[data-side-country]');if(st){setCountry(st.dataset.sideCountry);if(view.type!=='home'){const nextHash=(['hikes','hike'].includes(view.type)?'#hikes/':['restaurants','restaurant'].includes(view.type)?'#restaurants/':['attractions','attraction','country-intro'].includes(view.type)?'#attractions/':'#country/')+st.dataset.sideCountry;keepNavOnRoute=location.hash!==nextHash&&$('#sidebar').classList.contains('open');location.hash=nextHash;}else if(innerWidth>860){scrollCountry(st.dataset.sideCountry);}}const ht=e.target.closest('[data-home-country]');if(ht)scrollCountry(ht.dataset.homeCountry);if(e.target.closest('#sidebar a'))closeNav();});
 function scrollCountry(id){setCountry(id);navLock=true;$('#section-'+id)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});setTimeout(()=>navLock=false,1000);}
 $('#menu-open').onclick=openNav;$('#nav-scrim').onclick=closeNav;$('#map-close').onclick=closeMap;$('#point-scrim').onclick=closePoint;$('#points-toggle').onclick=()=>{$('#map-list').classList.toggle('closed');$('#points-toggle').setAttribute('aria-expanded',String(!$('#map-list').classList.contains('closed')));setTimeout(()=>expanded?.map.invalidateSize(),260);};$('#point-search').oninput=e=>renderPointList(e.target.value);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#point-sheet').hidden)closePoint();else if(!$('#map-modal').hidden)closeMap();else closeNav();}if(e.key==='Tab'){const scope=!$('#point-sheet').hidden?$('#point-sheet'):!$('#map-modal').hidden?$('#map-modal'):$('#sidebar').classList.contains('open')?$('#sidebar'):null;if(scope){const focusable=[...scope.querySelectorAll('a,button,input,[tabindex="0"]')].filter(n=>n.getClientRects().length);const first=focusable[0],last=focusable.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}}}});
+document.addEventListener('keydown',e=>{if(e.target.closest?.('dialog[open]'))return;if(e.key==='Escape'){if(!$('#point-sheet').hidden)closePoint();else if(!$('#map-modal').hidden)closeMap();else closeNav();}if(e.key==='Tab'){const scope=!$('#point-sheet').hidden?$('#point-sheet'):!$('#map-modal').hidden?$('#map-modal'):$('#sidebar').classList.contains('open')?$('#sidebar'):null;if(scope){const focusable=[...scope.querySelectorAll('a,button,input,[tabindex="0"]')].filter(n=>n.getClientRects().length);const first=focusable[0],last=focusable.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}}}});
 window.addEventListener('hashchange',route);
 // Cache immutable, versioned itinerary data separately from personal packing state.
 const itineraryCachePrefix='nordic-public-data:';
@@ -443,7 +491,7 @@ function initializeItinerary(payload){flightMonitorData=payload['flight-monitor'
 Promise.resolve().then(async()=>{
  const inline=document.getElementById('itinerary-bootstrap');
  if(inline){const payload=JSON.parse(inline.textContent);inline.remove();initializeItinerary(payload);return;}
- const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=60'),loadItineraryJSON('../nordic-v2/points.json?v=35'),loadItineraryJSON('../nordic-v2/stays.json?v=38'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
+ const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=60'),loadItineraryJSON('../nordic-v2/points.json?v=36'),loadItineraryJSON('../nordic-v2/stays.json?v=38'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
  initializeItinerary({data,points,stays,experiences});
 }).catch(loadingFailure);
 
@@ -524,12 +572,27 @@ document.addEventListener('click',event=>{const photo=event.target.closest('[dat
 document.addEventListener('keydown',event=>{if(event.target.closest?.('.stay-gallery')&&['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();selectStayPhoto(Number($('.stay-gallery').dataset.photoIndex)+(event.key==='ArrowRight'?1:-1));}});
 
 function closeStayLightbox(){const box=document.getElementById('stay-lightbox');if(!box)return;const focus=box.returnFocus;box.close();box.remove();focus?.focus({preventScroll:true});}
-function openStayLightbox(photos,index,returnFocus){
+function openPhotoLightbox(photos,index,returnFocus,onSelect){
  closeStayLightbox();
- const box=document.createElement('dialog');box.id='stay-lightbox';box.className='stay-lightbox';box.returnFocus=returnFocus;box.setAttribute('aria-label','全屏查看住宿照片');
+ const box=document.createElement('dialog');box.id='stay-lightbox';box.className='stay-lightbox';box.returnFocus=returnFocus;box.setAttribute('aria-label',onSelect?'全屏查看商品照片':'全屏查看住宿照片');
  box.innerHTML=`<header class="stay-lightbox-header"><span class="stay-lightbox-count" aria-live="polite"></span><button class="stay-lightbox-close" aria-label="关闭全屏照片"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><div class="stay-lightbox-stage"><img alt="" draggable="false" decoding="async"><button class="stay-lightbox-arrow prev" aria-label="上一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><button class="stay-lightbox-arrow next" aria-label="下一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div><p class="stay-lightbox-caption" aria-live="polite"></p>`;
  const img=box.querySelector('img');let current=index,start=null;
- const show=i=>{current=(i+photos.length)%photos.length;const p=photos[current];img.removeAttribute('srcset');img.src=stayPhotoSrc(p);img.alt=p.caption||p.label||'';box.querySelector('.stay-lightbox-count').textContent=`${current+1} / ${photos.length}`;box.querySelector('.stay-lightbox-caption').textContent=img.alt;selectStayPhoto(current);if(photos.length>1){for(const n of [-1,1]){const preload=new Image();preload.src=stayPhotoSrc(photos[(current+n+photos.length)%photos.length]);}}};
+ const fullSrc=p=>onSelect?p.image:stayPhotoSrc(p);
+ const show=i=>{
+   current=(i+photos.length)%photos.length;
+   const p=photos[current];
+   img.src=fullSrc(p);
+   img.alt=onSelect?`${p.name} · ${p.product}`:p.caption||p.label||'';
+   box.querySelector('.stay-lightbox-count').textContent=`${current+1} / ${photos.length}`;
+   const caption=box.querySelector('.stay-lightbox-caption');
+   if(onSelect)caption.innerHTML=`<strong>${esc(p.name)}</strong> <span>Google ★ ${p.rating.toFixed(1)}</span><small>${esc(p.product)}</small>`;
+   else caption.textContent=img.alt;
+   (onSelect||selectStayPhoto)(current);
+   if(photos.length>1)for(const n of [-1,1]){
+     const preload=new Image();
+     preload.src=fullSrc(photos[(current+n+photos.length)%photos.length]);
+   }
+ };
  box.querySelector('.prev').onclick=()=>show(current-1);box.querySelector('.next').onclick=()=>show(current+1);box.querySelector('.stay-lightbox-close').onclick=closeStayLightbox;
  box.addEventListener('cancel',e=>{e.preventDefault();closeStayLightbox();});
  box.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();e.stopPropagation();show(current+(e.key==='ArrowRight'?1:-1));}});
@@ -542,7 +605,52 @@ function openStayLightbox(photos,index,returnFocus){
 }
 let stayPhotosFocus=null;
 function closeStayPhotos(){closeStayLightbox();const dialog=document.getElementById('stay-all-photos');if(!dialog)return;dialog.close();dialog.remove();document.body.classList.remove('stay-photos-open');stayPhotosFocus?.focus({preventScroll:true});stayPhotosFocus=null;}
-function openStayPhotos(id){const stay=stayRecords().find(s=>s.id===id);if(!stay)return;closeStayPhotos();stayPhotosFocus=document.activeElement;const option=stay.options[Number($('.stay-gallery')?.dataset.option)||0],photos=option.photos,columns=[[],[]],heights=[0,0];photos.forEach((p,i)=>{const col=heights[0]<=heights[1]?0:1;columns[col].push({p,i});heights[col]+=(p.height||640)/(p.width||960)+.18;});const dialog=document.createElement('dialog');dialog.id='stay-all-photos';dialog.className='stay-all-photos';dialog.setAttribute('aria-label',option.name+' · 全部照片');dialog.innerHTML=`<header class="stay-photos-header"><div><h2>${esc(option.name)}</h2><span>全部照片 · ${photos.length}张</span></div><button class="stay-photos-close" aria-label="关闭全部照片"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><div class="stay-photo-masonry">${columns.map(column=>`<div class="stay-photo-column">${column.map(({p,i})=>`<button class="stay-photo-tile" data-stay-full-photo="${i}" aria-label="查看第${i+1}张：${esc(p.caption||p.label)}"><img src="${stayPhotoSrc({...p,src:p.medium||p.src})}" srcset="${stayPhotoSet(p)}" sizes="(max-width:700px) 48vw, 440px" width="${p.width||960}" height="${p.height||640}" alt="${esc(p.caption||p.label)}" loading="${i<2?'eager':'lazy'}" decoding="async"><span>${esc(p.caption||p.label)}</span></button>`).join('')}</div>`).join('')}</div>`;document.body.append(dialog);document.body.classList.add('stay-photos-open');dialog.addEventListener('cancel',event=>{event.preventDefault();closeStayPhotos();});dialog.addEventListener('click',event=>{if(event.target.closest('.stay-photos-close')||event.target===dialog)closeStayPhotos();const tile=event.target.closest('[data-stay-full-photo]');if(tile){const index=Number(tile.dataset.stayFullPhoto);openStayLightbox(photos,index,tile);}});dialog.showModal();}
+function stayPhotoTile(p,i){
+  const label=esc(p.caption||p.label);
+  return `<button type="button" class="stay-photo-tile" data-stay-full-photo="${i}" aria-label="查看第${i+1}张：${label}"><img src="${stayPhotoSrc({...p,src:p.medium||p.src})}" srcset="${stayPhotoSet(p)}" sizes="(max-width:700px) 48vw, 440px" width="${p.width||960}" height="${p.height||640}" alt="${label}" loading="${i<2?'eager':'lazy'}" decoding="async"><span>${label}</span></button>`;
+}
+function shopPhotoTile(p,i){
+  return `<article class="shop-tile">
+    <button type="button" data-stay-full-photo="${i}" aria-label="查看第${i+1}张，${esc(p.name)} · ${esc(p.product)}">
+      <img src="${esc(p.image)}" width="${p.width}" height="${p.height}" alt="${esc(p.product)}" decoding="async">
+      <strong>${esc(p.name)}</strong><span>${esc(p.product)}</span>
+    </button>
+    <a href="${esc(shopLink(p))}" target="_blank" rel="noopener noreferrer" aria-label="在 Google Maps 中查看${esc(p.name)}，评分 ${p.rating.toFixed(1)}">Google <span aria-hidden="true">★</span> ${p.rating.toFixed(1)} ↗</a>
+  </article>`;
+}
+function openPhotoGrid(title,photos,{onSelect,trigger}={}){
+  if(!photos?.length)return;
+  closeStayPhotos();
+  stayPhotosFocus=trigger||document.activeElement;
+  const shopping=!!onSelect,columns=[[],[]],heights=[0,0];
+  const tileHTML=shopping?shopPhotoTile:stayPhotoTile;
+  photos.forEach((p,i)=>{
+    const col=heights[0]<=heights[1]?0:1;
+    columns[col].push(tileHTML(p,i));
+    heights[col]+=(p.height||640)/(p.width||960)+(shopping ? .49 : .18);
+  });
+  const dialog=document.createElement('dialog');
+  dialog.id='stay-all-photos';
+  dialog.className='stay-all-photos'+(shopping?' shop-photos':'');
+  dialog.setAttribute('aria-label',title+' · 全部照片');
+  dialog.innerHTML=`<header class="stay-photos-header"><div><h2>${esc(title)}</h2><span>全部照片 · ${photos.length}张</span></div><button type="button" class="stay-photos-close" aria-label="关闭全部照片"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+    <div class="stay-photo-masonry">${columns.map(column=>`<div class="stay-photo-column">${column.join('')}</div>`).join('')}</div>`;
+  document.body.append(dialog);
+  document.body.classList.add('stay-photos-open');
+  dialog.addEventListener('cancel',event=>{event.preventDefault();closeStayPhotos();});
+  dialog.addEventListener('click',event=>{
+    if(event.target.closest('.stay-photos-close')||event.target===dialog)return closeStayPhotos();
+    const tile=event.target.closest('[data-stay-full-photo]');
+    if(tile)openPhotoLightbox(photos,Number(tile.dataset.stayFullPhoto),tile,onSelect);
+  });
+  dialog.showModal();
+}
+function openStayPhotos(id){
+  const stay=stayRecords().find(s=>s.id===id);
+  if(!stay)return;
+  const option=stay.options[Number($('.stay-gallery')?.dataset.option)||0];
+  openPhotoGrid(option.name,option.photos);
+}
 document.addEventListener('click',event=>{const button=event.target.closest('[data-stay-browse]');if(button)openStayPhotos(button.dataset.stayBrowse);});
 
 
@@ -747,7 +855,7 @@ function renderAttractionDetail(a,data){
   </article>
   <nav class="attraction-neighbours" aria-label="按路线浏览景点">${prev?`<a href="#attraction/${prev.id}"><small>上一站</small><span>← ${esc(prev.name)}</span></a>`:'<span></span>'}${next?`<a href="#attraction/${next.id}"><small>下一站</small><span>${esc(next.name)} →</span></a>`:'<span></span>'}</nav>
  </div>`;
- if(a.shopPoint)bindShopGallery($('#main'),a.shopPoint.shops);
+ if(a.shopPoint)bindShopGallery($('#main'),a.shopPoint);
 }
 document.addEventListener('click',e=>{const a=e.target.closest('a.attraction-row,a.attractions-country-card');if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&(e.button===0||e.button===undefined))attractionListReturn={hash:location.hash,y:window.scrollY};if(e.target.closest('[data-retry-attractions]'))renderAttractions(currentCountry,view.type==='attraction'?view.id:null);});
 
