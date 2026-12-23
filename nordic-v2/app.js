@@ -322,7 +322,99 @@ function pointStayHTML(p){
   const o=lodgings.find(s=>s.id===p.stayId)?.options[0];
   return o?`<a class="visit-stay" href="#stay/${esc(p.stayId)}" data-point-day>${stayAccessLine(o)}<span>住宿详情 →</span></a>`:'';
 }
-function openPoint(p){lastFocus=document.activeElement;$('#point-scrim').hidden=false;$('#point-sheet').hidden=false;const gmap=mapsURL(p.query);const directions='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(p.query)+mapPlaceParam(p.query,'destination');$('#point-sheet').innerHTML=`<div class="point-cover"><img src="${p.image}" alt="${esc(p.imageLabel)}"><button class="icon-button point-close" data-close-point aria-label="关闭点位详情"><svg class="point-close-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="point-body"><span class="eyebrow">${esc(p.countryName)} / ${esc(p.kind==='optional'?'OPTIONAL STOP':'ON THE ROUTE')}</span><h2>${esc(p.name)}</h2><div class="point-days">${p.days.map(n=>`<a href="#day/${n}" data-point-day>DAY ${String(n).padStart(2,'0')}</a>`).join('')}</div>${p.description?`<p>${esc(p.description)}</p>`:''}${pointVisitHTML(p)}${p.cityProfile?`<div class="city-introduction"><h3>本次停留</h3><p>${esc(p.cityProfile.plan)}</p><h3>城市与区域看点</h3><ul>${p.cityProfile.highlights.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><a class="city-source" href="${esc(p.cityProfile.source)}" target="_blank" rel="noopener noreferrer">地点介绍 ↗</a></div>`:''}${pointStayHTML(p)}<a class="google-button" href="${gmap}" target="_blank" rel="noopener noreferrer">Google Maps · 位置与评分 ↗</a><a class="secondary-google" href="${directions}" target="_blank" rel="noopener noreferrer">路线导航 ↗</a><p style="font-size:10px">图片：${esc(p.imageLabel)}${p.imageReference?'（参考图）':''}${p.imageSource?` · <a href="${esc(p.imageSource)}" target="_blank" rel="noopener noreferrer">查看来源</a>`:''}</p></div>`;document.body.style.overflow='hidden';$('#point-sheet').scrollTop=0;$('#point-sheet button').focus();}
+function shopLink(shop){
+  if(shop.mapUrl)return shop.mapUrl;
+  const query=shop.query||shop.name+', '+shop.address;
+  return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)+(shop.placeId?'&query_place_id='+encodeURIComponent(shop.placeId):'');
+}
+function shopCaption(shop){
+  return `<span class="shop-name"><strong>${esc(shop.name)}</strong><small>${esc(shop.product)}</small></span><span class="shop-score">Google <span aria-hidden="true">★</span> <b>${shop.rating.toFixed(1)}</b> ↗</span>`;
+}
+function shopCredit(shop){
+  return `<a href="${esc(shop.source)}" target="_blank" rel="noopener noreferrer">图源 · ${esc(shop.credit)} ↗</a><br>${esc(shop.location)} · Google 评分 · ${esc(shop.checked)}`;
+}
+function shopGalleryHTML(p,closeButton=''){
+  const first=p.shops[0],n=p.shops.length;
+  const control=(dir,label)=>`<button type="button" class="shop-step" data-shop-step="${dir}" aria-label="${label}"><span><svg viewBox="0 0 24 24" aria-hidden="true" width="19" height="19"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>`;
+  return `<div class="point-cover shop-gallery" role="group" aria-roledescription="轮播图" aria-label="${esc(p.name)} · 店内商品" data-shop-index="0">
+    ${closeButton}
+    <div class="shop-track" aria-hidden="true">${p.shops.map((s,i)=>`<img src="${esc(s.image)}" alt="${esc(s.name)} · ${esc(s.product)}" draggable="false" fetchpriority="${i?'low':'high'}" style="object-position:${esc(s.position||'50% 50%')}">`).join('')}</div>
+    ${p.shopContext?`<span class="shop-context">${esc(p.shopContext)}</span>`:''}
+    ${control(-1,'上一家')}${control(1,'下一家')}
+    <a class="shop-caption" href="${esc(shopLink(first))}" target="_blank" rel="noopener noreferrer" aria-live="polite" aria-atomic="true">${shopCaption(first)}</a>
+    <div class="shop-dots" role="group" aria-label="选择店铺">${p.shops.map((s,i)=>`<button type="button" data-shop-at="${i}" aria-label="第 ${i+1} 家，共 ${n} 家，${esc(s.name)}" aria-pressed="${i===0}"></button>`).join('')}</div>
+  </div>`;
+}
+function bindShopGallery(sheet,shops){
+  const gallery=sheet.querySelector('.shop-gallery');
+  if(!gallery)return;
+  const track=gallery.querySelector('.shop-track'),caption=gallery.querySelector('.shop-caption'),credit=sheet.querySelector('.shop-credit');
+  const dots=gallery.querySelectorAll('[data-shop-at]');
+  let current=0,gesture=null;
+  function show(index){
+    current=(index+shops.length)%shops.length;
+    const shop=shops[current];
+    gallery.dataset.shopIndex=current;
+    track.style.transform=`translateX(${-100*current}%)`;
+    dots.forEach((dot,i)=>dot.setAttribute('aria-pressed',String(i===current)));
+    caption.innerHTML=shopCaption(shop);
+    caption.href=shopLink(shop);
+    credit.innerHTML=shopCredit(shop);
+  }
+  gallery.addEventListener('click',event=>{
+    const btn=event.target.closest('[data-shop-step],[data-shop-at]');
+    if(btn)show(btn.hasAttribute('data-shop-at')?Number(btn.dataset.shopAt):current+Number(btn.dataset.shopStep));
+  });
+  gallery.addEventListener('keydown',event=>{
+    if(event.altKey||event.ctrlKey||event.metaKey||!['ArrowRight','ArrowLeft'].includes(event.key))return;
+    event.preventDefault();
+    show(current+(event.key==='ArrowRight'?1:-1));
+  });
+  gallery.addEventListener('touchstart',event=>{
+    gesture=event.touches.length===1?event.touches[0]:null;
+  },{passive:true});
+  gallery.addEventListener('touchcancel',()=>{gesture=null;},{passive:true});
+  gallery.addEventListener('touchend',event=>{
+    if(!gesture)return;
+    const finger=event.changedTouches[0],dx=finger.clientX-gesture.clientX,dy=finger.clientY-gesture.clientY;
+    gesture=null;
+    if(Math.abs(dx)>38&&Math.abs(dx)>Math.abs(dy)*1.4){
+      if(event.cancelable)event.preventDefault();
+      show(current+(dx<0?1:-1));
+    }
+  },{passive:false});
+}
+function pointCoverHTML(p){
+  const closeButton='<button class="icon-button point-close" data-close-point aria-label="关闭点位详情"><svg class="point-close-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>';
+  if(p.shops&&!p.shopInline)return shopGalleryHTML(p,closeButton);
+  return `<div class="point-cover"><img src="${esc(p.image)}" alt="${esc(p.imageLabel)}">${closeButton}</div>`;
+}
+function pointImageCreditHTML(p){
+  const main=!p.shops||p.shopInline?`<p style="font-size:10px">图片：${esc(p.imageLabel)}${p.imageReference?'（参考图）':''}${p.imageSource?` · <a href="${esc(p.imageSource)}" target="_blank" rel="noopener noreferrer">查看来源</a>`:''}</p>`:'';
+  return main+(p.shops?`<p class="shop-credit">${shopCredit(p.shops[0])}</p>`:'');
+}
+function openPoint(p){
+  lastFocus=document.activeElement;
+  const sheet=$('#point-sheet');
+  $('#point-scrim').hidden=false;
+  sheet.hidden=false;
+  const gmap=mapsURL(p.query),directions='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(p.query)+mapPlaceParam(p.query,'destination');
+  sheet.innerHTML=`${pointCoverHTML(p)}<div class="point-body">
+    <span class="eyebrow">${esc(p.countryName)} / ${esc(p.kind==='optional'?'OPTIONAL STOP':'ON THE ROUTE')}</span>
+    <h2>${esc(p.name)}</h2>
+    <div class="point-days">${p.days.map(n=>`<a href="#day/${n}" data-point-day>DAY ${String(n).padStart(2,'0')}</a>`).join('')}</div>
+    ${p.description?`<p>${esc(p.description)}</p>`:''}${pointVisitHTML(p)}
+    ${p.shops&&p.shopInline?shopGalleryHTML(p):''}
+    ${p.cityProfile?`<div class="city-introduction"><h3>本次停留</h3><p>${esc(p.cityProfile.plan)}</p><h3>城市与区域看点</h3><ul>${p.cityProfile.highlights.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><a class="city-source" href="${esc(p.cityProfile.source)}" target="_blank" rel="noopener noreferrer">地点介绍 ↗</a></div>`:''}
+    ${pointStayHTML(p)}
+    <a class="google-button" href="${esc(gmap)}" target="_blank" rel="noopener noreferrer">Google Maps · 位置与评分 ↗</a>
+    <a class="secondary-google" href="${esc(directions)}" target="_blank" rel="noopener noreferrer">路线导航 ↗</a>
+    ${pointImageCreditHTML(p)}</div>`;
+  if(p.shops)bindShopGallery(sheet,p.shops);
+  document.body.style.overflow='hidden';
+  sheet.scrollTop=0;
+  $('#point-sheet button').focus();
+}
 function closePoint(){if($('#point-sheet').hidden)return;$('#point-sheet').hidden=true;$('#point-scrim').hidden=true;if($('#map-modal').hidden)document.body.style.overflow='';if(lastFocus?.isConnected)lastFocus.focus();}
 function openNav(){$('#sidebar').classList.add('open');$('#nav-scrim').hidden=false;document.body.style.overflow='hidden';$('#sidebar .home-icon').focus();}
 function closeNav(){keepNavOnRoute=false;$('#sidebar').classList.remove('open');$('#nav-scrim').hidden=true;if($('#map-modal').hidden&&$('#point-sheet').hidden)document.body.style.overflow='';}
@@ -351,7 +443,7 @@ function initializeItinerary(payload){flightMonitorData=payload['flight-monitor'
 Promise.resolve().then(async()=>{
  const inline=document.getElementById('itinerary-bootstrap');
  if(inline){const payload=JSON.parse(inline.textContent);inline.remove();initializeItinerary(payload);return;}
- const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=60'),loadItineraryJSON('../nordic-v2/points.json?v=34'),loadItineraryJSON('../nordic-v2/stays.json?v=38'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
+ const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=60'),loadItineraryJSON('../nordic-v2/points.json?v=35'),loadItineraryJSON('../nordic-v2/stays.json?v=38'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
  initializeItinerary({data,points,stays,experiences});
 }).catch(loadingFailure);
 
@@ -584,11 +676,19 @@ async function loadAttractions(){
  if(!attractionRequest)attractionRequest=fetch('../nordic-v2/attractions.json?v=13').then(r=>{if(!r.ok)throw Error('attractions');return r.json();}).then(data=>attractionData=data).catch(error=>{attractionRequest=null;throw error;});
  return attractionRequest;
 }
+function shoppingAttraction(a){
+  const id=({esplanadi:'p5',frama:'p-frama',illums:'p-illums'})[a.id];
+  const point=id&&points.find(p=>p.id===id);
+  if(!point?.shops)return a;
+  const photos=point.shops.map(s=>({src:s.image,position:s.position,label:s.name+' · '+s.product,credit:{url:s.source,author:s.credit,license:'来源'}}));
+  return {...a,photos,shopPoint:point};
+}
 async function renderAttractions(countryId,attractionId){
  const c=countryById(countryId),expectedHash=location.hash;
  if(!attractionData)$('#main').innerHTML='<div class="page-wrap"><p class="attraction-loading" role="status">正在整理景点…</p></div>';
  try{
-  const data=await loadAttractions();if(location.hash!==expectedHash)return;
+  const raw=await loadAttractions();if(location.hash!==expectedHash)return;
+  const data={...raw,items:raw.items.map(shoppingAttraction)};
   if(attractionId){const a=data.items.find(x=>x.id===attractionId);if(!a){renderAttractionMissing(c);return;}renderAttractionDetail(a,data);return;}
   const items=data.items.filter(x=>x.country===c.id);let previousStage='';document.title=c.name+' · 经典景点 — 北欧旅行计划';
   $('#main').innerHTML=`<div class="page-wrap attractions-page" style="--theme:${c.color}">
@@ -634,7 +734,7 @@ function renderAttractionDetail(a,data){
  $('#main').innerHTML=`<div class="page-wrap attraction-detail-page" style="--theme:${c.color}">
   <nav class="attraction-breadcrumb"><a href="#attractions/${c.id}" aria-label="返回${esc(c.name)}景点列表">← ${esc(c.name)} · 经典景点</a></nav>
   <article class="attraction-detail">
-   ${attractionGalleryHTML(a)}
+   ${a.shopPoint?shopGalleryHTML(a.shopPoint):attractionGalleryHTML(a)}
    <div class="attraction-detail-body"><header class="attraction-detail-title"><h1>${esc(a.name)}</h1>${attractionScoreHTML(a)}</header>
     <div class="attraction-detail-meta">${attractionBadge(a)}<span>建议 ${esc(a.duration)}</span></div>
     <p class="attraction-lead">${esc(a.summary)}</p>
@@ -642,10 +742,12 @@ function renderAttractionDetail(a,data){
     ${a.description?.length?`<div class="attraction-story">${a.description.map(paragraph=>`<p>${esc(paragraph)}</p>`).join('')}</div>`:''}
     <section class="attraction-plan"><h2>路线</h2><p>${esc(a.route)}</p><a class="attraction-map-link" href="${mapsURL(a.query)}" target="_blank" rel="noopener noreferrer">${esc(a.name)} · Google Maps ↗</a></section>
     ${a.days.length?`<div class="attraction-day-links"><span>行程</span>${a.days.map(n=>`<a href="#day/${n}">DAY ${String(n).padStart(2,'0')} ↗</a>`).join('')}</div>`:'<p class="attraction-not-scheduled">备选景点</p>'}
+    ${a.shopPoint?pointImageCreditHTML(a.shopPoint):''}
    </div>
   </article>
   <nav class="attraction-neighbours" aria-label="按路线浏览景点">${prev?`<a href="#attraction/${prev.id}"><small>上一站</small><span>← ${esc(prev.name)}</span></a>`:'<span></span>'}${next?`<a href="#attraction/${next.id}"><small>下一站</small><span>${esc(next.name)} →</span></a>`:'<span></span>'}</nav>
  </div>`;
+ if(a.shopPoint)bindShopGallery($('#main'),a.shopPoint.shops);
 }
 document.addEventListener('click',e=>{const a=e.target.closest('a.attraction-row,a.attractions-country-card');if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&(e.button===0||e.button===undefined))attractionListReturn={hash:location.hash,y:window.scrollY};if(e.target.closest('[data-retry-attractions]'))renderAttractions(currentCountry,view.type==='attraction'?view.id:null);});
 

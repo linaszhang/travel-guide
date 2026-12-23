@@ -140,16 +140,55 @@
     "countryName": "芬兰",
     "countryId": "finland",
     "imageReference": false,
-    "image": "../nordic-v2/assets/attractions/winter/esplanadi-960.webp",
-    "imageLabel": "Esplanadi 与设计街区 · 冬季实景 · Uploaded by Thierry Caro · Public domain",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Esplanade-helsinki-hiver.JPG",
+    "image": "../nordic-v2/assets/shops/iittala.jpg",
+    "imageLabel": "Iittala & Arabia · 彩色玻璃杯与烛台",
+    "imageSource": "https://www.myhelsinki.fi/places/iittala-arabia-flagship-store-esplanadi/",
     "rating": null,
     "mapLabel": "Esplanadi",
     "visit": {
       "do": "沿林荫大道看雕塑和橱窗，从公园一侧拍街角老建筑。",
       "near": "到 Iittala 与 Arabia 旗舰店看彩色玻璃和姆明杯。",
       "query": "Iittala Arabia Esplanadi Pohjoisesplanadi 23 Helsinki Finland"
-    }
+    },
+    "shops": [
+      {
+        "name": "Iittala & Arabia",
+        "location": "Pohjoisesplanadi 23",
+        "address": "Pohjoisesplanadi 23, 00100 Helsinki, Finland",
+        "product": "彩色玻璃杯与烛台",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/iittala.jpg",
+        "credit": "Fiskars · MyHelsinki",
+        "source": "https://www.myhelsinki.fi/places/iittala-arabia-flagship-store-esplanadi/",
+        "query": "Iittala & Arabia Store Esplanadi, Pohjoisesplanadi 23, 00100 Helsinki, Finland",
+        "placeId": "ChIJDTzc584LkkYRryYasxQ_2JM"
+      },
+      {
+        "name": "Marimekko Esplanadi",
+        "location": "Pohjoisesplanadi 33",
+        "address": "Pohjoisesplanadi 33, 00100 Helsinki, Finland",
+        "product": "印花靠枕与红白餐具",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/esplanadi.jpg",
+        "credit": "Marimekko · MyHelsinki",
+        "source": "https://www.myhelsinki.fi/fi/places/marimekko-esplanadi/"
+      },
+      {
+        "name": "Kämp Galleria",
+        "location": "Pohjoisesplanadi 33",
+        "address": "Pohjoisesplanadi 33, 00100 Helsinki, Finland",
+        "product": "My o My 彩绘盘 · 商品示例",
+        "rating": 4.2,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/kamp.jpg",
+        "credit": "My o My Home",
+        "source": "https://myomy.fi/pages/sisustuskauppa-home-design-gift-store-kamp-galleria-helsinki"
+      }
+    ],
+    "shopContext": "沿街店铺",
+    "imageCredit": "Fiskars · MyHelsinki"
   },
   {
     "query": "Marimekko Aleksinkulma, Aleksanterinkatu 50, Helsinki, Finland",
@@ -165,10 +204,10 @@
     "id": "p6",
     "countryName": "芬兰",
     "countryId": "finland",
-    "imageReference": true,
-    "image": "../nordic-v2/assets/attractions/winter/esplanadi-960.webp",
-    "imageLabel": "Esplanadi 与设计街区 · 冬季实景 · Uploaded by Thierry Caro · Public domain",
-    "imageSource": "https://commons.wikimedia.org/wiki/File:Esplanade-helsinki-hiver.JPG",
+    "imageReference": false,
+    "image": "../nordic-v2/assets/shops/marimekko.jpg",
+    "imageLabel": "Marimekko Aleksinkulma · Unikko 印花包 · 商品示例",
+    "imageSource": "https://www.stockmann.com/marimekko-smartbag-unikko--laukku/18226676445.html",
     "description": "Aleksanterinkatu 50，靠近 Stockmann。",
     "rating": null,
     "mapLabel": "Marimekko",
@@ -176,7 +215,47 @@
       "do": "看 Unikko 罂粟花印花，挑喜欢的托特包、布料和餐具配色。",
       "near": "沿街去 Kämp Galleria，逛 ARKET 的家居和服饰。",
       "query": "ARKET Aleksanterinkatu 44 Helsinki Finland"
-    }
+    },
+    "shops": [
+      {
+        "name": "Marimekko Aleksinkulma",
+        "location": "Aleksanterinkatu 50",
+        "address": "Aleksanterinkatu 50, 00100 Helsinki, Finland",
+        "product": "Unikko 印花包 · 商品示例",
+        "rating": 4.3,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/marimekko.jpg",
+        "credit": "Marimekko · Stockmann",
+        "source": "https://www.stockmann.com/marimekko-smartbag-unikko--laukku/18226676445.html",
+        "placeId": "ChIJCXIPFswLkkYR3GBELiK5jX8",
+        "position": "50% 50%"
+      },
+      {
+        "name": "ARKET Helsinki",
+        "location": "Aleksanterinkatu 44",
+        "address": "Aleksanterinkatu 44, 00100 Helsinki, Finland",
+        "product": "针织衫与手袋",
+        "rating": 4.3,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/arket.jpg",
+        "credit": "ARKET · Fashion Finland",
+        "source": "https://fafi.fi/tasta-puhutaan-nyt/tassako-helsingin-hiljentyneen-paaostoskadun-pelastus-suosittu-pohjoismainen-lifestyle-brandi-avasi-myymalan-aleksanterinkadulle/",
+        "placeId": "ChIJP1bfzEALkkYRBoUsjvyFVWY"
+      },
+      {
+        "name": "My o My Fashion",
+        "location": "Kämp Galleria · 临街层",
+        "address": "Kämp Galleria, Pohjoisesplanadi 33, 00100 Helsinki, Finland",
+        "product": "印花女装与针织衫",
+        "rating": 4.4,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/myomy.jpg",
+        "credit": "My o My Fashion",
+        "source": "https://myomy.fi/pages/my-o-my-womens-multibrand-fashion-store-boutique-kamp-galleria-helsinki",
+        "placeId": "ChIJ6fLQdgEKkkYR5ihBSTwTOsk"
+      }
+    ],
+    "imageCredit": "Marimekko · Stockmann"
   },
   {
     "query": "Kämp Galleria Helsinki",
@@ -190,20 +269,69 @@
     "id": "p7",
     "countryName": "芬兰",
     "countryId": "finland",
-    "imageReference": true,
-    "image": "../nordic/assets/day-01-0.jpg",
-    "imageLabel": "赫尔辛基大教堂",
-    "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
+    "imageReference": false,
+    "image": "../nordic-v2/assets/shops/kamp.jpg",
+    "imageLabel": "Kämp Galleria · My o My 彩绘盘 · 商品示例",
+    "imageSource": "https://myomy.fi/pages/sisustuskauppa-home-design-gift-store-kamp-galleria-helsinki",
     "rating": null,
     "mapLabel": "Kämp Galleria",
     "visit": {
-      "do": "从街边走进商场，逛 My o My 的设计师服饰和配件。",
+      "do": "从临街入口进商场，逛 My o My 的设计师服饰和配件。",
       "near": "从公园一侧出门，沿街去 Iittala 看芬兰玻璃器皿。",
       "query": "Iittala Arabia Esplanadi Pohjoisesplanadi 23 Helsinki Finland"
-    }
+    },
+    "shops": [
+      {
+        "name": "Kämp Galleria",
+        "location": "Pohjoisesplanadi 33",
+        "address": "Pohjoisesplanadi 33, 00100 Helsinki, Finland",
+        "product": "My o My 彩绘盘 · 商品示例",
+        "rating": 4.2,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/kamp.jpg",
+        "credit": "My o My Home",
+        "source": "https://myomy.fi/pages/sisustuskauppa-home-design-gift-store-kamp-galleria-helsinki"
+      },
+      {
+        "name": "My o My Fashion",
+        "location": "Kämp Galleria · 临街层",
+        "address": "Kämp Galleria, Pohjoisesplanadi 33, 00100 Helsinki, Finland",
+        "product": "印花女装与针织衫",
+        "rating": 4.4,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/myomy.jpg",
+        "credit": "My o My Fashion",
+        "source": "https://myomy.fi/pages/my-o-my-womens-multibrand-fashion-store-boutique-kamp-galleria-helsinki",
+        "placeId": "ChIJ6fLQdgEKkkYR5ihBSTwTOsk"
+      },
+      {
+        "name": "ARKET Helsinki",
+        "location": "Aleksanterinkatu 44",
+        "address": "Aleksanterinkatu 44, 00100 Helsinki, Finland",
+        "product": "针织衫与手袋",
+        "rating": 4.3,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/arket.jpg",
+        "credit": "ARKET · Fashion Finland",
+        "source": "https://fafi.fi/tasta-puhutaan-nyt/tassako-helsingin-hiljentyneen-paaostoskadun-pelastus-suosittu-pohjoismainen-lifestyle-brandi-avasi-myymalan-aleksanterinkadulle/",
+        "placeId": "ChIJP1bfzEALkkYRBoUsjvyFVWY"
+      },
+      {
+        "name": "Marimekko Esplanadi",
+        "location": "Pohjoisesplanadi 33",
+        "address": "Pohjoisesplanadi 33, 00100 Helsinki, Finland",
+        "product": "印花靠枕与红白餐具",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/esplanadi.jpg",
+        "credit": "Marimekko · MyHelsinki",
+        "source": "https://www.myhelsinki.fi/fi/places/marimekko-esplanadi/"
+      }
+    ],
+    "imageCredit": "My o My Home"
   },
   {
-    "query": "Stockmann Helsinki",
+    "query": "Stockmann Helsinki City Center, Aleksanterinkatu 52, Helsinki, Finland",
     "name": "Stockmann 百货",
     "days": [
       1
@@ -216,17 +344,57 @@
     "id": "p8",
     "countryName": "芬兰",
     "countryId": "finland",
-    "imageReference": true,
-    "image": "../nordic/assets/day-01-0.jpg",
-    "imageLabel": "赫尔辛基大教堂",
-    "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
+    "imageReference": false,
+    "image": "../nordic-v2/assets/shops/stockmann.jpg",
+    "imageLabel": "Stockmann Helsinki · Arabia 花果纹餐具 · 商品示例",
+    "imageSource": "https://www.finnishdesignshop.com/en/design-stories/classic/50-years-of-paratiisi-arabia-celebrating-birger-kaipiainens-beloved-tablewear",
     "rating": null,
     "mapLabel": "Stockmann",
     "visit": {
-      "do": "重点逛家居餐厨区，一次比较芬兰瓷器、玻璃杯和桌布。",
+      "do": "逛家居餐厨区，挑芬兰瓷器和玻璃杯，再下楼逛 Herkku 食品市场。",
       "near": "街对面的学术书店由阿尔托设计，抬头看天窗，逛建筑书区。",
       "query": "Academic Bookstore Keskuskatu 1 Helsinki Finland"
-    }
+    },
+    "shops": [
+      {
+        "name": "Stockmann Helsinki",
+        "location": "Aleksanterinkatu 52",
+        "address": "Aleksanterinkatu 52, 00100 Helsinki, Finland",
+        "product": "Arabia 花果纹餐具 · 商品示例",
+        "rating": 4.2,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/stockmann.jpg",
+        "credit": "Arabia · Finnish Design Shop",
+        "source": "https://www.finnishdesignshop.com/en/design-stories/classic/50-years-of-paratiisi-arabia-celebrating-birger-kaipiainens-beloved-tablewear",
+        "query": "Stockmann Helsinki City Center, Aleksanterinkatu 52, 00100 Helsinki, Finland",
+        "mapUrl": "https://www.google.com/maps?cid=6539264395007134007"
+      },
+      {
+        "name": "Food Market Herkku",
+        "location": "Stockmann 地下食品市场",
+        "address": "Aleksanterinkatu 52, Stockmann –2A, 00100 Helsinki, Finland",
+        "product": "Herkku Bistro · 汤与面包",
+        "rating": 4.3,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/dining/herkku-bistro-2.webp",
+        "credit": "Google Maps · Food Market Herkku",
+        "source": "https://www.google.com/maps/place/Food+Market+Herkku/@60.1684735,24.9399537,17z/data=!3m1!4b1!4m6!3m5!1s0x46920bcc3ddae45d:0xb0fd312211edd02d!8m2!3d60.1684735!4d24.9425286!16s%2Fg%2F1th0x02w",
+        "mapUrl": "https://www.google.com/maps/place/Food+Market+Herkku/@60.1684735,24.9399537,17z/data=!3m1!4b1!4m6!3m5!1s0x46920bcc3ddae45d:0xb0fd312211edd02d!8m2!3d60.1684735!4d24.9425286!16s%2Fg%2F1th0x02w",
+        "position": "50% 83%"
+      },
+      {
+        "name": "Akateeminen Kirjakauppa",
+        "location": "Keskuskatu 1 · 学术书店",
+        "address": "Keskuskatu 1, 00100 Helsinki, Finland",
+        "product": "学术书店 · 主题书架",
+        "rating": 4.3,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/academic.jpg",
+        "credit": "Videolle · Visit Alvar Aalto",
+        "source": "https://visit.alvaraalto.fi/en/destinations/academic-bookstore/"
+      }
+    ],
+    "imageCredit": "Arabia · Finnish Design Shop"
   },
   {
     "query": "Design District Helsinki",
@@ -240,17 +408,46 @@
     "id": "p12",
     "countryName": "芬兰",
     "countryId": "finland",
-    "imageReference": true,
-    "image": "../nordic/assets/day-02-0.jpg",
-    "imageLabel": "老市场 Vanha Kauppahalli",
-    "imageSource": "https://lilyrianitravelholic.blogspot.com/2015/09/yummiest-salmon-helsinki-old-market-hall.html",
+    "imageReference": false,
+    "image": "../nordic-v2/assets/shops/lokal.jpg",
+    "imageLabel": "Lokal Gallery · 芬兰手工陶器",
+    "imageSource": "https://designdistrict.fi/en/members/lokal/",
     "rating": null,
     "mapLabel": "设计街区",
     "visit": {
-      "do": "沿 Fredrikinkatu 逛独立设计店，挑陶器、首饰和小幅版画。",
+      "do": "去 Lokal 看芬兰陶器和玻璃，再沿街逛独立设计店。",
       "near": "到 Papershop 挑北欧插画卡片、手账和包装纸。",
       "query": "Papershop Helsinki Punavuori Finland"
-    }
+    },
+    "shops": [
+      {
+        "name": "Lokal Gallery",
+        "location": "Annankatu 9",
+        "address": "Annankatu 9, 00120 Helsinki, Finland",
+        "product": "芬兰手工陶器",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/lokal.jpg",
+        "credit": "Lokal · Design District Helsinki",
+        "source": "https://designdistrict.fi/en/members/lokal/",
+        "position": "50% 95%"
+      },
+      {
+        "name": "Papershop",
+        "location": "Fredrikinkatu 18",
+        "address": "Fredrikinkatu 18, 00120 Helsinki, Finland",
+        "product": "插画卡片与文具",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/paper.jpg",
+        "credit": "Papershop · My Helsinki",
+        "source": "https://www.myhelsinki.fi/places/papershop/",
+        "position": "50% 24%",
+        "mapUrl": "https://www.google.com/maps?cid=5743721466151329987"
+      }
+    ],
+    "shopContext": "设计街区",
+    "imageCredit": "Lokal · Design District Helsinki"
   },
   {
     "query": "Oodi Helsinki",
@@ -396,16 +593,58 @@
     "id": "p23",
     "countryName": "挪威",
     "countryId": "norway",
-    "image": "../nordic/assets/day-04-2.jpg",
-    "imageLabel": "Storgata 冬日街景",
-    "imageSource": "https://depuertoenpuerto.com/un-breve-paseo-invernal-por-tromso/",
+    "image": "../nordic-v2/assets/shops/snarby.jpg",
+    "imageLabel": "Snarby Strikkestudio · 彩色编织毛线",
+    "imageSource": "https://wanderlog.com/place/details/8534428/snarby-strikkestudio-as-storgata-69",
     "rating": null,
     "mapLabel": "Storgata 主街",
     "visit": {
-      "do": "沿街逛彩色木屋里的羊毛店，找北欧花纹手套。",
+      "do": "到 Snarby 挑羊毛手套和毛线。Lanullva 周日通常休息，可留到周一。",
       "near": "拐到 FINT 喝咖啡，在窗边看老城街景。",
       "query": "FINT kafe and bar Tromso Norway"
-    }
+    },
+    "shops": [
+      {
+        "name": "Snarby Strikkestudio",
+        "location": "Storgata 69",
+        "address": "Storgata 69, 9008 Tromsø, Norway",
+        "product": "彩色编织毛线",
+        "rating": 4.9,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/snarby.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/8534428/snarby-strikkestudio-as-storgata-69",
+        "placeId": "ChIJwddSQ3zFxEURbe-6q1bV9eU"
+      },
+      {
+        "name": "Lanullva Tromsø",
+        "location": "Storgata 64 · 周日通常休息",
+        "address": "Storgata 64, 9008 Tromsø, Norway",
+        "product": "羊毛衫与针织上衣",
+        "rating": 4.9,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/lanullva.jpg",
+        "credit": "Lanullva",
+        "source": "https://www.lanullva.com/pages/store-tromso",
+        "placeId": "ChIJtVcuzN7FxEURmn1lSo7Q2Kk"
+      },
+      {
+        "name": "FINT kafé & bar",
+        "location": "Skippergata 1C",
+        "address": "Skippergata 1C, 9008 Tromsø, Norway",
+        "product": "溏心蛋吐司",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/dining/fint-3.webp",
+        "credit": "Google Maps · FINT kafé & bar",
+        "source": "https://www.google.com/maps/place/FINT+kaf%C3%A9+%26+bar/@69.6521789,18.9606857,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c5f1073de16b:0xe0221753ccc40830!8m2!3d69.6521789!4d18.9606857!16s%2Fg%2F11p11dwm6j",
+        "mapUrl": "https://www.google.com/maps/place/FINT+kaf%C3%A9+%26+bar/@69.6521789,18.9606857,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c5f1073de16b:0xe0221753ccc40830!8m2!3d69.6521789!4d18.9606857!16s%2Fg%2F11p11dwm6j",
+        "position": "50% 40%"
+      }
+    ],
+    "shopContext": "主街及周边",
+    "imageCredit": "Wanderlog",
+    "imageReference": false
   },
   {
     "query": "Tromsø harbour",
@@ -1111,10 +1350,40 @@
     "rating": null,
     "mapLabel": "雷克雅未克",
     "visit": {
-      "do": "沿劳加韦格主街找墙绘，逛古着店和羊毛衫店。",
-      "near": "步行到彩虹街，沿坡逛本地画廊和设计小店。",
-      "query": "Rainbow Street Skolavordustigur Reykjavik Iceland"
-    }
+      "do": "在彩虹街找墙绘，到冰岛手编协会挑传统花纹羊毛衫。",
+      "near": "沿主街去 Sandholt 面包店，挑酸种面包和糕点。",
+      "query": "Sandholt Laugavegur 36 Reykjavik Iceland"
+    },
+    "shops": [
+      {
+        "name": "冰岛手编协会",
+        "location": "Skólavörðustígur 19",
+        "address": "Skólavörðustígur 19, 101 Reykjavík, Iceland",
+        "product": "冰岛手织毛衣",
+        "rating": 4.7,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/handknitting.jpg",
+        "credit": "The Handknitting Association of Iceland",
+        "source": "https://handknitted.is/stores/",
+        "query": "The Handknitting Association of Iceland, Skólavörðustígur 19, 101 Reykjavík, Iceland",
+        "placeId": "ChIJv37-Js101kgRcqahnmNwefE"
+      },
+      {
+        "name": "Sandholt",
+        "location": "Laugavegur 36",
+        "address": "Laugavegur 36, 101 Reykjavík, Iceland",
+        "product": "水果挞与小蛋糕",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/dining/sandholt-2.webp",
+        "credit": "Google Maps · Sandholt",
+        "source": "https://www.google.com/maps/place/Sandholt/@64.1450318,-21.9263398,17z/data=!3m1!4b1!4m6!3m5!1s0x48d674c7c735704b:0xa9e2be015da85d40!8m2!3d64.1450318!4d-21.9263398!16s%2Fg%2F1tfm67c4",
+        "mapUrl": "https://www.google.com/maps/place/Sandholt/@64.1450318,-21.9263398,17z/data=!3m1!4b1!4m6!3m5!1s0x48d674c7c735704b:0xa9e2be015da85d40!8m2!3d64.1450318!4d-21.9263398!16s%2Fg%2F1tfm67c4",
+        "position": "50% 82%"
+      }
+    ],
+    "shopContext": "市区店铺",
+    "shopInline": true
   },
   {
     "query": "Hallgrimskirkja Reykjavik",
@@ -1264,9 +1533,49 @@
     "mapLabel": "维克",
     "visit": {
       "do": "从红顶教堂旁拍小镇屋顶与远处海面。",
-      "near": "到镇上的 Icewear 挑冰岛羊毛衫和毛毯。",
-      "query": "Icewear Magasin Vik Iceland"
-    }
+      "near": "到 Icewear 挑毛衣和保暖袜，同址还有 Krónan 超市和 Lava 面包店。",
+      "query": "Icewear Vík Wool Austurvegur 20 Iceland"
+    },
+    "shops": [
+      {
+        "name": "Icewear / Vík Wool",
+        "location": "Austurvegur 20",
+        "address": "Austurvegur 20, 870 Vík, Iceland",
+        "product": "冬季加绒袜",
+        "rating": 4.3,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/icewear.jpg",
+        "credit": "Tripadvisor",
+        "source": "https://www.tripadvisor.com/Attraction_Review-g189978-d10330838-Reviews-Icewear_Vik_Wool_Vikurprjon-Vik_South_Region.html",
+        "placeId": "ChIJOW8wm0hK10gRVoxzZtzsGDQ"
+      },
+      {
+        "name": "Krónan Vík",
+        "location": "Austurvegur 20",
+        "address": "Austurvegur 20, 870 Vík, Iceland",
+        "product": "现烤面包区",
+        "rating": 4.4,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/kronan.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/471225/kr%C3%B3nan-v%C3%ADk",
+        "placeId": "ChIJ8wgSnUhK10gRFkQ1YEeSJqo"
+      },
+      {
+        "name": "Lava Bakery and Coffee",
+        "location": "Austurvegur 20",
+        "address": "Austurvegur 20, 870 Vík, Iceland",
+        "product": "肉桂面包卷",
+        "rating": 4.2,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/lava.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/976748",
+        "placeId": "ChIJL41zmEhK10gR9p4sz9Xpzrk"
+      }
+    ],
+    "shopContext": "镇上店铺",
+    "shopInline": true
   },
   {
     "query": "Reynisfjara Iceland",
@@ -1675,7 +1984,37 @@
       "do": "出站看白色曲面雨棚和下沉式自行车停车区。",
       "near": "旁边的市集有 Hallernes 开放式三明治。",
       "query": "Hallernes Smørrebrød Torvehallerne Copenhagen Denmark"
-    }
+    },
+    "shops": [
+      {
+        "name": "Hallernes Smørrebrød",
+        "location": "Torvehallerne · Rømersgade 18",
+        "address": "Rømersgade 18, 1362 København, Denmark",
+        "product": "丹麦开放式三明治",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/hallernes.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/1619131",
+        "query": "Hallernes Smørrebrød · Torvehallerne, Rømersgade 18, 1362 København, Denmark",
+        "placeId": "ChIJzSGiCwVTUkYRM2XmxLIIRqc"
+      },
+      {
+        "name": "Coffee Collective",
+        "location": "Torvehallerne · Vendersgade 6D",
+        "address": "Vendersgade 6D, 1363 København, Denmark",
+        "product": "咖啡与扭结面包",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/collective.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/116423/coffee-collective-torvehallerne",
+        "query": "Coffee Collective · Torvehallerne, Vendersgade 6D, 1363 København, Denmark",
+        "placeId": "ChIJ7W8jlK1TUkYRubHjTr86lzw"
+      }
+    ],
+    "shopContext": "车站旁的美食市场",
+    "shopInline": true
   },
   {
     "query": "Copenhagen Central Station",
@@ -1741,17 +2080,66 @@
     "id": "p78",
     "countryName": "丹麦",
     "countryId": "denmark",
-    "image": "../nordic/assets/day-16-1.jpg",
-    "imageLabel": "Strøget 步行街",
-    "imageSource": "https://lex.dk/hvid_jul",
+    "image": "../nordic-v2/assets/shops/hay.jpg",
+    "imageLabel": "HAY House · 彩色托盘与吊灯",
+    "imageSource": "https://concreteplayground.com/copenhagen/shop/hay-house",
     "description": "约 2–3 小时。",
     "rating": null,
     "mapLabel": "Strøget",
     "visit": {
-      "do": "逛 HAY House，挑造型特别的挂钟、花瓶和靠垫。",
+      "do": "去 HAY House 看彩色托盘和吊灯，沿街逛北欧家居店。",
       "near": "拐去 Studio Arhoj 看彩釉陶偶和吹制玻璃。",
       "query": "Studio Arhoj Skindergade 7 Copenhagen Denmark"
-    }
+    },
+    "shops": [
+      {
+        "name": "HAY House",
+        "location": "Østergade 61",
+        "address": "Østergade 61, Copenhagen, Denmark",
+        "product": "彩色托盘与吊灯",
+        "rating": 4.4,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/hay.jpg",
+        "credit": "VisitDenmark · Concrete Playground",
+        "source": "https://concreteplayground.com/copenhagen/shop/hay-house"
+      },
+      {
+        "name": "Studio Arhoj",
+        "location": "Skindergade 7",
+        "address": "Skindergade 7, Copenhagen, Denmark",
+        "product": "彩釉陶杯与摆件 · 商品示例",
+        "rating": 4.8,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/arhoj.jpg",
+        "credit": "Bindle",
+        "source": "https://bindlestore.com/blogs/news/what-is-this-studio-arhoj"
+      },
+      {
+        "name": "Illums Bolighus",
+        "location": "Amagertorv 10",
+        "address": "Amagertorv 10, Copenhagen, Denmark",
+        "product": "黑色长臂台灯 · 商品示例",
+        "rating": 4.4,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/illums.jpg",
+        "credit": "Illums Bolighus · VisitCopenhagen",
+        "source": "https://www.visitcopenhagen.com/copenhagen/planning/illums-bolighus-gdk412280"
+      },
+      {
+        "name": "Royal Copenhagen",
+        "location": "Amagertorv 6",
+        "address": "Amagertorv 6, Copenhagen, Denmark",
+        "product": "蓝白瓷杯与餐盘 · 商品示例",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/royal.jpg",
+        "credit": "Royal Copenhagen · VisitCopenhagen",
+        "source": "https://www.visitcopenhagen.com/copenhagen/planning/royal-copenhagen-flagship-store-gdk412381"
+      }
+    ],
+    "shopContext": "步行街及周边",
+    "imageCredit": "VisitDenmark · Concrete Playground",
+    "imageReference": false
   },
   {
     "query": "Louisiana Museum Humlebæk Denmark",
@@ -1789,9 +2177,9 @@
     "id": "p80",
     "countryName": "丹麦",
     "countryId": "denmark",
-    "image": "../nordic/assets/day-17-1.jpg",
-    "imageLabel": "Torvehallerne 美食市场",
-    "imageSource": "https://www.cntraveler.com/stories/2012-06-02/torvehallerne-copenhagen-scandinavian-food-market-photos",
+    "image": "../nordic-v2/assets/shops/hallernes.jpg",
+    "imageLabel": "Hallernes Smørrebrød · 丹麦开放式三明治",
+    "imageSource": "https://wanderlog.com/place/details/1619131",
     "description": "约 1–1.5 小时。",
     "rating": null,
     "mapLabel": "Torvehallerne",
@@ -1799,7 +2187,37 @@
       "do": "坐在 Hallernes 吧台，看厨师做腌三文鱼开放式三明治。",
       "near": "市场里的 Coffee Collective 有一幅咖啡产地地图。",
       "query": "Coffee Collective Torvehallerne Vendersgade 6D Copenhagen Denmark"
-    }
+    },
+    "shops": [
+      {
+        "name": "Hallernes Smørrebrød",
+        "location": "Torvehallerne · Rømersgade 18",
+        "address": "Rømersgade 18, 1362 København, Denmark",
+        "product": "丹麦开放式三明治",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/hallernes.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/1619131",
+        "query": "Hallernes Smørrebrød · Torvehallerne, Rømersgade 18, 1362 København, Denmark",
+        "placeId": "ChIJzSGiCwVTUkYRM2XmxLIIRqc"
+      },
+      {
+        "name": "Coffee Collective",
+        "location": "Torvehallerne · Vendersgade 6D",
+        "address": "Vendersgade 6D, 1363 København, Denmark",
+        "product": "咖啡与扭结面包",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/collective.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/116423/coffee-collective-torvehallerne",
+        "query": "Coffee Collective · Torvehallerne, Vendersgade 6D, 1363 København, Denmark",
+        "placeId": "ChIJ7W8jlK1TUkYRubHjTr86lzw"
+      }
+    ],
+    "imageCredit": "Wanderlog",
+    "imageReference": false
   },
   {
     "query": "Rosenborg Castle Copenhagen",
@@ -1840,16 +2258,41 @@
     "description": "约 1.5–2 小时。",
     "source": "https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/street-guide-jaegersborggade",
     "rating": null,
-    "imageReference": true,
-    "image": "../nordic/assets/day-16-1.jpg",
-    "imageLabel": "Strøget 步行街",
-    "imageSource": "https://lex.dk/hvid_jul",
+    "imageReference": false,
+    "image": "../nordic-v2/assets/shops/inge.jpg",
+    "imageLabel": "Inge Vincents · 手作白瓷花器",
+    "imageSource": "https://www.visitcopenhagen.dk/koebenhavn/planlaeg-din-tur/keramiker-inge-vincents-gdk695047",
     "mapLabel": "Jægersborggade",
     "visit": {
       "do": "43 号的 Inge Vincents 有薄如纸的白瓷杯和花瓶。",
       "near": "到 57 号 Coffee Collective 喝咖啡看街景。",
       "query": "Coffee Collective Jægersborggade 57 Copenhagen Denmark"
-    }
+    },
+    "shops": [
+      {
+        "name": "Inge Vincents",
+        "location": "Jægersborggade 43",
+        "address": "Jægersborggade 43, Copenhagen, Denmark",
+        "product": "手作白瓷花器",
+        "rating": 4.8,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/inge.jpg",
+        "credit": "Inge Vincents · VisitCopenhagen",
+        "source": "https://www.visitcopenhagen.dk/koebenhavn/planlaeg-din-tur/keramiker-inge-vincents-gdk695047"
+      },
+      {
+        "name": "Coffee Collective",
+        "location": "Jægersborggade 57",
+        "address": "Jægersborggade 57, Copenhagen, Denmark",
+        "product": "手冲咖啡",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/coffee.jpg",
+        "credit": "Coffee Collective",
+        "source": "https://coffeecollective.dk/pages/coffee-shop/jaeggersborggade"
+      }
+    ],
+    "imageCredit": "Inge Vincents · VisitCopenhagen"
   },
   {
     "id": "p84",
@@ -1866,16 +2309,41 @@
     "description": "从中央车站往西走，约 1–1.5 小时。",
     "source": "https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/where-to-shop-in-vesterbro",
     "rating": null,
-    "imageReference": true,
-    "image": "../nordic/assets/day-17-1.jpg",
-    "imageLabel": "Torvehallerne 美食市场",
-    "imageSource": "https://www.cntraveler.com/stories/2012-06-02/torvehallerne-copenhagen-scandinavian-food-market-photos",
+    "imageReference": false,
+    "image": "../nordic-v2/assets/shops/kyoto.jpg",
+    "imageLabel": "KYOTO · 针织衫与休闲外套",
+    "imageSource": "https://silverkris.singaporeair.com/guide/denmark/cph/shop-copenhagen/kyoto/",
     "mapLabel": "Istedgade",
     "visit": {
       "do": "逛 Istedgade 95 号的 KYOTO 买手店，挑休闲服饰和运动鞋。",
       "near": "同街 80 号的 DANSK 有设计椅、灯具和装框海报。",
       "query": "DANSK Made for Rooms Istedgade 80 Copenhagen Denmark"
-    }
+    },
+    "shops": [
+      {
+        "name": "KYOTO",
+        "location": "Istedgade 95",
+        "address": "Istedgade 95, Copenhagen, Denmark",
+        "product": "针织衫与休闲外套",
+        "rating": 4.2,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/kyoto.jpg",
+        "credit": "KYOTO · SilverKris",
+        "source": "https://silverkris.singaporeair.com/guide/denmark/cph/shop-copenhagen/kyoto/"
+      },
+      {
+        "name": "DANSK Made for Rooms",
+        "location": "Istedgade 80",
+        "address": "Istedgade 80, Copenhagen, Denmark",
+        "product": "随行水瓶与保温杯",
+        "rating": 3.9,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/dansk.jpg",
+        "credit": "KINTO Europe",
+        "source": "https://kinto-europe.com/blogs/journal/dansk"
+      }
+    ],
+    "imageCredit": "KYOTO · SilverKris"
   },
   {
     "id": "p-hesten",
@@ -1980,8 +2448,8 @@
     "kind": "shopping",
     "countryId": "norway",
     "countryName": "挪威",
-    "image": "../nordic-v2/assets/dining/raketten-1.webp",
-    "imageLabel": "Stortorget 广场旁 · 火箭小亭",
+    "image": "../nordic-v2/assets/dining/raketten-2.webp",
+    "imageLabel": "Raketten Bar & Pølse · 招牌热狗",
     "imageSource": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
     "description": "11:35–12:10，Raketten 火箭小亭附近。开摊时间待定，随后步行去 Tromsø Kulturhus。",
     "rating": null,
@@ -2001,7 +2469,50 @@
       "do": "找萨米传统手工艺 duodji，逛设计摊、尝当地小吃。",
       "near": "广场边的 Raketten 火箭小亭适合尝热狗。",
       "query": "Raketten Bar and Polse Storgata 94B Tromso Norway"
-    }
+    },
+    "shops": [
+      {
+        "name": "Raketten Bar & Pølse",
+        "location": "Storgata 94B · 火箭小亭",
+        "address": "Storgata 94B, 9008 Tromsø, Norway",
+        "product": "招牌热狗",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/dining/raketten-2.webp",
+        "credit": "Google Maps · Raketten Bar & Pølse",
+        "source": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
+        "mapUrl": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
+        "position": "50% 51%"
+      },
+      {
+        "name": "Tromsø Gift & Souvenir Shop",
+        "location": "Strandgata 36",
+        "address": "Strandgata 36, 9008 Tromsø, Norway",
+        "product": "挪威山妖摆件",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/gift.jpg",
+        "credit": "Wanderlog",
+        "source": "https://wanderlog.com/place/details/4580143/troms%C3%B8-gift--souvenir-shop-as",
+        "placeId": "ChIJ58QNwazFxEURBhvRaG-Dlkw"
+      },
+      {
+        "name": "FINT kafé & bar",
+        "location": "Skippergata 1C",
+        "address": "Skippergata 1C, 9008 Tromsø, Norway",
+        "product": "溏心蛋吐司",
+        "rating": 4.5,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/dining/fint-3.webp",
+        "credit": "Google Maps · FINT kafé & bar",
+        "source": "https://www.google.com/maps/place/FINT+kaf%C3%A9+%26+bar/@69.6521789,18.9606857,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c5f1073de16b:0xe0221753ccc40830!8m2!3d69.6521789!4d18.9606857!16s%2Fg%2F11p11dwm6j",
+        "mapUrl": "https://www.google.com/maps/place/FINT+kaf%C3%A9+%26+bar/@69.6521789,18.9606857,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c5f1073de16b:0xe0221753ccc40830!8m2!3d69.6521789!4d18.9606857!16s%2Fg%2F11p11dwm6j",
+        "position": "50% 40%"
+      }
+    ],
+    "shopContext": "集市附近",
+    "imageCredit": "Google Maps · Raketten Bar & Pølse",
+    "imageReference": false
   },
   {
     "id": "p-reindeer-racing",
@@ -2052,17 +2563,43 @@
     "kind": "attraction",
     "countryId": "denmark",
     "countryName": "丹麦",
-    "image": "../nordic-v2/assets/architecture/frama-studio-960.webp",
-    "imageLabel": "FRAMA · 历史药房设计空间",
-    "imageSource": "https://www.visitcopenhagen.com/copenhagen/planning/frama-gdk1106176",
+    "image": "../nordic-v2/assets/shops/frama.jpg",
+    "imageLabel": "FRAMA Studio Store · St. Pauls 系列香水 · 商品示例",
+    "imageSource": "https://popbee.com/beauty/frama-danish-brand-indie-brand-home-fragrances",
     "rating": null,
-    "imageCredit": "Frama Studio / PR photo / VisitCopenhagen",
+    "imageCredit": "FRAMA · POPBEE",
     "mapLabel": "FRAMA",
     "visit": {
       "do": "在老药房看木柜与新家具的搭配，试闻 FRAMA 香氛。",
       "near": "店内 Apotek 57 有当日现做的时令小食和饮品。",
       "query": "Apotek 57 Fredericiagade 57 Copenhagen Denmark"
-    }
+    },
+    "shops": [
+      {
+        "name": "FRAMA Studio Store",
+        "location": "Fredericiagade 57",
+        "address": "Fredericiagade 57, Copenhagen, Denmark",
+        "product": "St. Pauls 系列香水 · 商品示例",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/frama.jpg",
+        "credit": "FRAMA · POPBEE",
+        "source": "https://popbee.com/beauty/frama-danish-brand-indie-brand-home-fragrances",
+        "position": "50% 65%"
+      },
+      {
+        "name": "Apotek 57",
+        "location": "FRAMA 店内 · Fredericiagade 57",
+        "address": "Fredericiagade 57, Copenhagen, Denmark",
+        "product": "番茄吐司与咖啡",
+        "rating": 4.0,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/apotek.jpg",
+        "credit": "FRAMA · Apotek 57",
+        "source": "https://framacph.com/blogs/stores/apotek-57/"
+      }
+    ],
+    "imageReference": false
   },
   {
     "id": "p-frederik",
@@ -2104,17 +2641,42 @@
     "kind": "attraction",
     "countryId": "denmark",
     "countryName": "丹麦",
-    "image": "../nordic/assets/day-16-0.jpg",
-    "imageLabel": "Illums Bolighus 设计家居店",
-    "imageSource": "https://www.illumsbolighus.dk",
+    "image": "../nordic-v2/assets/shops/illums.jpg",
+    "imageLabel": "Illums Bolighus · 黑色长臂台灯 · 商品示例",
+    "imageSource": "https://www.visitcopenhagen.com/copenhagen/planning/illums-bolighus-gdk412280",
     "rating": null,
-    "imageReference": true,
+    "imageReference": false,
     "mapLabel": "Illums 家居",
     "visit": {
       "do": "逛 10 号旗舰店，看北欧灯具、家具和餐桌玻璃器皿。",
       "near": "同一广场 6 号的皇家哥本哈根有蓝白花瓷。",
       "query": "Royal Copenhagen Flagship Store Amagertorv 6 Copenhagen Denmark"
-    }
+    },
+    "shops": [
+      {
+        "name": "Illums Bolighus",
+        "location": "Amagertorv 10",
+        "address": "Amagertorv 10, Copenhagen, Denmark",
+        "product": "黑色长臂台灯 · 商品示例",
+        "rating": 4.4,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/illums.jpg",
+        "credit": "Illums Bolighus · VisitCopenhagen",
+        "source": "https://www.visitcopenhagen.com/copenhagen/planning/illums-bolighus-gdk412280"
+      },
+      {
+        "name": "Royal Copenhagen",
+        "location": "Amagertorv 6",
+        "address": "Amagertorv 6, Copenhagen, Denmark",
+        "product": "蓝白瓷杯与餐盘 · 商品示例",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/royal.jpg",
+        "credit": "Royal Copenhagen · VisitCopenhagen",
+        "source": "https://www.visitcopenhagen.com/copenhagen/planning/royal-copenhagen-flagship-store-gdk412381"
+      }
+    ],
+    "imageCredit": "Illums Bolighus · VisitCopenhagen"
   },
   {
     "id": "p-diamond",
@@ -2435,7 +2997,37 @@
       "near": "顺路去 Sandholt 面包房挑酸种面包和糕点。",
       "query": "Sandholt Bakery Reykjavik Iceland"
     },
-    "stayId": "reykjavik"
+    "stayId": "reykjavik",
+    "shops": [
+      {
+        "name": "Sandholt",
+        "location": "Laugavegur 36",
+        "address": "Laugavegur 36, 101 Reykjavík, Iceland",
+        "product": "水果挞与小蛋糕",
+        "rating": 4.6,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/dining/sandholt-2.webp",
+        "credit": "Google Maps · Sandholt",
+        "source": "https://www.google.com/maps/place/Sandholt/@64.1450318,-21.9263398,17z/data=!3m1!4b1!4m6!3m5!1s0x48d674c7c735704b:0xa9e2be015da85d40!8m2!3d64.1450318!4d-21.9263398!16s%2Fg%2F1tfm67c4",
+        "mapUrl": "https://www.google.com/maps/place/Sandholt/@64.1450318,-21.9263398,17z/data=!3m1!4b1!4m6!3m5!1s0x48d674c7c735704b:0xa9e2be015da85d40!8m2!3d64.1450318!4d-21.9263398!16s%2Fg%2F1tfm67c4",
+        "position": "50% 82%"
+      },
+      {
+        "name": "冰岛手编协会",
+        "location": "Skólavörðustígur 19",
+        "address": "Skólavörðustígur 19, 101 Reykjavík, Iceland",
+        "product": "冰岛手织毛衣",
+        "rating": 4.7,
+        "checked": "2026.12.23",
+        "image": "../nordic-v2/assets/shops/handknitting.jpg",
+        "credit": "The Handknitting Association of Iceland",
+        "source": "https://handknitted.is/stores/",
+        "query": "The Handknitting Association of Iceland, Skólavörðustígur 19, 101 Reykjavík, Iceland",
+        "placeId": "ChIJv37-Js101kgRcqahnmNwefE"
+      }
+    ],
+    "shopContext": "住宿附近",
+    "shopInline": true
   },
   {
     "id": "p-jokulsarlon-hotel",
