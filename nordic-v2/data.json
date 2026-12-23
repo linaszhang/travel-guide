@@ -86,12 +86,20 @@
               "destination": "Vuorikatu 22, 00100 Helsinki, Finland",
               "transit": {
                 "label": "I / P 列车",
-                "minutes": "40–50",
+                "minutes": "45–60",
                 "price": "两人约 ¥69",
-                "route": "坐到中央车站，步行约 5 分钟到公寓。",
+                "route": "机场乘电梯下站台，坐到中央车站。",
                 "source": "HSL App",
                 "url": "https://www.hsl.fi/en/travelling/visitors/airport-train",
-                "detail": "ABC 票约 ¥34.5／人"
+                "detail": "ABC 票约 ¥34.5／人",
+                "walk": {
+                  "direction": "toStay",
+                  "stop": "Bergbominkuja, Helsinki, Finland",
+                  "via": "Vilhonkatu, Helsinki, Finland",
+                  "minutes": "10–15",
+                  "effort": "上坡稍费力",
+                  "note": "从 1–3 号站台旁的 Bergbominkuja 出站，穿过 Rautatientori 广场走 Vilhonkatu，可避开楼梯和天桥。"
+                }
               },
               "taxi": {
                 "label": "打车",
@@ -827,10 +835,18 @@
                 "label": "I 线列车",
                 "minutes": "50–60",
                 "price": "两人约 ¥69",
-                "route": "04:15 出门，步行至中央车站。参考班次 04:36 → 05:03，行前查 HSL。",
+                "route": "04:15 前出门，雪天再提前 10 分钟。参考班次 04:36 → 05:03，行前查 HSL。",
                 "source": "HSL App",
                 "url": "https://www.hsl.fi/en/travelling/visitors/airport-train",
-                "detail": "ABC 票约 ¥34.5／人"
+                "detail": "ABC 票约 ¥34.5／人",
+                "walk": {
+                  "direction": "toAirport",
+                  "stop": "Elielinaukio, Helsinki, Finland",
+                  "via": "Kaivokatu, Helsinki, Finland",
+                  "minutes": "15–20",
+                  "effort": "清晨要绕行",
+                  "note": "站厅 05:00 才开，按指示走 Elielinaukio 侧地面通道。机场有电梯，可避开楼梯和天桥。"
+                }
               },
               "taxi": {
                 "label": "打车",
@@ -3408,7 +3424,7 @@
             "title": "哥本哈根机场 → Aperon",
             "body": [
               {
-                "t": "在 Pustervig 8 寄存行李，再去新港。",
+                "t": "在 Pustervig 8 寄存行李后去新港。寄存柜在地下室，无电梯，需搬箱下楼。",
                 "links": []
               }
             ],
@@ -3432,10 +3448,18 @@
                 "label": "M2 地铁",
                 "minutes": "25–35",
                 "price": "两人约 ¥100",
-                "route": "T3 往 Vanløse → Nørreport，步行 5 分钟。",
+                "route": "T3 往 Vanløse 方向，在 Nørreport 下车。",
                 "source": "3 区票",
                 "url": "https://dinoffentligetransport.dk/en/how-to-travel/airport",
-                "detail": "约 ¥50／人，含机场附加费"
+                "detail": "约 ¥50／人，含机场附加费",
+                "walk": {
+                  "direction": "toStay",
+                  "stop": "Nørreport Station, Copenhagen, Denmark",
+                  "via": "Kultorvet, Copenhagen, Denmark",
+                  "minutes": "6–10",
+                  "effort": "较好走",
+                  "note": "两站都有电梯，可避开楼梯和室外天桥。沿步行街经 Kultorvet 广场到公寓，石板路略颠。"
+                }
               },
               "taxi": {
                 "label": "打车",
@@ -3648,7 +3672,7 @@
             "title": "Aperon 取行李 → 哥本哈根机场",
             "body": [
               {
-                "t": "20:00 飞上海，建议 16:15 取行李，17:00 前到机场。",
+                "t": "20:00 飞上海，建议 16:15 取行李，17:00 前到机场。公寓无电梯，需从地下室搬箱上楼。",
                 "links": []
               }
             ],
@@ -3672,10 +3696,18 @@
                 "label": "M2 地铁",
                 "minutes": "25–35",
                 "price": "两人约 ¥100",
-                "route": "步行约 5 分钟到 Nørreport，坐至 Lufthavnen（T3）。",
+                "route": "从 Nørreport 坐到终点站 Lufthavnen（T3）。",
                 "source": "3 区票",
                 "url": "https://dinoffentligetransport.dk/en/how-to-travel/airport",
-                "detail": "约 ¥50／人，含机场附加费"
+                "detail": "约 ¥50／人，含机场附加费",
+                "walk": {
+                  "direction": "toAirport",
+                  "stop": "Nørreport Station, Copenhagen, Denmark",
+                  "via": "Kultorvet, Copenhagen, Denmark",
+                  "minutes": "6–10",
+                  "effort": "较好走",
+                  "note": "经 Kultorvet 广场沿步行街到地铁站，石板路略颠。两站都有电梯，可避开楼梯和室外天桥。"
+                }
               },
               "taxi": {
                 "label": "打车",

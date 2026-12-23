@@ -37,6 +37,12 @@ const driveLabel=name=>({'Super central studio apartment':'市中心公寓','EIR
 function airportTransferHTML(tr){
   if(!tr)return '';
   const directions='https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(tr.origin)+'&destination='+encodeURIComponent(tr.destination);
+  const walking=w=>{
+    if(!w)return '';
+    const [from,to]=w.direction==='toStay'?[w.stop,tr.destination]:[tr.origin,w.stop];
+    const url='https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(from)+'&destination='+encodeURIComponent(to)+'&waypoints='+encodeURIComponent(w.via)+'&travelmode=walking';
+    return `<div class="transfer-walk"><a class="transfer-mode" href="${esc(url)}" target="_blank" rel="noopener">拖箱步行 ${esc(w.minutes)} 分钟 ↗</a><span> · ${esc(w.effort)}</span><p>${esc(w.note)}</p></div>`;
+  };
   const option=(item,mode)=>`<div class="transfer-option">
     <div class="transfer-line">
       <a class="transfer-mode" href="${esc(directions+'&travelmode='+mode)}" target="_blank" rel="noopener">${esc(item.label)} ↗</a>
@@ -45,6 +51,7 @@ function airportTransferHTML(tr){
     </div>
     ${item.route?`<p>${placeText(item.route)}</p>`:''}
     <p><a class="place-link" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.source)}</a> · ${esc(item.detail)}</p>
+    ${walking(item.walk)}
   </div>`;
   return `<div class="airport-transfer" role="group" aria-label="机场交通方案">${option(tr.transit,'transit')}${option(tr.taxi,'driving')}</div>`;
 }
@@ -328,7 +335,7 @@ function initializeItinerary(payload){flightMonitorData=payload['flight-monitor'
 Promise.resolve().then(async()=>{
  const inline=document.getElementById('itinerary-bootstrap');
  if(inline){const payload=JSON.parse(inline.textContent);inline.remove();initializeItinerary(payload);return;}
- const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=59'),loadItineraryJSON('../nordic-v2/points.json?v=33'),loadItineraryJSON('../nordic-v2/stays.json?v=37'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
+ const [data,points,stays,experiences]=await Promise.all([loadItineraryJSON('../nordic-v2/data.json?v=60'),loadItineraryJSON('../nordic-v2/points.json?v=33'),loadItineraryJSON('../nordic-v2/stays.json?v=37'),loadItineraryJSON('../nordic-v2/experiences.json?v=23')]);
  initializeItinerary({data,points,stays,experiences});
 }).catch(loadingFailure);
 

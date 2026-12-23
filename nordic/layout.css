@@ -328,6 +328,9 @@ body.budget-calculation-open{overflow:hidden}
 .transfer-mode:hover,.transfer-mode:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .transfer-line strong{margin-left:auto;font-weight:600}
 .transfer-option p{margin:3px 0 0;text-wrap:pretty}
+.transfer-walk{margin-top:8px}
+.transfer-walk span{white-space:nowrap;color:var(--ink)}
+.transfer-walk p{margin-top:2px}
 @media(max-width:860px){
   .airport-transfer{padding:0 10px}
   .transfer-option{padding:9px 0}
