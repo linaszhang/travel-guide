@@ -5,20 +5,20 @@
     "day": 5,
     "title": "Hesten／Segla · 自主雪山徒步",
     "location": "塞尼亚岛 · Fjordgård／Hesten",
-    "duration": "含交通与装备检查预留约4–6h；按天气折返",
+    "duration": "约 4–6 小时，含交通和装备检查",
     "price": 0,
-    "intro": "从Fjordgård自主前往Hesten方向观景，欣赏Segla侧面与峡湾；不安排登顶Segla。",
-    "meeting": "2月10日自行驾车至Fjordgård的Hesten徒步起点，无向导集合安排。",
+    "intro": "从 Hesten 方向看 Segla 侧面与峡湾，不登 Segla。",
+    "meeting": "2 月 10 日自驾至 Fjordgård 的 Hesten 徒步起点。",
     "includes": [
-      "自主徒步，无向导费用",
-      "雪鞋、登山杖及防滑装备自行准备或租赁",
-      "按天气、积雪与天光决定路线及折返位置"
+      "自主徒步，无向导",
+      "按天气、积雪和天光决定折返点"
     ],
     "notes": [
-      "白天活动，提前检查天气、道路与雪崩预报；条件不适合时取消山地徒步。",
-      "保留Fjordgård村内和海岸观景作为天气备选。"
+      "出发前查天气、路况和雪崩预报，只在白天徒步。",
+      "自备或租用雪鞋、登山杖和防滑装备。",
+      "条件不佳时取消登山，改在 Fjordgård 村内或海岸观景。"
     ],
-    "priceNote": "自主徒步预算¥0；装备租赁与停车另计。",
+    "priceNote": "自主徒步预算 ¥0，装备租赁和停车另计。",
     "operator": "自主安排",
     "imageCredit": "Senja by Heart（Hesten／Segla冬季景观参考，非所列运营方的实拍团次）",
     "imageSource": "https://senjabyheart.no/en/product/snowshoe-hike-to-hesten-with-segla-view/",
@@ -43,20 +43,19 @@
     "day": 4,
     "title": "峡湾游船与海钓 · All-inclusive",
     "location": "特罗姆瑟 · Arctic Fjord Cruise",
-    "duration": "约5h · 2.9 10:00–15:00",
+    "duration": "2 月 9 日 10:00–15:00（约 5 小时）",
     "price": 1358,
-    "intro": "已预订Polar Adventures全包峡湾游船：欣赏雪山与峡湾，途中体验海钓，一次完成海上观景与钓鱼；不再另报罗弗敦海钓。",
-    "meeting": "2月9日09:45前到Killengreens gate 7–11前方码头集合；10:00出发，约15:00返回同一地点。",
+    "intro": "乘船看雪山与峡湾，途中体验海钓。",
+    "meeting": "09:45 前到 Killengreens gate 7–11 前方码头，返程回原码头。",
     "includes": [
-      "已订All-inclusive Fjord and Fishing Cruise套餐",
-      "峡湾观景＋海钓体验，非仅观景游船",
-      "具体餐饮与随船服务以已订套餐为准"
+      "All-inclusive Fjord and Fishing Cruise",
+      "峡湾观景和海钓，餐饮与随船服务以套餐为准"
     ],
     "notes": [
-      "甲板风大，带帽子、手套和防风衣物。",
-      "返港后约15:30自驾出发，晚上入住塞尼亚北部。"
+      "甲板风大，带帽子、手套和防风外套。",
+      "约 15:30 自驾去塞尼亚北部住宿。"
     ],
-    "priceNote": "已预订，¥1,358／人。",
+    "priceNote": "已订 Polar Adventures 全包套餐，¥1,358／人。",
     "url": "https://www.getyourguide.com/tromso-l32375/tromso-s-top-rated-fjord-fishing-cruise-lunch-included-t102233/",
     "operator": "Polar Adventures",
     "photos": [
@@ -86,20 +85,18 @@
     "day": 3,
     "title": "驯鹿雪橇25–30分钟 · 喂食与萨米文化",
     "location": "特罗姆瑟 · 驯鹿营地",
-    "duration": "总行程约4h；雪橇25–30分钟",
+    "duration": "约 4 小时，含接送",
     "price": 1534.2,
-    "intro": "2 月 8 日下午乘巴士去驯鹿营地，坐 25–30 分钟雪橇，喂驯鹿、听萨米故事，再吃一顿热餐。",
-    "meeting": "2月8日12:40到Prostneset巴士总站集合；13:00出发，总行程约4小时，约17:00返回同一地点。",
+    "intro": "乘巴士到驯鹿营地，听萨米故事。",
+    "meeting": "2 月 8 日 12:40 到 Prostneset 巴士总站，13:00 出发，约 17:00 回原站。",
     "includes": [
-      "短程驯鹿雪橇与喂食体验",
-      "热餐、热饮与萨米文化介绍",
-      "市区往返接送"
+      "驯鹿雪橇 25–30 分钟、喂食和萨米文化介绍",
+      "热餐、热饮和市区往返接送"
     ],
     "notes": [
-      "已订25–30分钟雪橇选项；全团约4小时，包含接送时间。",
-      "穿保暖防水衣物、手套帽子与冬季鞋。"
+      "穿防水保暖衣物和冬靴，带手套、帽子。"
     ],
-    "priceNote": "已预订，¥1,534.2／人。",
+    "priceNote": "已订短程雪橇，¥1,534.2／人。",
     "url": "https://www.getyourguide.com/tromso-l32375/tromso-reindeer-sledding-and-feeding-with-sami-culture-t180764?date_from=2027-02-08",
     "operator": "Tromsø Arctic Reindeer",
     "photos": [
@@ -130,18 +127,18 @@
     "location": "特罗姆瑟 · Grønnegata",
     "duration": "计划观赛约 40 分钟",
     "price": 175,
-    "intro": "萨米周的压轴比赛在特罗姆瑟市中心举行。驯鹿拉着脚踩雪板的选手沿街冲刺，201 米的赛程有时要靠终点照片才能分出胜负。",
-    "meeting": "2027 年 2 月 7 日（周日）特罗姆瑟当地时间 13:00 在 Grønnegata 开赛。车停 Fjellet P-hus，逛完 Stortorget 广场的萨米集市，建议 12:30 前步行到赛道旁。地图定位到附近的售票点 Tromsø Kulturhus（Erling Bangsunds plass 1, 9008 Tromsø），观众入口以现场标识为准。",
+    "intro": "萨米周压轴赛。驯鹿牵引脚踩雪板的选手沿街冲刺 201 米。",
+    "meeting": "2027 年 2 月 7 日（周日）当地时间 12:30 前到 Grønnegata。车停 Fjellet P-hus，从 Stortorget 广场步行至赛道。附近售票点为 Tromsø Kulturhus（Erling Bangsunds plass 1, 9008 Tromsø），入口看现场指示。",
     "includes": [
       "已购 2 张成人观赛票",
-      "现场观看挪威驯鹿竞速锦标赛（NM i Reinkappkjøring）"
+      "NM i Reinkappkjøring 现场观赛"
     ],
     "notes": [
-      "两张票的票面时段均为 08:00–22:00。主办方赛程列明 13:00 开赛，未公布结束时间。",
-      "提前把双页电子票存到手机，每人一页。户外观赛记得带保暖手套。",
-      "计划 13:40 左右离场去坐缆车。若想看完比赛，可顺延上山时间。"
+      "票面时段为 08:00–22:00。比赛 13:00 开始，结束时间未公布。",
+      "电子票存至手机，每人一页。户外观赛带保暖手套。",
+      "计划 13:40 离场坐缆车。若想看完比赛，可推迟上山。"
     ],
-    "priceNote": "已购票，250 NOK／人，两张共 500 NOK。按攻略汇率 1 NOK ≈ ¥0.70 估算，约 ¥175／人。",
+    "priceNote": "250 NOK／人，两张共 500 NOK。按 1 NOK ≈ ¥0.70 折合约 ¥175／人。",
     "url": "https://msm.no/en/sami-week/program-samisk-uke/",
     "operator": "Midnight Sun Marathon",
     "photos": [
@@ -167,19 +164,18 @@
     "day": 7,
     "title": "传统渔船冬季海钓",
     "location": "罗弗敦 · 斯沃尔维尔",
-    "duration": "约4h（原行程参考）",
+    "duration": "约 4 小时",
     "price": 900,
-    "intro": "原计划在罗弗敦乘传统渔船体验海钓。因2月9日已订的特罗姆瑟峡湾游船包含海钓，本项目暂移至已排除项目，避免重复安排。",
-    "meeting": "原行程集合点：J. E. Paulsens gate 9，Svolvær；建议提前30分钟到场。",
+    "intro": "2 月 9 日特罗姆瑟游船已含海钓，罗弗敦不再重复安排。",
+    "meeting": "Svolvær，J. E. Paulsens gate 9，提前 30 分钟到场。",
     "includes": [
-      "海钓与船员指导体验",
-      "渔具及随船装备以预订产品为准"
+      "传统渔船海钓和船员指导",
+      "渔具及随船装备以套餐为准"
     ],
     "notes": [
-      "暂不安排；海钓体验已包含在2月9日Polar Adventures峡湾游船中。",
-      "保留项目资料，后续如需恢复可重新核对团期与价格。"
+      "如改订，先核对团期和价格。"
     ],
-    "priceNote": "原预算¥900／人，当前不计入游玩项目小计及总预算。",
+    "priceNote": "原预算 ¥900／人。",
     "url": "https://xxlofoten.no/en/experiences/fishing-trip-svolvaer/",
     "operator": "XXLofoten",
     "photos": [
@@ -208,20 +204,19 @@
     "day": 9,
     "title": "Blue Lagoon 蓝湖 · Comfort",
     "location": "冰岛 · 雷克雅内斯半岛",
-    "duration": "原预约2.14 16:00 · 已从行程排除",
+    "duration": "原预约 2 月 14 日 16:00",
     "price": 1059.8,
-    "intro": "本次行程已排除蓝湖温泉，抵达冰岛后直接前往Hveragerði的INNI精品公寓休息、泡汤。保留原Comfort票种及订单参考资料。",
-    "meeting": "原预约：2月14日16:00在Blue Lagoon接待处入场，允许预约时刻起1小时内入场；当前不安排前往。",
+    "intro": "Comfort 温泉票，预约时刻起 1 小时内入场。",
+    "meeting": "Blue Lagoon 接待处。",
     "includes": [
-      "Comfort入场、毛巾、硅泥面膜",
-      "池畔吧1杯指定无酒精饮品",
-      "桑拿、蒸汽浴及电子储物柜手环"
+      "温泉、桑拿和蒸汽浴",
+      "毛巾、硅泥面膜、电子储物柜手环",
+      "池畔吧指定无酒精饮品 1 杯"
     ],
     "notes": [
-      "已从本次行程及预算排除；保留原预订资料，取消及退款状态以平台订单为准。",
-      "2月14日取车后直接前往Hveragerði的INNI精品公寓，使用公寓住客共用泡池。"
+      "移出行程不代表订单已取消或退款已到账，需在预订平台核对。"
     ],
-    "priceNote": "原预订金额¥1,059.80／人；当前不计入游玩项目小计及总预算。排除行程不代表已取消订单或已收到退款，订单状态以预订平台为准。",
+    "priceNote": "原预订 ¥1,059.80／人。",
     "url": "https://www.getyourguide.com/reykjavik-l30/blue-lagoon-admission-package-with-drink-towel-and-mask-t393203/",
     "operator": "Blue Lagoon",
     "photos": [
@@ -243,21 +238,20 @@
     "day": 12,
     "title": "Katla 冰洞＋超级吉普车",
     "location": "冰岛 · 维克 Vík",
-    "duration": "约3h · 2.17 08:30–11:30",
+    "duration": "2 月 17 日 08:30–11:30（约 3 小时）",
     "price": 1616.8,
-    "intro": "从维克乘超级吉普车接近Katla冰洞，再跟随向导步行探索蓝冰与火山灰纹理。本次行程已排除，不计入预算。",
-    "meeting": "2月17日08:15在维克Icewear Magasin后方面海的巴士停车场集合（Austurvegur 20），08:30出发并返回原处。",
+    "intro": "乘超级吉普车去 Katla 冰洞，跟向导看蓝冰和火山灰纹理。",
+    "meeting": "08:15 在维克 Icewear Magasin（Austurvegur 20）后方临海巴士停车场集合，结束后回原处。",
     "includes": [
-      "维克往返超级吉普车接送",
-      "导游带领参观Katla冰洞",
-      "冰爪与头盔"
+      "维克往返超级吉普车",
+      "冰洞向导、冰爪和头盔"
     ],
     "notes": [
-      "已从行程及预算排除；订单状态以预订平台为准。",
-      "集合地在维克，与本次冰河湖活动及霍芬住宿路线不衔接。",
-      "洞穴形态随冰况变化，穿保暖防水衣物和结实徒步鞋。"
+      "维克集合点与当天冰河湖、霍芬路线不衔接。",
+      "洞穴随冰况变化，穿保暖防水衣物和结实的徒步鞋。",
+      "移出行程不代表已取消或退款，需核对平台订单。"
     ],
-    "priceNote": "原预订参考价格¥1,616.80／人，当前不计入预算。",
+    "priceNote": "原预订参考价 ¥1,616.80／人。",
     "url": "https://www.getyourguide.com/vik-l32622/from-vik-katla-ice-cave-and-super-jeep-tour-t135519/",
     "operator": "Arctic Adventures",
     "photos": [
@@ -284,20 +278,19 @@
     "excluded": true,
     "title": "自行驾驶哈士奇雪橇",
     "location": "特罗姆瑟 · Kvaløya",
-    "duration": "全程约4h15m · 雪橇约45min",
+    "duration": "全程约 4 小时 15 分，雪橇约 45 分钟",
     "price": 2399,
-    "intro": "两人共用一辆雪橇，轮流驾驶与乘坐，在向导带领下穿过北极冬季雪原。全程还包含接送、基础教学、狗舍参观与热午餐。",
-    "meeting": "原计划在Radisson Blu酒店门前集合，发团前15分钟到场；营地巴士约25–35分钟／程。",
+    "intro": "两人共用一辆雪橇，跟着向导在雪原轮流驾驶。",
+    "meeting": "提前 15 分钟到 Radisson Blu 酒店门前，巴士单程约 25–35 分钟。",
     "includes": [
-      "约45分钟双人共享雪橇体验与驾驶教学",
-      "接送、狗舍参观、热午餐与保暖装备（按原计划参考）"
+      "驾驶教学和双人雪橇",
+      "接送、狗舍参观、热午餐和保暖装备"
     ],
     "notes": [
-      "此项目已从当前预算中排除，查看详情不会将其加入预算。",
-      "原计划发团时段07:30／08:30／09:30／10:30；实际日期和集合要求需在预订时确认。",
-      "驾驶需要一定体力与平衡能力；准备帽子和手套，参与要求按运营方说明核对。"
+      "原场次 07:30／08:30／09:30／10:30，预订前核对日期和集合要求。",
+      "驾驶需体力和平衡能力，按运营方要求确认参与条件，带帽子和手套。"
     ],
-    "priceNote": "原预算参考¥2,399／人，当前不计入游玩项目小计及总预算；不是2027年场次的实时售价。",
+    "priceNote": "原预算 ¥2,399／人，2027 年报价待确认。",
     "url": "https://www.villmarkssenter.no/booking/self-drive-dog-sledding/",
     "operator": "Tromsø Villmarkssenter",
     "photos": [
@@ -322,20 +315,19 @@
     "excluded": true,
     "title": "海鹰 RIB 与 Trollfjord",
     "location": "罗弗敦 · Svolvær／Trollfjorden",
-    "duration": "约2h（参考产品）",
+    "duration": "约 2 小时",
     "price": 560,
-    "intro": "从斯沃尔维尔乘开放式RIB快艇出海，沿Raftsundet水道前往Trollfjord，欣赏峡湾山壁并观察海鹰。野生动物出现及可航行路线取决于当天条件。",
-    "meeting": "参考XXLofoten产品：J. E. Paulsens gate 9，Svolvær；发船前30分钟到场。",
+    "intro": "从斯沃尔维尔沿 Raftsundet 水道驶向 Trollfjord，沿途找海鹰。",
+    "meeting": "Svolvær，J. E. Paulsens gate 9，提前 30 分钟到场。",
     "includes": [
-      "RIB峡湾航程与向导讲解",
-      "参考产品提供漂浮保暖服、救生衣与护目镜"
+      "开放式 RIB 快艇和向导讲解",
+      "参考套餐含漂浮保暖服、救生衣和护目镜"
     ],
     "notes": [
-      "此项目已从当前预算中排除，不计入预算，也不会自动替换当天海钓安排。",
-      "开放式快艇体感寒冷，分层穿衣，带帽子、手套及防滑保暖鞋。",
-      "出发时间和冬季可用航线需另行确认。"
+      "确认冬季航线和发船时间，能否看到海鹰取决于当天条件。",
+      "分层穿衣，带帽子、手套和防滑保暖鞋。"
     ],
-    "priceNote": "原预算参考¥560／人，当前不计入总额。运营方现列的参考产品与原预算金额可能不同，重新选择时需核对产品和报价。",
+    "priceNote": "原预算 ¥560／人，需复核套餐和报价。",
     "url": "https://xxlofoten.no/en/experiences/sea-eagle-safari",
     "operator": "XXLofoten",
     "photos": [
@@ -359,19 +351,19 @@
     "day": null,
     "title": "Kvaløya 雪鞋登高徒步",
     "location": "特罗姆瑟 · 鲸岛",
-    "duration": "全程最多约5h",
+    "duration": "最长约 5 小时",
     "price": 1054,
-    "intro": "跟随向导穿过雪地，登高俯瞰峡湾、岛屿与雪山。路线具有一定体力要求，累计爬升可达约400米。",
-    "meeting": "Tromsø Outdoor，Fredrik Langes gate 14；原计划09:20集合、09:30出发。",
+    "intro": "雪鞋登高看峡湾和群岛，累计爬升可达约 400 米。",
+    "meeting": "Tromsø Outdoor，Fredrik Langes gate 14。原计划 09:20 集合，09:30 出发。",
     "includes": [
-      "向导、雪鞋与登山杖",
-      "往返交通、热饮与小点心"
+      "向导、雪鞋和登山杖",
+      "往返交通、热饮和点心"
     ],
     "notes": [
-      "穿保暖防水的高帮徒步鞋；雪鞋是雪地行走工具，不能代替保暖鞋。",
-      "分层穿衣，准备防风防水外层；线路随天气与雪况调整。"
+      "雪鞋需配保暖防水的高帮徒步鞋。",
+      "分层穿衣，外层防风防水。路线按天气和雪况调整。"
     ],
-    "priceNote": "预算¥1,054／人。原行程价格仅供预算参考，具体团期与费用以预订确认为准。",
+    "priceNote": "原预算 ¥1,054／人，团期和报价待确认。",
     "url": "https://www.tromsooutdoor.no/activities/004-guided-snowshoeing-hike-on-kvaloya-tromso-outdoor",
     "operator": "Tromsø Outdoor",
     "photos": [
@@ -396,21 +388,20 @@
     "day": 12,
     "title": "Jökulsárlón 蓝冰洞＋冰川徒步",
     "location": "冰岛 · Jökulsárlón／Breiðamerkurjökull",
-    "duration": "约6h",
+    "duration": "约 6 小时",
     "price": 2150.7,
-    "intro": "原方案为从冰河湖主停车场乘四驱车接近Breiðamerkurjökull冰川，跟随向导徒步探索天然蓝冰洞与冰层纹理。现已从本次行程排除，不计入预算。",
-    "meeting": "原集合点为Jökulsárlón冰河湖主停车场，寻找Ice Walkers Tours运营方车辆；本次行程不安排集合与出发。",
+    "intro": "从冰河湖搭四驱车到 Breiðamerkurjökull 冰川，徒步探访天然蓝冰洞。",
+    "meeting": "原定 2 月 17 日在 Jökulsárlón 冰河湖主停车场找 Ice Walkers Tours 车辆。",
     "includes": [
-      "集合点往返冰川的四驱车交通",
-      "英语专业向导、冰川装备与头灯",
-      "冰川徒步与天然冰洞探索；具体洞穴、数量与路线按当天条件安排"
+      "四驱车往返、英语向导、冰川装备和头灯",
+      "冰川徒步和冰洞探索"
     ],
     "notes": [
-      "已从2月17日行程移除，仅保留项目详情供参考。",
-      "原方案包括向导、四驱接送、冰川装备和头灯；餐饮及冬季服装不包含。",
-      "路线、洞穴与时长由运营方根据当天条件安排。"
+      "自备餐饮和冬季服装。",
+      "洞穴数量、路线和时长按当天冰况调整。",
+      "移出行程不代表已取消或退款，需核对平台订单。"
     ],
-    "priceNote": "原项目参考总价¥4,301.40／2位成人，折合¥2,150.70／人；现已排除，不计入总预算。",
+    "priceNote": "原参考价 ¥4,301.40／2 位成人，折合 ¥2,150.70／人。",
     "url": "https://www.getyourguide.com/north-iceland-l32553/jokulsarlon-glacier-hike-to-a-remote-ice-cave-t552485/",
     "operator": "Ice Walkers Tours",
     "photos": [

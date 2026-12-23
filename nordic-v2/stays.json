@@ -11,8 +11,8 @@
     "options": [
       {
         "name": "Ultra Central - Best Location!",
-        "features": "中央车站步行约4分钟 · 一卧室 · 洗烘机",
-        "description": "翻修后的市中心一卧室公寓，中央车站约270米，Esplanadi约700米。配厨房、洗衣机及烘干机，适合短住和建筑、设计店散步。",
+        "features": "中央车站步行约 4 分钟 · 厨房 · 洗烘机",
+        "description": "距中央车站约 270 米，距 Esplanadi 约 700 米。",
         "url": "https://www.airbnb.cn/rooms/1352071930046861422",
         "total": 1354.44,
         "photos": [
@@ -139,25 +139,25 @@
         ],
         "status": "已预订",
         "notes": [
-          "2月6日15:00后入住，2月7日12:00前退房；次晨07:35航班，提前安排清晨去机场。",
-          "订单总费用¥1,354.44，2人1晚。"
+          "15:00 后入住，12:00 前退房。次晨 07:35 航班。",
+          "Airbnb 订单 ¥1,354.44。"
         ],
         "roomLayout": "1卧室 · 1张床",
         "cancellation": "2027.2.5 15:00前免费取消",
         "userNote": "中央车站附近的最高分",
-        "budgetSummary": "中央车站步行约4分钟，配洗烘机，是个人比较中评分最高的房源。",
+        "budgetSummary": "中央车站步行约 4 分钟，房内可洗烘。",
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内独立厨房"
+            "detail": "独立厨房"
           },
           "washer": {
             "status": "有",
-            "detail": "房内提供"
+            "detail": "房内"
           },
           "dryer": {
             "status": "有",
-            "detail": "房内提供"
+            "detail": "房内"
           },
           "notes": [],
           "sources": [
@@ -169,7 +169,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "未确认",
-            "detail": "公开房源未列明电车充电设施"
+            "detail": ""
           }
         },
         "checkInTime": "15:00后",
@@ -183,7 +183,7 @@
         "hotelFacilities": [
           {
             "name": "公寓设施",
-            "detail": "独立厨房与房内洗衣机、烘干机"
+            "detail": ""
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -205,8 +205,8 @@
     "options": [
       {
         "name": "EIRA Fjord Stay",
-        "features": "2卧室 · 私人桑拿 · 峡湾户外火塘 · 秋千 · 电车充电",
-        "description": "两卧室整租公寓，含厨房、洗衣机、私人浴室与桑拿；文档另备注有秋千。免费私人停车。实际为特罗姆瑟周边峡湾住宿，并非市中心步行范围。 道路对面的峡湾边设户外火塘；房源内可为电车充电，房东标价80 NOK／次。",
+        "features": "私人桑拿 · 峡湾火塘 · 秋千 · 电车充电",
+        "description": "整租公寓，带独立浴室。",
         "url": "https://www.booking.com/hotel/no/the-ramfjord-experience-snowshoes-and-ice-fishing-included.zh-cn.html",
         "total": 5460,
         "photos": [
@@ -615,17 +615,12 @@
         ],
         "status": "已预订",
         "notes": [
-          "2月7日入住、2月9日退房，2位成人、2晚。",
-          "订单总额 NOK 7,900，含清洁费；Booking当前折算约¥5,460，汇率会影响人民币结算。",
-          "房源页面显示距机场约30公里、缆车约25公里；市区活动后需自驾回住处。",
-          "峡湾生火设施为道路对面的户外火塘，配座椅；并非公寓内壁炉。",
-          "房东标注房源内提供电车充电，80 NOK／次；接口、功率和使用安排请入住前确认。",
-          "最新有效订单：NOK 7900；人民币预算约¥5460。"
+          "距机场约 30 公里，距缆车约 25 公里，市区活动后开车返回。"
         ],
         "roomLayout": "2卧室 · 2张双人床",
         "cancellation": "2026.12.8 23:59前免费取消",
         "userNote": "桑拿房、秋千",
-        "budgetSummary": "带私人桑拿、户外火塘和秋千；可电车充电（80 NOK／次）。",
+        "budgetSummary": "私人桑拿、火塘和秋千，充电 80 NOK／次。",
         "facilitySources": [
           {
             "url": "https://www.booking.com/hotel/no/the-ramfjord-experience-snowshoes-and-ice-fishing-included.zh-cn.html",
@@ -635,19 +630,17 @@
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内独立厨房"
+            "detail": "独立厨房"
           },
           "washer": {
             "status": "有",
-            "detail": "房内提供"
+            "detail": "房内"
           },
           "dryer": {
             "status": "未确认",
-            "detail": "房源设施清单未列出"
+            "detail": "有晾衣架"
           },
-          "notes": [
-            "房源列有晾衣架；未确认是否提供机器烘干。"
-          ],
+          "notes": [],
           "sources": [
             {
               "label": "公开房源设施",
@@ -657,7 +650,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "有",
-            "detail": "房源内电车充电，80 NOK／次；接口与功率按房东安排"
+            "detail": "80 NOK／次，接口、功率及使用方式需向房东确认"
           }
         },
         "address": "Fagernesvegen 220, 9027 Tromsø, Norway",
@@ -671,19 +664,19 @@
         "hotelFacilities": [
           {
             "name": "私人桑拿",
-            "detail": "房源内燃木桑拿"
+            "detail": "燃木桑拿"
           },
           {
             "name": "峡湾户外火塘",
-            "detail": "位于道路对面的峡湾边，非室内壁炉"
+            "detail": "马路对面的峡湾边，设座椅"
           },
           {
             "name": "雪鞋与装备",
-            "detail": "房源提供雪鞋；冬季装备租用按房东安排"
+            "detail": "提供雪鞋，其他冬季装备租用请询问房东"
           },
           {
             "name": "停车",
-            "detail": "免费私人停车"
+            "detail": "免费私人车位"
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -693,7 +686,7 @@
         "tabLabel": "两卧室公寓",
         "originalTotal": 7900,
         "currency": "NOK",
-        "priceNote": "按最新有效订单更新；人民币为参考折算，最终以订单原币结算。"
+        "priceNote": "共 7,900 NOK，含清洁费，约 ¥5,460。"
       }
     ]
   },
@@ -710,8 +703,8 @@
     "options": [
       {
         "name": "Senja, Botnhamn",
-        "features": "Botnhamn海边整屋 · 2卧室 · 船屋门口户外火塘 · 免费停车",
-        "description": "Botnhamn一带的海边老屋，带厨房、洗衣机及免费停车位。可使用海边船屋，在船屋门口户外火塘生火看峡湾；两卧室，连住两晚，往返Hesten／Segla。",
+        "features": "海边整屋 · 船屋火塘 · 免费停车",
+        "description": "",
         "url": "https://www.airbnb.cn/rooms/1197235632451861936",
         "total": 2780.12,
         "photos": [
@@ -802,14 +795,13 @@
         ],
         "status": "已预订",
         "notes": [
-          "2月9日15:00后入住，2月11日11:00前退房；2人2晚总费用¥2,780.12。",
-          "位置在Botnhamn一带，首日晚到需确认自助入住；徒步集合点以向导通知为准。",
-          "生火区域在海边船屋门口，为户外火塘，非客厅室内壁炉；房东允许使用船屋和海边生火区域。"
+          "15:00 后入住，11:00 前退房。晚到需确认自助入住方式。",
+          "Airbnb 订单 ¥2,780.12。"
         ],
         "roomLayout": "2卧室 · 3张床",
         "cancellation": "2027.2.8 15:00前免费取消",
         "userNote": "装修不错、门口能生火",
-        "budgetSummary": "海边整屋，装修不错，可使用船屋及门口户外火塘，免费停车。",
+        "budgetSummary": "可用海边船屋和户外火塘，免费停车。",
         "facilitySources": [
           {
             "url": "https://www.airbnb.cn/rooms/1197235632451861936",
@@ -823,11 +815,11 @@
           },
           "washer": {
             "status": "有",
-            "detail": "地下室提供"
+            "detail": "地下室"
           },
           "dryer": {
             "status": "无",
-            "detail": "房东明确标注不提供"
+            "detail": ""
           },
           "notes": [],
           "sources": [
@@ -839,7 +831,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "未确认",
-            "detail": "公开房源未列明电车充电设施"
+            "detail": ""
           }
         },
         "checkInTime": "15:00后",
@@ -852,11 +844,11 @@
         "hotelFacilities": [
           {
             "name": "船屋与户外火塘",
-            "detail": "可使用海边船屋及门口生火区域"
+            "detail": "可在船屋门口生火"
           },
           {
             "name": "停车",
-            "detail": "免费停车"
+            "detail": "免费"
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -878,8 +870,8 @@
     "options": [
       {
         "name": "Solsiden Brygge Rorbuer · 谢尔斯塔渔人码头公寓 · 一卧室公寓",
-        "features": "35㎡一卧室公寓 · 1张双人床 · 私人厨房 · 海景露台 · 含早餐",
-        "description": "Ballstad渔港旁的35㎡整租一卧室公寓，设一张双人床、客厅、私人厨房和浴室，可看海景与山景，带露台及户外用餐区。2月11–13日默认连住两晚，订单含早餐；住宿设餐厅、酒吧、公共桑拿、热水浴缸及电车充电设施。",
+        "features": "海景露台 · 私人厨房 · 含双人早餐",
+        "description": "客厅、独立浴室，露台可户外用餐和看山。",
         "url": "https://www.booking.com/hotel/no/solsiden-brygge.zh-cn.html",
         "total": 3594,
         "originalTotal": 5200,
@@ -889,17 +881,11 @@
         "maxGuests": 2,
         "cancellation": "2027.2.3 23:59前免费取消",
         "notes": [
-          "2027年2月11日入住、2月13日退房；2位成人、1套一卧室公寓、2晚，含早餐。",
-          "入住15:00–21:00，退房08:00–11:00；至少提前一天告知预计抵达时间，首日晚抵达须提前与住宿确认。",
-          "订单总额NOK 5,200，已付清；含12%增值税及每次入住NOK 400清洁费。Booking参考折合约¥3,594，人民币最终以支付账单为准。",
-          "2027年2月3日23:59前可免费取消，2月4日00:00起取消收取全额；均为住宿当地时间。",
-          "地址Moloveien 41, 8373 Ballstad，使用住宿免费私人停车位。",
-          "所订35㎡一卧室公寓设私人厨房、炉灶、烤箱、冰箱、洗碗机、咖啡机及厨具，配海景露台。所订房型未列洗衣机或烘干机。",
-          "公共桑拿、热水浴缸按酒店安排及收费政策使用，不是所订公寓的私人桑拿或私人泡池。",
-          "最新有效订单：NOK 5200；人民币预算约¥3594。"
+          "15:00–21:00 入住，08:00–11:00 退房。至少提前一天告知抵达时间，晚到须提前确认。",
+          "当地时间 2 月 4 日 00:00 起取消收取全额。"
         ],
         "userNote": "2.11–2.13连住一卧室公寓两晚，含早餐。",
-        "budgetSummary": "带厨房、洗碗机和海景露台，含双人早餐。",
+        "budgetSummary": "含双人早餐，带海景露台、厨房和洗碗机。",
         "address": "Moloveien 41, 8373 Ballstad, Norway",
         "checkInTime": "15:00–21:00",
         "checkOutTime": "08:00–11:00",
@@ -1060,23 +1046,21 @@
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "所订一卧室公寓配私人厨房、洗碗机、炉灶、烤箱、冰箱与咖啡机"
+            "detail": "私人厨房含炉灶、烤箱、冰箱、洗碗机、咖啡机和厨具"
           },
           "washer": {
             "status": "未确认",
-            "detail": "所订一卧室公寓未列出洗衣机"
+            "detail": ""
           },
           "dryer": {
             "status": "未确认",
-            "detail": "所订一卧室公寓未列出烘干机"
+            "detail": ""
           },
           "charging": {
             "status": "有",
-            "detail": "住宿停车区提供电车充电；收费及接口待现场确认"
+            "detail": "停车区有充电桩，费用与接口待确认"
           },
-          "notes": [
-            "所订房型有厨房；洗衣和烘干设施未确认，行程不安排房内洗烘。"
-          ],
+          "notes": [],
           "sources": [
             {
               "label": "公开房源设施",
@@ -1090,25 +1074,25 @@
         "hotelFacilities": [
           {
             "name": "餐厅",
-            "detail": "住宿设2家餐厅；订单含早餐"
+            "detail": "共 2 家"
           },
           {
             "name": "酒吧",
-            "detail": "公共酒吧／酒廊"
+            "detail": "公共酒廊"
           },
           {
             "name": "桑拿与热水浴缸",
-            "detail": "住宿公共设施，使用及收费按酒店安排"
+            "detail": "共用，收费以酒店为准"
           },
           {
             "name": "停车",
-            "detail": "免费私人停车"
+            "detail": "免费私人车位"
           }
         ],
         "estimated": true,
         "conversionRate": 0.6911538461538461,
         "roomSource": "https://www.booking.com/hotel/no/solsiden-brygge.zh-cn.html#RD43193701",
-        "priceNote": "按最新有效订单更新；人民币为参考折算，最终以订单原币结算。",
+        "priceNote": "已付 5,200 NOK（约 ¥3,594），含 12% 增值税及 400 NOK 清洁费。",
         "bookingCheckedAt": "2026-11-17",
         "bookedGuests": 2,
         "bookingPlatform": "Booking",
@@ -1130,8 +1114,8 @@
     "options": [
       {
         "name": "Super central studio apartment",
-        "features": "市中心小公寓 · 厨房 · 适合中转",
-        "description": "特罗姆瑟市中心的一卧室小公寓，适合罗弗敦返程后短住一晚，次晨自驾去机场还车。",
+        "features": "市中心公寓 · 房内厨房",
+        "description": "",
         "url": "https://www.booking.com/hotel/no/super-central-studio-apartment.zh-cn.html",
         "total": 1658,
         "originalTotal": 2399,
@@ -1226,25 +1210,23 @@
         "roomLayout": "1卧室 · 1张双人床",
         "cancellation": "2027.2.11 23:59前免费取消",
         "notes": [
-          "2月13日15:00后入住，2月14日11:00前退房；2位成人1晚。",
-          "订单应付NOK 2,399，Booking当前折算约¥1,658。",
-          "次晨07:50起飞，提前确认清晨还车和机场接驳，目标约05:30抵达航站楼。",
-          "最新有效订单：NOK 2399；人民币预算约¥1658。"
+          "15:00 后入住，11:00 前退房。",
+          "次晨 07:50 起飞，计划 05:30 到航站楼。提前确认还车和接驳。"
         ],
         "userNote": "市区小房间，中转随便住住",
-        "budgetSummary": "带厨房，适合中转，简单住住即可。",
+        "budgetSummary": "市中心中转，带厨房。",
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内厨房"
+            "detail": "房内"
           },
           "washer": {
             "status": "未确认",
-            "detail": "房源设施清单未列出"
+            "detail": ""
           },
           "dryer": {
             "status": "未确认",
-            "detail": "房源设施清单未列出"
+            "detail": ""
           },
           "notes": [],
           "sources": [
@@ -1256,7 +1238,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "未确认",
-            "detail": "公开房源未列明电车充电设施"
+            "detail": ""
           }
         },
         "checkInTime": "15:00后",
@@ -1272,7 +1254,7 @@
         "hotelFacilities": [
           {
             "name": "公寓设施",
-            "detail": "带厨房的一晚中转公寓；未列明额外公共康体设施"
+            "detail": ""
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -1280,7 +1262,7 @@
         "bookingPlatform": "Booking",
         "roomType": "一卧室公寓",
         "tabLabel": "一卧室公寓",
-        "priceNote": "按最新有效订单更新；人民币为参考折算，最终以订单原币结算。"
+        "priceNote": "应付 2,399 NOK，约 ¥1,658。"
       }
     ]
   },
@@ -1296,8 +1278,8 @@
     "options": [
       {
         "name": "Reykjavik Residence Hotel · 雷克雅未克公寓酒店 · 一卧室公寓 × 2套",
-        "features": "一卧室公寓 × 2套 · 3人保留2套／2人退掉1套",
-        "description": "2.14–2.15预订2套一卧室公寓：3人出行保留2套；2人出行退掉其中1套，仅保留1套。公寓面积、床型、餐食、取消期限及设施按各套Trip订单核对，不沿用旧一室房信息。",
+        "features": "两套独立公寓 · 不保证同栋或相邻",
+        "description": "面积、床型和餐食待逐套核对 Trip 订单。",
         "url": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html?checkin=2027-02-14&checkout=2027-02-15&group_adults=2&no_rooms=1&selected_currency=CNY",
         "total": null,
         "originalTotal": null,
@@ -1307,7 +1289,7 @@
         "roomLayout": "2套独立一卧室公寓 · 每套1卧室",
         "cancellation": "新订单取消期限待核对Trip；确定2人出行后，在免费取消期限内退掉1套",
         "photos": [],
-        "budgetSummary": "2.14–2.15预订2套一卧室公寓：3人出行保留2套；2人出行退掉其中1套，仅保留1套。",
+        "budgetSummary": "两人留 1 套，三人留 2 套。房价与取消期限待核对。",
         "checkInTime": "15:00后",
         "checkOutTime": "11:00前",
         "address": "Vatnsstígur 2, 101 Reykjavík, Iceland",
@@ -1320,32 +1302,28 @@
         "galleryCheckedAt": null,
         "gallerySource": "已移除旧一室房照片；新一卧室公寓的对应相册待核对",
         "notes": [
-          "2.14–2.15预订2套一卧室公寓：3人出行保留2套；2人出行退掉其中1套，仅保留1套。",
-          "当前已按用户最新安排展示两套一卧室公寓，不再展示原三人住宿方案；此处为行程计划，不代表已代为取消任何订单。",
-          "两套为独立公寓，是否相邻或位于同一栋以酒店分配为准。",
-          "每套房价、餐食、面积、床型和免费取消期限待核对Trip新订单，不沿用旧Studio订单的价格与条件。",
-          "2月15日07:15退房后出发去黄金圈，行李随车携带。",
-          "2月14日晚步行前往ÆGIR 101 Bar，结束后步行回酒店；按酒店实际分配门牌导航。"
+          "15:00 后入住，11:00 前退房。",
+          "晚间步行往返 ÆGIR 101 Bar。次日 07:15 退房去黄金圈，行李随车。"
         ],
         "householdFacilities": {
           "kitchen": {
             "status": "待核对",
-            "detail": "按新订一卧室公寓的Trip订单确认"
+            "detail": ""
           },
           "washer": {
             "status": "待核对",
-            "detail": "新房型未核对，不沿用旧房型信息"
+            "detail": ""
           },
           "dryer": {
             "status": "待核对",
-            "detail": "新房型未核对，不沿用旧房型信息"
+            "detail": ""
           },
           "charging": {
             "status": "未确认",
-            "detail": "酒店专属充电设施未确认"
+            "detail": ""
           },
           "notes": [
-            "两套一卧室公寓的设施以各自新订单为准。"
+            "按两套公寓各自的 Trip 订单核对设施。"
           ],
           "sources": [],
           "checked": "2026-11-19"
@@ -1353,23 +1331,23 @@
         "hotelFacilities": [
           {
             "name": "24小时前台",
-            "detail": "在Vatnsstígur 2接待；房间分布在附近多栋建筑"
+            "detail": "Vatnsstígur 2"
           },
           {
             "name": "洗衣设施",
-            "detail": "共用设施，具体位置及使用安排入住时询问前台"
+            "detail": "共用，位置及使用方式咨询前台"
           },
           {
             "name": "早餐",
-            "detail": "可另购早餐篮，本订单不含早餐"
+            "detail": "可另购早餐篮，是否含早以 Trip 订单为准"
           },
           {
             "name": "停车",
-            "detail": "无酒店专属停车场；附近公共收费停车，前台门口为步行街"
+            "detail": "无专属车位，附近公共停车收费"
           },
           {
             "name": "桑拿／泡池／充电",
-            "detail": "未确认，当前订单不按包含此类设施展示"
+            "detail": "待确认"
           }
         ],
         "bookingCheckedAt": "2026-11-19",
@@ -1385,7 +1363,7 @@
         "roomCount": 2,
         "capacityLabel": "3人出行住2套；2人出行保留1套",
         "pricePending": true,
-        "priceNote": "新订一卧室公寓的金额待核对Trip订单，暂不计入预算；2人方案按1套、3人方案按2套。",
+        "priceNote": "Trip 房价待核对，暂未计入预算。",
         "userNote": "2.14–2.15预订2套一卧室公寓：3人出行保留2套；2人出行退掉其中1套，仅保留1套。",
         "bookingSource": "用户确认的最新住宿安排"
       }
@@ -2123,8 +2101,8 @@
     "options": [
       {
         "name": "Black Beach Suites · 黑色海滩套房",
-        "features": "豪华特大床一室公寓 · 大窗景观 · 厨房 · 露台 · 电车充电",
-        "description": "已订豪华特大号床一室公寓，带私人浴室、厨房与露台；含一辆车的停车位。位于维克镇外黑沙滩一侧，适合次晨去Reynisfjara。 住宿提供电车充电设施。",
+        "features": "豪华特大床一室公寓 · 景观窗 · 厨房 · 露台 · 电车充电",
+        "description": "带独立浴室。",
         "url": "https://www.booking.com/hotel/is/black-beach-suites.zh-cn.html",
         "total": 2467.66,
         "originalTotal": 336.25,
@@ -2227,15 +2205,12 @@
         ],
         "status": "已预订",
         "notes": [
-          "2月15日15:00–00:00入住，2月16日12:00前退房；2位成人1晚。",
-          "优惠后应付€336.25；不是优惠前€369。人民币为Booking核对时的折算参考值，最终以扣款为准。",
-          "当晚在维克补给后再回公寓，次晨直接前往黑沙滩。",
-          "住宿设施列有电车充电站，使用位置、收费和接口需向前台确认。",
-          "最新有效订单：EUR 336.25；人民币预算约¥2467.66。"
+          "15:00–00:00 入住，12:00 前退房。",
+          "在维克补给后入住，次晨去 Reynisfjara 黑沙滩。"
         ],
         "roomLayout": "开放式一室 · 1张特大床＋1张沙发床",
         "cancellation": "入住前7天可免费取消",
-        "budgetSummary": "带厨房、露台和大窗景观，可电车充电。",
+        "budgetSummary": "景观窗、露台和厨房，可充电。",
         "facilitySources": [
           {
             "url": "https://guide.michelin.com/ie/en/hotels-stays/vik/black-beach-suites-16445",
@@ -2245,15 +2220,15 @@
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内厨房／小厨房"
+            "detail": "房内厨房或小厨房"
           },
           "washer": {
             "status": "未确认",
-            "detail": "房源设施清单未列出"
+            "detail": ""
           },
           "dryer": {
             "status": "未确认",
-            "detail": "房源设施清单未列出"
+            "detail": ""
           },
           "notes": [],
           "sources": [
@@ -2265,7 +2240,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "有",
-            "detail": "住宿提供电车充电站，收费与接口以现场为准"
+            "detail": "位置、费用及接口请询问前台"
           }
         },
         "checkInTime": "15:00–00:00",
@@ -2281,15 +2256,15 @@
         "hotelFacilities": [
           {
             "name": "酒吧与简餐",
-            "detail": "住客可使用现场酒吧，供应饮品和简餐至午夜"
+            "detail": "供应至午夜"
           },
           {
             "name": "露台",
-            "detail": "所订公寓私人露台"
+            "detail": "公寓私用"
           },
           {
             "name": "停车",
-            "detail": "免费停车"
+            "detail": "免费停车 1 辆"
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -2302,15 +2277,15 @@
         "tabRoomType": "豪华特大床一室公寓",
         "bedrooms": 0,
         "isStudio": true,
-        "priceNote": "按最新有效订单更新；人民币为参考折算，最终以订单原币结算。"
+        "priceNote": "原价 €369，优惠后 €336.25，约 ¥2,467.66。"
       },
       {
         "name": "Vík Apartments · 两卧室公寓",
         "optionId": "vik-apartments",
         "tabLabel": "Vík Apartments · 两卧室公寓",
         "roomType": "Apartment Two Bedrooms · 两卧室公寓",
-        "features": "两卧室 · 3张床 · 禁烟 · 免费WiFi",
-        "description": "维克两卧室公寓，1张双人床和2张单人床，禁烟并提供免费WiFi。Agoda订单为2.15–2.16一晚，登记4位成人。",
+        "features": "独立浴室 · 禁烟 · 免费 Wi-Fi",
+        "description": "",
         "url": "https://www.booking.com/hotel/is/vik-apartments.zh-cn.html",
         "total": 3250.15,
         "originalTotal": 3250.15,
@@ -2575,29 +2550,26 @@
         ],
         "address": "Sléttuvegur 4-8, 870 维克, 冰岛",
         "addressSource": "Booking订单地址",
-        "budgetSummary": "配独立厨房与浴室，禁烟并含免费WiFi。",
+        "budgetSummary": "带厨房、洗烘机和独立浴室，禁烟。",
         "notes": [
-          "2.15–2.16，1晚，4位成人；已改为Agoda两卧室公寓订单。",
-          "订单禁烟，包含免费WiFi。",
-          "预计2027.1.23自动扣款，当前尚未付款。",
-          "2027.1.24 23:59前免费取消，按酒店当地时间计时。"
+          "15:00 起入住，11:00 前退房。取消期限按酒店当地时间计算。"
         ],
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内配厨房及厨具。"
+            "detail": "含厨具"
           },
           "washer": {
             "status": "有",
-            "detail": "房内配洗衣机。"
+            "detail": "房内"
           },
           "dryer": {
             "status": "有",
-            "detail": "房内配烘干机。"
+            "detail": "房内"
           },
           "charging": {
             "status": "未确认",
-            "detail": "订单未列明充电设施。"
+            "detail": ""
           },
           "sources": [
             {
@@ -2613,7 +2585,7 @@
         "gallerySource": "所订房型公开相册及公共区域，室内优先并去除明显重复照片",
         "paymentStatus": "待扣款",
         "paymentDate": "2027-01-23",
-        "priceNote": "Agoda订单总价¥3,250.15，1间两卧室公寓、4位成人、1晚，含税费及服务费；尚未扣款，预计2027.1.23自动扣款。",
+        "priceNote": "Agoda 应付 ¥3,250.15，含税费及服务费，预计 2027.1.23 自动扣款。",
         "priceBreakdown": {
           "roomCNY": 2928.06,
           "taxAndFeesCNY": 322.09,
@@ -2639,18 +2611,16 @@
     "options": [
       {
         "name": "Hótel Jökulsárlón · 冰川湖酒店 · 冰川景观双人间",
-        "features": "23㎡冰川景观双人间 · 桑拿与热水池 · 餐厅 · 酒吧 · 健身房",
-        "description": "冰河湖附近的Glacier Lagoon Hotel。默认入住23㎡冰川景观双人间，配一张双人床、私人浴室、咖啡机和电热水壶。住客可使用公共热水池与桑拿，酒店另设餐厅、酒吧及健身房。",
+        "features": "冰川景观双人间 · 桑拿 · 热水池 · 不含餐",
+        "description": "房内有独立浴室、咖啡机和电热水壶。",
         "url": "https://www.trip.com/hotels/detail/?hotelId=119123772&cityId=684257&curr=CNY",
         "total": 3312.08,
         "roomLayout": "23㎡ · 1张双人床",
         "maxGuests": 2,
         "cancellation": "2027.2.9 23:59前免费取消",
         "notes": [
-          "2月16日入住、2月17日退房，默认冰川景观双人间；订单不含餐。",
-          "住客共用热水池与桑拿，官网当前开放07:00–22:00；需穿泳衣，按到场顺序使用。",
-          "2月17日退房后游览冰河湖与钻石沙滩，下午前往REY Stays入住。",
-          "Trip订单特殊要求：邻近电梯、非角落房间，以酒店实际安排为准。"
+          "16:00 后入住，11:00 前退房。已申请近电梯、非角落房，待酒店安排。",
+          "退房后去冰河湖和钻石沙滩，下午前往 REY Stays。"
         ],
         "photos": [
           {
@@ -2946,7 +2916,7 @@
         "status": "已预订 · Trip",
         "capacitySource": "Booking预订确认页：所订房型",
         "capacityCheckedAt": "2026-11-14",
-        "budgetSummary": "独立浴室和咖啡机，不含餐食。",
+        "budgetSummary": "独立浴室、咖啡机和电热水壶，不含餐。",
         "capacityLabel": "最多入住2人",
         "galleryCheckedAt": "2026-11-14",
         "gallerySource": "Booking所订房型相册与公共设施；已剔除其他房型、近似重复及无关风景",
@@ -2959,19 +2929,19 @@
         "householdFacilities": {
           "kitchen": {
             "status": "无",
-            "detail": "客房不设厨房，官网明确不允许在客房烹煮或加热食物"
+            "detail": "房内禁止烹煮或加热食物"
           },
           "washer": {
             "status": "无",
-            "detail": "官网明确不提供洗衣服务，未设住客自助洗衣机"
+            "detail": "无洗衣服务"
           },
           "dryer": {
             "status": "无",
-            "detail": "未提供住客洗衣／烘干服务"
+            "detail": ""
           },
           "charging": {
             "status": "未确认",
-            "detail": "公开设施信息未明确充电设备，出发前向酒店核对"
+            "detail": ""
           },
           "notes": [],
           "sources": [
@@ -2986,27 +2956,27 @@
           ],
           "checked": "2026-11-14"
         },
-        "priceNote": "Trip已付款¥3,312.08，2位成人、1间冰川景观双人间、1晚，含税费及附加费；优惠已扣除，Trip Coins奖励不抵减本次实付。",
+        "priceNote": "Trip 实付 ¥3,312.08，含税费及附加费，已扣优惠，未抵扣 Trip Coins 奖励。",
         "hotelFacilities": [
           {
             "name": "餐厅",
-            "detail": "Gunna á Leiti，提供早餐、午餐与晚餐；订单不含餐"
+            "detail": "Gunna á Leiti 供应三餐"
           },
           {
             "name": "酒吧",
-            "detail": "Neðri Bar，提供咖啡、鸡尾酒与简餐"
+            "detail": "Neðri Bar 供应咖啡、鸡尾酒及简餐"
           },
           {
             "name": "桑拿与热水池",
-            "detail": "住客免费使用公共户外热水池与桑拿，另有红外桑拿及休息区"
+            "detail": "07:00–22:00 免费开放，穿泳衣，先到先用。含户外热水池、红外桑拿和休息区"
           },
           {
             "name": "健身房",
-            "detail": "酒店共用健身设施"
+            "detail": "住客共用"
           },
           {
             "name": "停车",
-            "detail": "免费私人停车"
+            "detail": "免费私人车位"
           }
         ],
         "conversionRate": 1,
@@ -3034,8 +3004,8 @@
         "optionId": "jokulsarlon-family",
         "tabLabel": "Hótel Jökulsárlón · 家庭套房",
         "roomType": "家庭套房",
-        "features": "50㎡ · 家庭套房 · 双人床＋沙发床 · 独立浴室",
-        "description": "冰川湖酒店50㎡家庭套房，1张双人床和1张沙发床，配独立浴室及地标景观。已通过Trip预订2.16–2.17一晚，登记3位成人，不含餐食。",
+        "features": "独立浴室 · 地标景观 · 不含餐",
+        "description": "",
         "url": "https://www.booking.com/hotel/is/jokulsarlon.zh-cn.html",
         "total": 4888.04,
         "originalTotal": 4888.04,
@@ -3196,29 +3166,27 @@
         ],
         "address": "Reynivellir, 781 Jökulsárlón, 冰岛",
         "addressSource": "Booking订单地址",
-        "budgetSummary": "独立浴室及地标景观，不含餐食。",
+        "budgetSummary": "独立浴室和地标景观，不含餐。",
         "notes": [
-          "2.16–2.17，1晚，3位成人；原Booking家庭套房订单已取消，现使用Trip订单。",
-          "订单特殊要求：邻近电梯，以酒店实际安排为准。",
-          "房价不含餐食。",
-          "免费取消截止为2027.2.9 23:59，按酒店当地时间计时。"
+          "16:00 后入住，11:00 前退房。已申请靠近电梯，待酒店安排。",
+          "原 Booking 订单已取消。取消期限按酒店当地时间计算。"
         ],
         "householdFacilities": {
           "kitchen": {
             "status": "未确认",
-            "detail": "订单未列明，入住前可向住宿确认。"
+            "detail": ""
           },
           "washer": {
             "status": "未确认",
-            "detail": "订单未列明，入住前可向住宿确认。"
+            "detail": ""
           },
           "dryer": {
             "status": "未确认",
-            "detail": "订单未列明，入住前可向住宿确认。"
+            "detail": ""
           },
           "charging": {
             "status": "未确认",
-            "detail": "订单未列明充电设施。"
+            "detail": ""
           },
           "sources": [
             {
@@ -3233,7 +3201,7 @@
         "galleryCheckedAt": "2026-11-16",
         "gallerySource": "所订房型公开相册及公共区域，室内优先并去除明显重复照片",
         "previousBookingStatus": "Booking订单已取消",
-        "priceNote": "Trip已付款¥4,888.04，3位成人、1间家庭套房、1晚，含税费及附加费；优惠已扣除，Trip Coins奖励不抵减本次实付。",
+        "priceNote": "Trip 实付 ¥4,888.04，含税费及附加费，已扣优惠，未抵扣 Trip Coins 奖励。",
         "priceBreakdown": {
           "roomCNY": 5112.98,
           "taxAndFeesCNY": 523.06,
@@ -3260,8 +3228,8 @@
     "options": [
       {
         "name": "REY Stays - House",
-        "features": "两卧室整租公寓 · 窗景 · 厨房 · 露台 · 免费停车",
-        "description": "霍芬附近的52㎡两卧室整租公寓，配厨房、起居区、私人浴室和露台。2月17日游览冰河湖与钻石沙滩后向东前往入住，2月18日退房后前往Stokksnes蝙蝠山。",
+        "features": "52㎡ 整租 · 窗景 · 厨房 · 露台 · 免费停车",
+        "description": "带起居区和独立浴室。",
         "url": "https://www.booking.com/hotel/is/reystays-lodges.zh-cn.html",
         "total": 2119.65,
         "currency": "EUR",
@@ -3454,27 +3422,25 @@
         ],
         "status": "已预订",
         "notes": [
-          "已确认2月17日15:00后入住、2月18日10:30前退房；2位成人1晚。",
-          "改期后应付€288.83（含税总价€300，Booking补贴€11.17）；人民币预算约¥2,120。",
-          "2月17日下午冰河湖与钻石沙滩观景后，沿1号公路向东前往入住。",
-          "次日退房后前往Stokksnes蝙蝠山，再沿南岸西返凯夫拉维克。"
+          "15:00 后入住，10:30 前退房。",
+          "从冰河湖和钻石沙滩沿 1 号公路向东。次日先去 Stokksnes 蝙蝠山，再沿南岸西返凯夫拉维克。"
         ],
         "roomLayout": "2卧室 · 1张双人床＋2张单人床＋1张沙发床",
         "cancellation": "2027.2.9 23:59前免费取消",
         "userNote": "这个小镇都一般，但是这个窗景还不错",
-        "budgetSummary": "带厨房、露台和免费停车；已确认改为2.17–2.18一晚。",
+        "budgetSummary": "有厨房、露台和免费车位。",
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内独立厨房"
+            "detail": "独立厨房"
           },
           "washer": {
             "status": "未确认",
-            "detail": "房源设施清单未列出"
+            "detail": ""
           },
           "dryer": {
             "status": "未确认",
-            "detail": "房源设施清单未列出"
+            "detail": ""
           },
           "notes": [],
           "sources": [
@@ -3486,7 +3452,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "未确认",
-            "detail": "公开房源未列明电车充电设施"
+            "detail": ""
           }
         },
         "checkInTime": "15:00后",
@@ -3502,11 +3468,11 @@
         "hotelFacilities": [
           {
             "name": "露台",
-            "detail": "整租公寓室外露台"
+            "detail": "公寓露台"
           },
           {
             "name": "停车",
-            "detail": "免费私人停车"
+            "detail": "免费私人车位"
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -3520,7 +3486,7 @@
         "bookingNights": 1,
         "bookingTotal": 2119.65,
         "bookingOriginalTotal": 288.83,
-        "priceNote": "改期后1晚应付€288.83；订单含税价€300，扣除Booking补贴€11.17。人民币约¥2,120，最终以结算汇率为准。",
+        "priceNote": "已改至 2.17–2.18。含税 €300，扣除 Booking 补贴 €11.17，应付 €288.83（约 ¥2,120）。",
         "pricePending": false
       }
     ]
@@ -3537,8 +3503,8 @@
     "options": [
       {
         "name": "Hotel Berg by Keflavík Airport · 双人间或双床间",
-        "features": "18㎡双人／双床间 · 屋顶热水池 · 公共休息区壁炉 · 免费停车",
-        "description": "凯夫拉维克小港口旁的四星精品酒店，地址Bakkavegur 17。所订标准双人／双床间约18㎡，配私人浴室、冰箱及咖啡机，不含餐；住客可免费使用屋顶共用热水池，公共休息区设壁炉，酒店提供免费停车及前往KEF机场的免费送机服务。",
+        "features": "屋顶热水池 · 公共壁炉 · 免费停车 · 不含餐",
+        "description": "港口旁四星酒店。标准间有独立浴室、冰箱和咖啡机。双床为两张 90×200 cm 单人床，床型需确认。",
         "url": "https://www.booking.com/hotel/is/berg.zh-cn.html",
         "total": 1655.99,
         "originalTotal": 225.65,
@@ -3753,37 +3719,28 @@
         "roomLayout": "18㎡ · 1张双人床或2张单人床",
         "cancellation": "入住日7天前可免费取消",
         "notes": [
-          "2027年2月18日入住、2月19日退房；2位成人、1间双人间或双床间、1晚，不含餐。",
-          "入住15:00–23:00，退房03:00–11:00；24小时前台，预计深夜抵达请提前联系酒店。",
-          "订单原价€247.50，扣除Booking.com补贴€21.85后应付€225.65；已付€0，按订单安排自动扣款。人民币为Booking核对时的折算参考值，最终以实际扣款为准。",
-          "取消政策：截至入住日7天前可免费取消；入住日前7天内取消或未入住，收取订单全额，具体截止以订单为准。",
-          "地址：Bakkavegur 17, 230 Keflavík，冰岛；酒店提供免费停车。",
-          "官网标准房型为18㎡，双人床或两张90×200cm单人床；床型偏好与最终安排请酒店确认。",
-          "住客免费使用屋顶共用热水池，可看港口；公共休息区设壁炉。客房无独立厨房。",
-          "酒店提供前往KEF机场的免费送机，需在入住时登记；当前行程仍按自驾到Zero Car还车点，再前往航站楼安排。",
-          "次晨07:30起飞；约03:40从酒店出发、04:00还车，预留接驳时间，目标05:00到航站楼。酒店至还车点地图参考约5.6公里、7分钟，冬季预留10–15分钟。",
-          "最新有效订单：EUR 225.65；人民币预算约¥1655.99。"
+          "15:00–23:00 入住，03:00–11:00 退房。24 小时前台，深夜抵达需提前联系。",
+          "入住前 7 天内取消或未入住，收取全额。",
+          "次日 07:30 航班，提前向车行确认清晨还车。"
         ],
         "userNote": "机场附近的公寓，楼下有超市和街区，屋顶有热水池",
-        "budgetSummary": "屋顶共用热水池、公共壁炉休息区及免费停车，不含餐。",
+        "budgetSummary": "屋顶热水池和壁炉休息区，免费停车，不含餐。",
         "conversionRate": 7.338754708619543,
         "estimated": true,
         "householdFacilities": {
           "kitchen": {
             "status": "无",
-            "detail": "所订标准双人／双床间无厨房"
+            "detail": ""
           },
           "washer": {
             "status": "未确认",
-            "detail": "官网仅说明可按需安排洗衣服务"
+            "detail": ""
           },
           "dryer": {
             "status": "未确认",
-            "detail": "未说明可自助使用烘干机"
+            "detail": ""
           },
-          "notes": [
-            "酒店可按需安排洗衣服务；自助洗烘设备及服务费用需向前台确认。"
-          ],
+          "notes": [],
           "sources": [
             {
               "label": "公开房源设施",
@@ -3801,7 +3758,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "有",
-            "detail": "住宿提供电车充电设备，使用及收费向前台确认"
+            "detail": "使用方式及费用请询问前台"
           }
         },
         "checkInTime": "15:00–23:00",
@@ -3817,11 +3774,11 @@
         "hotelFacilities": [
           {
             "name": "屋顶热水池",
-            "detail": "住客免费使用的共用热水池"
+            "detail": "住客免费共用，可看港口"
           },
           {
             "name": "餐厅",
-            "detail": "Fiskbarinn现场餐厅；订单不含餐"
+            "detail": "Fiskbarinn"
           },
           {
             "name": "酒吧与壁炉",
@@ -3829,11 +3786,11 @@
           },
           {
             "name": "洗衣服务",
-            "detail": "可按需安排，非已确认的自助洗烘设备"
+            "detail": "可预约，费用向前台确认"
           },
           {
             "name": "送机与停车",
-            "detail": "免费单程送往KEF机场，入住时登记；免费停车"
+            "detail": "免费停车。入住时可登记免费单程送往 KEF 机场"
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -3846,15 +3803,15 @@
         "tabRoomType": "双人间／双床间",
         "bedrooms": 1,
         "isStudio": false,
-        "priceNote": "按最新有效订单更新；人民币为参考折算，最终以订单原币结算。"
+        "priceNote": "原价 €247.50，扣除 Booking 补贴 €21.85，应付 €225.65（约 ¥1,655.99）。已付 €0，按订单自动扣款。"
       },
       {
         "name": "Castle Inn Apartments · 市中心公寓",
         "optionId": "kef-castle-inn",
         "tabLabel": "Castle Inn Apartments · 两卧室公寓",
         "roomType": "公寓",
-        "features": "72㎡ · 两卧室 · 厨房 · 露台",
-        "description": "凯夫拉维克市中心72㎡两卧室公寓，配厨房、露台、洗碗机和独立浴室；当前订单登记3位成人。",
+        "features": "露台 · 独立浴室 · 厨房 · 洗碗机",
+        "description": "",
         "url": "https://www.booking.com/hotel/is/brand-new-apartment-downtown-keflavik-47-reykjanesbaer.zh-cn.html",
         "total": 2009,
         "originalTotal": 273.75,
@@ -4132,27 +4089,27 @@
         ],
         "address": "39 Hafnargata, 230 凯夫拉维克, 冰岛",
         "addressSource": "Booking订单地址",
-        "budgetSummary": "配厨房、露台、洗碗机和独立浴室。",
+        "budgetSummary": "带露台、厨房和洗碗机。",
         "notes": [
-          "预订价格按订单登记人数计算；额外入住是否收费以住宿确认为准。",
-          "取消时限按住宿当地时间计时。"
+          "15:00 起入住，03:00–11:00 退房。",
+          "增加住客需确认费用。取消期限按住宿当地时间计算。"
         ],
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内配厨房及厨具。"
+            "detail": "含厨具和洗碗机"
           },
           "washer": {
             "status": "未确认",
-            "detail": "订单未列明，入住前可向住宿确认。"
+            "detail": ""
           },
           "dryer": {
             "status": "未确认",
-            "detail": "订单未列明，入住前可向住宿确认。"
+            "detail": ""
           },
           "charging": {
             "status": "未确认",
-            "detail": "订单未列明充电设施。"
+            "detail": ""
           },
           "sources": [
             {
@@ -4186,8 +4143,8 @@
     "options": [
       {
         "name": "Aperon · One-Bedroom Apartment for 4",
-        "features": "市中心步行街 · 一卧室 · 共用庭院与圆塔景露台",
-        "description": "1875年建筑内的设计公寓，配独立卧室、起居区及厨房。步行可逛小店、咖啡馆和圆塔；庭院、露台及洗衣房共用，露台可看圆塔。",
+        "features": "步行街旁 · 共用庭院 · 圆塔景露台",
+        "description": "1875 年建筑，公寓带独立卧室和起居区。",
         "url": "https://www.airbnb.cn/rooms/42501574",
         "total": 2674.24,
         "photos": [
@@ -4374,25 +4331,25 @@
         ],
         "status": "已预订",
         "notes": [
-          "2月19日入住、2月20日退房，2人1晚已付¥2,674.24。",
-          "历史建筑没有电梯；房型可能位于不同楼层，布局以订单为准。"
+          "无电梯，楼层与布局以分房为准。",
+          "Airbnb 已付 ¥2,674.24。"
         ],
         "roomLayout": "1卧室 · 1张双人床＋1张沙发床",
         "cancellation": "2027.2.14 15:00前免费取消",
         "userNote": "市中心一居室，有户外露台，距离购物街超级近",
-        "budgetSummary": "共用庭院与露台可看圆塔，购物街就在附近。",
+        "budgetSummary": "近购物街，共用露台可看圆塔。",
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内独立厨房"
+            "detail": "独立厨房"
           },
           "washer": {
             "status": "有",
-            "detail": "地下室共用洗衣房，免费"
+            "detail": "地下室免费共用"
           },
           "dryer": {
             "status": "有",
-            "detail": "地下室共用洗衣房，免费"
+            "detail": "地下室免费共用"
           },
           "notes": [],
           "sources": [
@@ -4404,7 +4361,7 @@
           "checked": "2026-11-14",
           "charging": {
             "status": "未确认",
-            "detail": "公开房源未列明电车充电设施"
+            "detail": ""
           }
         },
         "address": "Pustervig 8, 1126 København, Denmark",
@@ -4415,15 +4372,15 @@
         "hotelFacilities": [
           {
             "name": "公共庭院与露台",
-            "detail": "共用庭院和可看圆塔的屋顶露台"
+            "detail": "屋顶露台可看圆塔"
           },
           {
             "name": "免费洗衣房",
-            "detail": "地下室共用洗衣机与烘干机"
+            "detail": ""
           },
           {
             "name": "寄存行李",
-            "detail": "提供行李寄存"
+            "detail": "可寄存"
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -4439,8 +4396,8 @@
       },
       {
         "name": "Aperon · One-Bedroom Attic Apartment for 4",
-        "features": "三楼阁楼 · 两处睡眠区 · 厨房 · 共用庭院和露台",
-        "description": "哥本哈根市中心三楼阁楼公寓，独立卧室加楼梯通往的高架睡眠区，设两张双人床、起居餐区、厨房和浴室；可使用共用庭院及露台。",
+        "features": "三楼阁楼 · 厨房 · 共用庭院和露台",
+        "description": "设起居餐区和浴室。",
         "url": "https://www.airbnb.cn/rooms/42560289",
         "total": 3265.72,
         "photos": [
@@ -4681,24 +4638,23 @@
         ],
         "status": "已预订 · 备选",
         "notes": [
-          "位于三楼，第二处睡眠区需走室内楼梯。",
-          "当前订单登记3位客人；价格为整笔订单总价。"
+          "第二处睡眠区需走室内楼梯。"
         ],
         "roomLayout": "独立卧室＋阁楼睡眠区 · 2张双人床",
         "cancellation": "2027.2.14 15:00前免费取消",
-        "budgetSummary": "位于三楼，配厨房，可使用共用庭院及露台。",
+        "budgetSummary": "三楼，室内楼梯通往阁楼睡眠区。",
         "householdFacilities": {
           "kitchen": {
             "status": "有",
-            "detail": "房内独立厨房"
+            "detail": "独立厨房"
           },
           "washer": {
             "status": "有",
-            "detail": "地下室共用洗衣房，免费"
+            "detail": "地下室免费共用"
           },
           "dryer": {
             "status": "有",
-            "detail": "地下室共用洗衣房，免费"
+            "detail": "地下室免费共用"
           },
           "notes": [],
           "sources": [
@@ -4710,7 +4666,7 @@
           "checked": "2026-11-16",
           "charging": {
             "status": "未确认",
-            "detail": "公开房源未列明电车充电设施"
+            "detail": ""
           }
         },
         "address": "Pustervig 8, 1126 København, Denmark",
@@ -4721,15 +4677,15 @@
         "hotelFacilities": [
           {
             "name": "公共庭院与露台",
-            "detail": "共用庭院和可看圆塔的屋顶露台"
+            "detail": "屋顶露台可看圆塔"
           },
           {
             "name": "免费洗衣房",
-            "detail": "地下室共用洗衣机与烘干机"
+            "detail": ""
           },
           {
             "name": "寄存行李",
-            "detail": "提供行李寄存"
+            "detail": "可寄存"
           }
         ],
         "bookingCheckedAt": "2026-11-17",
@@ -4760,8 +4716,8 @@
     "options": [
       {
         "name": "Old Cottage - Reynivellir II · 单人间（共用卫浴）",
-        "features": "单人间 · 共用浴室与卫生间 · 共用厨房 · 免费停车",
-        "description": "当前有效的单人间备选订单；仅容纳1位成人，不作为双人主行程住宿。",
+        "features": "共用厨房 · 免费停车",
+        "description": "",
         "url": "https://www.booking.com/hotel/is/reynivellir.zh-cn.html",
         "total": 905.38,
         "currency": "EUR",
@@ -4776,10 +4732,9 @@
         "checkInTime": "17:00–21:00",
         "checkOutTime": "07:00–11:00",
         "cancellation": "2027.2.8 23:59前免费取消",
-        "budgetSummary": "有效单人间备选，含共用厨房和停车；不列入双人主行程。",
+        "budgetSummary": "仅限 1 人，共用厨房，免费停车。",
         "notes": [
-          "2月16–17日1晚，当前订单为1位成人。",
-          "应付€123.37；人民币约¥905，最终以结算汇率为准。"
+          "17:00–21:00 入住，07:00–11:00 退房。"
         ],
         "photos": []
       }

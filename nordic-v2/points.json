@@ -18,7 +18,8 @@
     "image": "../nordic/assets/day-01-0.jpg",
     "imageLabel": "赫尔辛基大教堂",
     "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "赫尔辛基机场"
   },
   {
     "query": "Helsinki Central railway station",
@@ -37,7 +38,8 @@
     "image": "../nordic/assets/day-01-2.jpg",
     "imageLabel": "赫尔辛基中央车站",
     "imageSource": "https://www.rbc.ru/society/24/05/2023/646db5c89a7947776e18b70a",
-    "rating": null
+    "rating": null,
+    "mapLabel": "赫尔辛基中央站"
   },
   {
     "query": "Senate Square Helsinki",
@@ -57,8 +59,9 @@
     "image": "../nordic/assets/day-01-0.jpg",
     "imageLabel": "赫尔辛基大教堂",
     "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
-    "description": "顺路步行：参议院广场 → 大教堂外观 → 港口街区 → Esplanadi → Kämp Galleria／Stockmann",
-    "rating": null
+    "description": "从大教堂步行至港口和 Esplanadi。",
+    "rating": null,
+    "mapLabel": "参议院广场"
   },
   {
     "query": "Helsinki Cathedral",
@@ -77,7 +80,8 @@
     "image": "../nordic/assets/day-01-0.jpg",
     "imageLabel": "赫尔辛基大教堂",
     "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "赫尔辛基大教堂"
   },
   {
     "query": "Market Square Helsinki",
@@ -94,7 +98,8 @@
     "image": "../nordic/assets/day-01-1.jpg",
     "imageLabel": "赫尔辛基 · 南港",
     "imageSource": "https://www.momondo.dk/flybilletter/helsinki",
-    "rating": null
+    "rating": null,
+    "mapLabel": "赫尔辛基南港"
   },
   {
     "query": "Esplanadi Helsinki",
@@ -114,8 +119,9 @@
     "image": "../nordic/assets/day-01-0.jpg",
     "imageLabel": "赫尔辛基大教堂",
     "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
-    "description": "顺路步行：参议院广场 → 大教堂外观 → 港口街区 → Esplanadi → Kämp Galleria／Stockmann",
-    "rating": null
+    "description": "沿林荫大道逛到 Kämp Galleria 或 Stockmann。",
+    "rating": null,
+    "mapLabel": "Esplanadi"
   },
   {
     "query": "Marimekko Aleksanterinkatu Helsinki",
@@ -135,8 +141,9 @@
     "image": "../nordic/assets/day-01-0.jpg",
     "imageLabel": "赫尔辛基大教堂",
     "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
-    "description": "Marimekko 市中心店：喜欢芬兰印花、服饰和家居小物可优先逛；可选 Aleksanterinkatu 50 门店。",
-    "rating": null
+    "description": "芬兰印花、服饰与家居。另一家店在 Aleksanterinkatu 50。",
+    "rating": null,
+    "mapLabel": "Marimekko"
   },
   {
     "query": "Kämp Galleria Helsinki",
@@ -154,8 +161,9 @@
     "image": "../nordic/assets/day-01-0.jpg",
     "imageLabel": "赫尔辛基大教堂",
     "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
-    "description": "顺路步行：参议院广场 → 大教堂外观 → 港口街区 → Esplanadi → Kämp Galleria／Stockmann",
-    "rating": null
+    "description": "Esplanadi 沿线购物。",
+    "rating": null,
+    "mapLabel": "Kämp Galleria"
   },
   {
     "query": "Stockmann Helsinki",
@@ -175,8 +183,9 @@
     "image": "../nordic/assets/day-01-0.jpg",
     "imageLabel": "赫尔辛基大教堂",
     "imageSource": "https://www.thecoloursofmycloset.com/2019/02/my-helsinki-alla-scoperta-della-capitale-finlandese/",
-    "description": "顺路步行：参议院广场 → 大教堂外观 → 港口街区 → Esplanadi → Kämp Galleria／Stockmann",
-    "rating": null
+    "description": "从 Esplanadi 步行至百货商场。",
+    "rating": null,
+    "mapLabel": "Stockmann"
   },
   {
     "query": "Design District Helsinki",
@@ -195,7 +204,8 @@
     "imageLabel": "老市场 Vanha Kauppahalli",
     "imageSource": "https://lilyrianitravelholic.blogspot.com/2015/09/yummiest-salmon-helsinki-old-market-hall.html",
     "description": "沿 Fredrikinkatu、Erottaja 一带看家居、文具与独立设计店",
-    "rating": null
+    "rating": null,
+    "mapLabel": "设计街区"
   },
   {
     "query": "Oodi Helsinki",
@@ -214,8 +224,9 @@
     "image": "../nordic/assets/day-02-1.jpg",
     "imageLabel": "Oodi 中央图书馆",
     "imageSource": "https://www.dangerous-business.com/things-to-do-in-helsinki/",
-    "description": "Oodi 中央图书馆：木质立面与通透阅读层，是感受芬兰公共空间设计的好起点（08:00–21:00）",
-    "rating": null
+    "description": "08:00–21:00。看木质立面和通透的阅读层。",
+    "rating": null,
+    "mapLabel": "Oodi 图书馆"
   },
   {
     "query": "Temppeliaukio Helsinki",
@@ -232,8 +243,9 @@
     "image": "../nordic/assets/day-02-2.jpg",
     "imageLabel": "岩石教堂 Temppeliaukio",
     "imageSource": "https://temppeliaukionkirkko.fi/sv/index/forarrangorer.html",
-    "description": "岩石教堂 Temppeliaukio Church： 直接在天然花岗岩中开凿的教堂，粗粝岩壁与铜质穹顶形成强烈对比，是芬兰最有代表性的现代建筑之一（10:00–17:00）",
-    "rating": null
+    "description": "旅行期间教堂内部维修，仅看外观。",
+    "rating": null,
+    "mapLabel": "岩石教堂"
   },
   {
     "query": "Tromsø Airport",
@@ -254,7 +266,8 @@
     "image": "../nordic/assets/day-04-2.jpg",
     "imageLabel": "Storgata 冬日街景",
     "imageSource": "https://depuertoenpuerto.com/un-breve-paseo-invernal-por-tromso/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "特罗姆瑟机场"
   },
   {
     "query": "Ersfjordbotn Norway",
@@ -273,8 +286,9 @@
     "image": "../nordic/assets/day-04-0.jpg",
     "imageLabel": "Ersfjordbotn 峡湾",
     "imageSource": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T",
-    "description": "2 月 8 日 08:30 从 EIRA 出发，预计 09:40 到 Ersfjordbotn。沿海湾散步拍照约 70 分钟，10:50 原路返城，预计 11:35 到 Fjellet P-hus。12:40 在 Prostneset 集合。",
-    "rating": null
+    "description": "09:40 抵达，沿海湾拍照。10:50 返城，12:40 在 Prostneset 集合。",
+    "rating": null,
+    "mapLabel": "Ersfjordbotn"
   },
   {
     "query": "Polar Museum Tromsø",
@@ -294,7 +308,8 @@
     "image": "../nordic/assets/day-04-0.jpg",
     "imageLabel": "Ersfjordbotn 峡湾",
     "imageSource": "https://airial.travel/attractions/norway/ersfjordbotn/ersfjordbotn-norway-dw0lPm-T",
-    "rating": null
+    "rating": null,
+    "mapLabel": "极地博物馆"
   },
   {
     "query": "Storgata Tromsø",
@@ -314,7 +329,8 @@
     "image": "../nordic/assets/day-04-2.jpg",
     "imageLabel": "Storgata 冬日街景",
     "imageSource": "https://depuertoenpuerto.com/un-breve-paseo-invernal-por-tromso/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "Storgata 主街"
   },
   {
     "query": "Tromsø harbour",
@@ -335,7 +351,8 @@
     "image": "../nordic/assets/day-04-1.jpg",
     "imageLabel": "特罗姆瑟 · 港湾",
     "imageSource": "https://www.bronwyntownsend.com/blog/3-day-tromso-itinerary",
-    "rating": null
+    "rating": null,
+    "mapLabel": "特罗姆瑟港"
   },
   {
     "query": "Radisson Blu Tromsø",
@@ -353,8 +370,9 @@
     "image": "../nordic/assets/day-05-0.jpg",
     "imageLabel": "特罗姆瑟 · 哈士奇雪橇",
     "imageSource": "https://guidetoeurope.eu/norway/best-tours-and-tickets/details/tromso-husky-sledding-adventure-with-soup-and-transfers",
-    "description": "🚗 自驾到Radisson Blu附近合法停车区集合；营地巴士25–35分钟／程按产品保留",
-    "rating": null
+    "description": "酒店附近集合，巴士到营地单程约 25–35 分钟。",
+    "rating": null,
+    "mapLabel": "Radisson Blu"
   },
   {
     "query": "69.684458,18.791863",
@@ -373,8 +391,9 @@
     "image": "../nordic/assets/day-06-0.jpg",
     "imageLabel": "Kvaløya · 雪鞋山海景观",
     "imageSource": "https://www.visitnorway.com/listings/private-snowshoe-trip/270294/",
-    "description": "2 月 8 日 08:30 从 EIRA 出发，经 Kvaløysletta 前往 Ersfjordbotn，沿途看海峡和雪山。",
-    "rating": null
+    "description": "08:30 从 EIRA 出发，经 Kvaløysletta 去 Ersfjordbotn。",
+    "rating": null,
+    "mapLabel": "鲸岛"
   },
   {
     "query": "Fredrik Langes gate 14 Tromsø",
@@ -392,7 +411,8 @@
     "image": "../nordic/assets/day-06-0.jpg",
     "imageLabel": "Kvaløya · 雪鞋山海景观",
     "imageSource": "https://www.visitnorway.com/listings/private-snowshoe-trip/270294/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "雪鞋团集合点"
   },
   {
     "query": "Brensholmen ferry Norway",
@@ -411,7 +431,8 @@
     "image": "../nordic/assets/day-06-1.jpg",
     "imageLabel": "Brensholmen–Botnhamn 轮渡",
     "imageSource": "https://www.folkebladet.no/nyheter/i/2BpMPq/helaarsdrift-for-sambandet-brensholmen-botnhamn-ser-ut-til-aa-bli-suksess",
-    "rating": null
+    "rating": null,
+    "mapLabel": "Brensholmen"
   },
   {
     "query": "Botnhamn ferry Norway",
@@ -430,8 +451,9 @@
     "image": "../nordic/assets/day-06-1.jpg",
     "imageLabel": "Brensholmen–Botnhamn 轮渡",
     "imageSource": "https://www.folkebladet.no/nyheter/i/2BpMPq/helaarsdrift-for-sambandet-brensholmen-botnhamn-ser-ut-til-aa-bli-suksess",
-    "description": "自驾前往 Brensholmen 码头\n连人带车过峡湾，无需另开长距离陆路绕行；不接受提前订位，先到先排。",
-    "rating": null
+    "description": "Brensholmen 出发，人车同渡。现场排队，不接受预订。",
+    "rating": null,
+    "mapLabel": "Botnhamn"
   },
   {
     "query": "Mefjordvær Norway",
@@ -452,8 +474,9 @@
     "image": "../nordic/assets/day-06-2.jpg",
     "imageLabel": "Mefjordvær 渔村",
     "imageSource": "https://www.tripadvisor.com/Hotel_Review-g6527688-d7698951-Reviews-Mefjord_Brygge-Mefjordvaer_Berg_Municipality_Troms_Northern_Norway.html",
-    "description": "自驾路线：Mefjordvær → Ersfjordstranda → Tungeneset → Bergsbotn → Finnsnes → Bjerkvik → Svolvær",
-    "rating": null
+    "description": "彩色木屋、渔船与防波堤。",
+    "rating": null,
+    "mapLabel": "Mefjordvær"
   },
   {
     "query": "Ersfjordstranda Senja",
@@ -472,8 +495,9 @@
     "image": "../nordic/assets/day-07-2.jpg",
     "imageLabel": "Ersfjordstranda 海滩",
     "imageSource": "https://nordnorge.com/en/artikkel/the-national-tourist-route-winds-around-senjas-outer-coast/",
-    "description": "自驾路线：Mefjordvær → Ersfjordstranda → Tungeneset → Bergsbotn → Finnsnes → Bjerkvik → Svolvær",
-    "rating": null
+    "description": "雪山环绕的白沙滩。",
+    "rating": null,
+    "mapLabel": "Ersfjordstranda"
   },
   {
     "query": "Tungeneset Senja",
@@ -492,8 +516,9 @@
     "image": "../nordic/assets/day-07-0.jpg",
     "imageLabel": "Tungeneset 恶魔之牙",
     "imageSource": "https://www.trip.com/travel-guide/attraction/senja/tungeneset-50587529/",
-    "description": "自驾路线：Mefjordvær → Ersfjordstranda → Tungeneset → Bergsbotn → Finnsnes → Bjerkvik → Svolvær",
-    "rating": null
+    "description": "沿木栈道拍 Okshornan 锯齿状山峰。",
+    "rating": null,
+    "mapLabel": "恶魔之牙"
   },
   {
     "query": "Bergsbotn Norway",
@@ -512,8 +537,9 @@
     "image": "../nordic/assets/day-07-1.jpg",
     "imageLabel": "Bergsbotn 峡湾",
     "imageSource": "https://backiee.com/wallpaper/bergsbotn-viewpoint-at-wintertime-norway/121545",
-    "description": "自驾路线：Mefjordvær → Ersfjordstranda → Tungeneset → Bergsbotn → Finnsnes → Bjerkvik → Svolvær",
-    "rating": null
+    "description": "44 米观景台俯瞰 Bergsfjord 峡湾与村落。",
+    "rating": null,
+    "mapLabel": "Bergsbotn"
   },
   {
     "query": "Husfjellet Senja Norway",
@@ -531,7 +557,8 @@
     "image": "../nordic/assets/day-07-0.jpg",
     "imageLabel": "Tungeneset 恶魔之牙",
     "imageSource": "https://www.trip.com/travel-guide/attraction/senja/tungeneset-50587529/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "Husfjellet"
   },
   {
     "query": "Husøy Senja Norway",
@@ -549,8 +576,9 @@
     "image": "../nordic/assets/day-07-0.jpg",
     "imageLabel": "Tungeneset 恶魔之牙",
     "imageSource": "https://www.trip.com/travel-guide/attraction/senja/tungeneset-50587529/",
-    "description": "Husøy Fishing Village： 被雪山与海水包围的小岛渔村，通过堤道与塞尼亚岛相连，密集的彩色房屋散落在海湾中，适合拍摄渔村与峡湾全景；可自驾抵达",
-    "rating": null
+    "description": "经堤道上岛，从高处拍彩色渔村。",
+    "rating": null,
+    "mapLabel": "Husøy"
   },
   {
     "query": "Hamn i Senja Norway",
@@ -568,8 +596,9 @@
     "image": "../nordic/assets/day-07-0.jpg",
     "imageLabel": "Tungeneset 恶魔之牙",
     "imageSource": "https://www.trip.com/travel-guide/attraction/senja/tungeneset-50587529/",
-    "description": "Hamn i Senja： 小型海港与周围岛礁相互交错，雪山、灯塔、木屋和海水构成层次丰富的北极海岸风景；停车后步行约 5–10 分钟",
-    "rating": null
+    "description": "停车后步行 5–10 分钟，拍灯塔、木屋与岛礁。",
+    "rating": null,
+    "mapLabel": "Hamn i Senja"
   },
   {
     "query": "Segla Senja Norway",
@@ -587,8 +616,9 @@
     "image": "../nordic/assets/day-07-0.jpg",
     "imageLabel": "Tungeneset 恶魔之牙",
     "imageSource": "https://www.trip.com/travel-guide/attraction/senja/tungeneset-50587529/",
-    "description": "Segla / Hesten Viewpoint： 塞尼亚岛最具辨识度的刀锋状山峰，近乎垂直的山壁直插峡湾，从 Hesten 山坡可以拍摄经典的 Segla 侧面构图；需登山徒步，2 月不建议无专业向导前往",
-    "rating": null
+    "description": "从 Hesten 拍 Segla 侧峰。冬季建议专业向导陪同。",
+    "rating": null,
+    "mapLabel": "Segla 山"
   },
   {
     "query": "Finnsnes Norway",
@@ -608,8 +638,9 @@
     "image": "../nordic/assets/day-07-0.jpg",
     "imageLabel": "Tungeneset 恶魔之牙",
     "imageSource": "https://www.trip.com/travel-guide/attraction/senja/tungeneset-50587529/",
-    "description": "自驾路线：Mefjordvær → Ersfjordstranda → Tungeneset → Bergsbotn → Finnsnes → Bjerkvik → Svolvær",
-    "rating": null
+    "description": "塞尼亚前往罗弗敦的途经点。",
+    "rating": null,
+    "mapLabel": "Finnsnes"
   },
   {
     "query": "Bjerkvik Norway",
@@ -630,8 +661,9 @@
     "image": "../nordic/assets/day-07-0.jpg",
     "imageLabel": "Tungeneset 恶魔之牙",
     "imageSource": "https://www.trip.com/travel-guide/attraction/senja/tungeneset-50587529/",
-    "description": "自驾路线：Mefjordvær → Ersfjordstranda → Tungeneset → Bergsbotn → Finnsnes → Bjerkvik → Svolvær",
-    "rating": null
+    "description": "罗弗敦往返途经点。",
+    "rating": null,
+    "mapLabel": "Bjerkvik"
   },
   {
     "query": "Svolvær Norway",
@@ -650,8 +682,9 @@
     "image": "../nordic/assets/day-08-0.jpg",
     "imageLabel": "Svolvær · 渔船海钓",
     "imageSource": "https://www.journaldutrek.com/le-championnat-du-monde-de-peche-au-cabillaud/",
-    "description": "自驾路线：Mefjordvær → Ersfjordstranda → Tungeneset → Bergsbotn → Finnsnes → Bjerkvik → Svolvær",
-    "rating": null
+    "description": "港口散步，拍渔船与木屋。",
+    "rating": null,
+    "mapLabel": "斯沃尔维尔"
   },
   {
     "query": "Henningsvær Norway",
@@ -670,7 +703,8 @@
     "image": "../nordic/assets/day-08-1.jpg",
     "imageLabel": "Henningsvær 渔村",
     "imageSource": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-a-mountain-in-the-background-MlBEc_7DemY",
-    "rating": null
+    "rating": null,
+    "mapLabel": "亨宁斯维尔"
   },
   {
     "query": "Hamnøy Norway",
@@ -689,8 +723,9 @@
     "image": "../nordic/assets/day-08-2.jpg",
     "imageLabel": "Hamnøy 红色渔屋",
     "imageSource": "https://petapixel.com/2021/02/17/lofoten-norway-a-landscape-photographers-dream/",
-    "description": "2月12日南下入住，主要红屋拍摄留到2月13日上午；白天只在安全合法停车点短停。",
-    "rating": null
+    "description": "在 Hamnøy Viewpoint 拍红色渔屋与 Festhæltinden 雪山。只在指定车位停车。",
+    "rating": null,
+    "mapLabel": "Hamnøy 红屋"
   },
   {
     "query": "Reine Norway",
@@ -709,8 +744,9 @@
     "image": "../nordic/assets/day-09-2.jpg",
     "imageLabel": "Reine 雷讷海湾",
     "imageSource": "https://dezembercamper.de/2019/03/lofoten-im-winter-ein-erstes-fazit/",
-    "description": "Reinehalsen Viewpoint： 俯瞰雷讷渔村、海湾和周围陡峭雪山的经典路边观景点，红色渔屋、岛屿与峡湾交错，是不登山也能拍到的罗弗敦代表性全景；停车后步行约 2–5 分钟",
-    "rating": null
+    "description": "沿码头散步，拍红色木屋与峡湾倒影。",
+    "rating": null,
+    "mapLabel": "雷纳"
   },
   {
     "query": "Nusfjord Norway",
@@ -728,8 +764,9 @@
     "image": "../nordic/assets/day-09-0.jpg",
     "imageLabel": "Hamnøy · 雪山红屋",
     "imageSource": "https://petapixel.com/2021/02/17/lofoten-norway-a-landscape-photographers-dream/",
-    "description": "Nusfjord Fishing Village： 保存完好的传统挪威渔村，红黄色渔屋沿狭窄海湾排列，背后是陡峭雪山，具有浓厚的北极渔业文化氛围；从停车场步行约 5–10 分钟，进入村落可能收费",
-    "rating": null
+    "description": "沿栈桥看老商店与渔屋。停车后步行 5–10 分钟，入村可能收费。",
+    "rating": null,
+    "mapLabel": "Nusfjord"
   },
   {
     "query": "Fredvang Norway",
@@ -747,8 +784,9 @@
     "image": "../nordic/assets/day-09-0.jpg",
     "imageLabel": "Hamnøy · 雪山红屋",
     "imageSource": "https://petapixel.com/2021/02/17/lofoten-norway-a-landscape-photographers-dream/",
-    "description": "Fredvang Bridges： 两座弧形桥梁跨越碧蓝海峡，背后是连绵的尖锐雪山，公路、桥梁与峡湾构成极具辨识度的罗弗敦摄影画面；可在桥梁附近安全停车点拍摄，步行约 5–10 分钟",
-    "rating": null
+    "description": "拍双拱桥与雪山。安全停车后步行 5–10 分钟。",
+    "rating": null,
+    "mapLabel": "Fredvang 双桥"
   },
   {
     "query": "Sakrisøy Norway",
@@ -767,8 +805,9 @@
     "image": "../nordic/assets/day-09-1.jpg",
     "imageLabel": "Sakrisøy 黄色渔屋",
     "imageSource": "https://www.lonelyplanet.com/articles/what-is-friluftsliv",
-    "description": "Nusfjord Fishing Village： 保存完好的传统挪威渔村，红黄色渔屋沿狭窄海湾排列，背后是陡峭雪山，具有浓厚的北极渔业文化氛围；从停车场步行约 5–10 分钟，进入村落可能收费",
-    "rating": null
+    "description": "拍黄色渔屋、海湾与雪山。",
+    "rating": null,
+    "mapLabel": "Sakrisøy 黄屋"
   },
   {
     "query": "Reinehalsen Norway",
@@ -786,8 +825,9 @@
     "image": "../nordic/assets/day-09-0.jpg",
     "imageLabel": "Hamnøy · 雪山红屋",
     "imageSource": "https://petapixel.com/2021/02/17/lofoten-norway-a-landscape-photographers-dream/",
-    "description": "Reinehalsen Viewpoint： 俯瞰雷讷渔村、海湾和周围陡峭雪山的经典路边观景点，红色渔屋、岛屿与峡湾交错，是不登山也能拍到的罗弗敦代表性全景；停车后步行约 2–5 分钟",
-    "rating": null
+    "description": "停车后步行 2–5 分钟，俯瞰 Reine 渔村与峡湾。",
+    "rating": null,
+    "mapLabel": "Reinehalsen"
   },
   {
     "query": "Å Lofoten Norway",
@@ -804,7 +844,8 @@
     "image": "../nordic/assets/day-09-0.jpg",
     "imageLabel": "Hamnøy · 雪山红屋",
     "imageSource": "https://petapixel.com/2021/02/17/lofoten-norway-a-landscape-photographers-dream/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "Å 渔村"
   },
   {
     "query": "Reinebringen Norway",
@@ -822,7 +863,8 @@
     "image": "../nordic/assets/day-09-0.jpg",
     "imageLabel": "Hamnøy · 雪山红屋",
     "imageSource": "https://petapixel.com/2021/02/17/lofoten-norway-a-landscape-photographers-dream/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "Reinebringen"
   },
   {
     "query": "Keflavik Airport Iceland",
@@ -843,7 +885,8 @@
     "image": "../nordic/assets/day-10-0.jpg",
     "imageLabel": "雷克雅未克 · 大教堂",
     "imageSource": "https://tanabotalog.com/iceland/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "凯夫拉维克机场"
   },
   {
     "query": "Reykjavik Iceland",
@@ -861,8 +904,9 @@
     "image": "../nordic/assets/day-10-0.jpg",
     "imageLabel": "雷克雅未克 · 大教堂",
     "imageSource": "https://tanabotalog.com/iceland/",
-    "description": "抵达冰岛后取租车并检查车况，沿主路自驾进雷克雅未克；自驾南岸，离开冰岛时在机场还车。",
-    "rating": null
+    "description": "机场取车后进城，次日出发去黄金圈。",
+    "rating": null,
+    "mapLabel": "雷克雅未克"
   },
   {
     "query": "Hallgrimskirkja Reykjavik",
@@ -883,7 +927,8 @@
     "imageLabel": "雷克雅未克 · 大教堂",
     "imageSource": "https://tanabotalog.com/iceland/",
     "rating": null,
-    "description": "D9约16:30–17:00短停：在教堂正面与门口秋千拍照，面对教堂左侧寻找；秋千以现场是否保留、开放为准。随后前往雷克雅未克公寓酒店办理入住，晚间步行去ÆGIR 101 Bar。"
+    "description": "正面拍教堂，左侧找秋千，开放情况看现场。",
+    "mapLabel": "哈尔格林姆斯教堂"
   },
   {
     "query": "Harpa Reykjavik",
@@ -900,7 +945,8 @@
     "image": "../nordic/assets/day-10-1.jpg",
     "imageLabel": "Harpa 音乐厅",
     "imageSource": "https://dornob.com/icelands-harpa-concert-hall-is-the-pinnacle-of-glass-architecture/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "Harpa 音乐厅"
   },
   {
     "query": "Seljalandsfoss Iceland",
@@ -919,8 +965,9 @@
     "image": "../nordic/assets/day-11-0.jpg",
     "imageLabel": "塞里雅兰瀑布",
     "imageSource": "https://www.nationalgeographic.com/travel/article/nat-geo-travels-iceland",
-    "description": "2月15日黄金圈后前往，目标14:30–15:10在天光中看瀑布；冬季以正面开放步道为主。",
-    "rating": null
+    "description": "14:30–15:10，走瀑布正面开放步道。",
+    "rating": null,
+    "mapLabel": "塞里雅兰瀑布"
   },
   {
     "query": "Skogafoss Iceland",
@@ -939,8 +986,9 @@
     "image": "../nordic/assets/day-11-1.jpg",
     "imageLabel": "Skógafoss 斯科加瀑布",
     "imageSource": "https://www.icelandair.com/it-it/blog/migliori-cascate-dell-islanda/",
-    "description": "2月15日目标15:50–16:35游览，优先在天光中拍瀑布正面，之后直接去Black Beach Suites。",
-    "rating": null
+    "description": "15:50–16:35 拍瀑布正面，随后前往 Black Beach Suites。",
+    "rating": null,
+    "mapLabel": "斯科加瀑布"
   },
   {
     "query": "Solheimajokull Iceland",
@@ -957,8 +1005,9 @@
     "image": "../nordic/assets/day-11-2.jpg",
     "imageLabel": "Sólheimajökull 冰川",
     "imageSource": "https://cn.adventures.is/iceland/attractions/solheimajokull/",
-    "description": "顺路经过 Sólheimajökull 索尔黑马冰川（支路开放、时间允许时短停观景）。",
-    "rating": null
+    "description": "支路开放、时间充足时短停观景。",
+    "rating": null,
+    "mapLabel": "索尔黑马冰川"
   },
   {
     "query": "Vik Iceland",
@@ -979,7 +1028,8 @@
     "image": "../nordic/assets/day-11-0.jpg",
     "imageLabel": "塞里雅兰瀑布",
     "imageSource": "https://www.nationalgeographic.com/travel/article/nat-geo-travels-iceland",
-    "rating": null
+    "rating": null,
+    "mapLabel": "维克"
   },
   {
     "query": "Reynisfjara Iceland",
@@ -998,8 +1048,9 @@
     "image": "../nordic/assets/day-12-0.jpg",
     "imageLabel": "Reynisfjara 黑沙滩",
     "imageSource": "https://www.adac.de/reise-freizeit/reiseplanung/inspirationen/europa/schoenste-straende-europas/",
-    "description": "黑色火山沙、玄武岩柱与海蚀柱形成强烈画面；只在允许区域拍照，不靠近浪线。",
-    "rating": null
+    "description": "拍玄武岩柱与海蚀柱。只在开放区停留，远离浪线。",
+    "rating": null,
+    "mapLabel": "黑沙滩"
   },
   {
     "query": "Eldhraun Iceland",
@@ -1017,8 +1068,9 @@
     "image": "../nordic/assets/day-12-0.jpg",
     "imageLabel": "Reynisfjara 黑沙滩",
     "imageSource": "https://www.adac.de/reise-freizeit/reiseplanung/inspirationen/europa/schoenste-straende-europas/",
-    "description": "顺路经过 Eldhraun 埃尔德熔岩原、Fjaðrárgljúfur 羽毛峡谷、Stjórnarfoss 阶梯瀑布、Hofskirkja 草皮教堂（支路开放、时间允许时短停）。",
-    "rating": null
+    "description": "教堂镇沿途的熔岩原。支路开放时短停。",
+    "rating": null,
+    "mapLabel": "埃尔德熔岩原"
   },
   {
     "query": "Fjaðrárgljúfur Iceland",
@@ -1035,8 +1087,9 @@
     "image": "../nordic/assets/day-12-1.jpg",
     "imageLabel": "Fjaðrárgljúfur 羽毛峡谷",
     "imageSource": "https://www.rexby.com/mattberthou/ttd/fjadrargljufur-is-one-of-the-deepest-canyons-in-iceland",
-    "description": "顺路经过 Eldhraun 埃尔德熔岩原、Fjaðrárgljúfur 羽毛峡谷、Stjórnarfoss 阶梯瀑布、Hofskirkja 草皮教堂（支路开放、时间允许时短停）。",
-    "rating": null
+    "description": "支路开放、时间充足时再去峡谷。",
+    "rating": null,
+    "mapLabel": "羽毛峡谷"
   },
   {
     "query": "Stjórnarfoss Iceland",
@@ -1054,8 +1107,9 @@
     "image": "../nordic/assets/day-12-0.jpg",
     "imageLabel": "Reynisfjara 黑沙滩",
     "imageSource": "https://www.adac.de/reise-freizeit/reiseplanung/inspirationen/europa/schoenste-straende-europas/",
-    "description": "顺路经过 Eldhraun 埃尔德熔岩原、Fjaðrárgljúfur 羽毛峡谷、Stjórnarfoss 阶梯瀑布、Hofskirkja 草皮教堂（支路开放、时间允许时短停）。",
-    "rating": null
+    "description": "教堂镇附近短停，先确认支路开放。",
+    "rating": null,
+    "mapLabel": "阶梯瀑布"
   },
   {
     "query": "Skaftafell Iceland",
@@ -1075,8 +1129,9 @@
     "image": "../nordic/assets/day-12-0.jpg",
     "imageLabel": "Reynisfjara 黑沙滩",
     "imageSource": "https://www.adac.de/reise-freizeit/reiseplanung/inspirationen/europa/schoenste-straende-europas/",
-    "description": "沿1号公路东行，在官方停车位做少量风景停留；不要进入未评估的支路或高地F路。",
-    "rating": null
+    "description": "1 号公路沿途观景。只停指定车位，避开未核实的支路和高地 F 路。",
+    "rating": null,
+    "mapLabel": "斯卡夫塔山"
   },
   {
     "query": "Hofskirkja Iceland",
@@ -1093,8 +1148,9 @@
     "image": "../nordic/assets/day-12-2.jpg",
     "imageLabel": "Hofskirkja 草皮教堂",
     "imageSource": "https://guidetoiceland.is/book-holiday-trips/11-day-self-drive-tour-circle-of-iceland-budget-friendly",
-    "description": "顺路经过 Eldhraun 埃尔德熔岩原、Fjaðrárgljúfur 羽毛峡谷、Stjórnarfoss 阶梯瀑布、Hofskirkja 草皮教堂（支路开放、时间允许时短停）。",
-    "rating": null
+    "description": "前往冰河湖途中看草皮教堂，先确认支路开放。",
+    "rating": null,
+    "mapLabel": "草皮教堂"
   },
   {
     "query": "Hof Öræfi Iceland",
@@ -1113,8 +1169,9 @@
     "image": "../nordic/assets/day-12-2.jpg",
     "imageLabel": "Hofskirkja 草皮教堂",
     "imageSource": "https://guidetoiceland.is/book-holiday-trips/11-day-self-drive-tour-circle-of-iceland-budget-friendly",
-    "description": "南岸自驾途中可顺路短停的草皮教堂，位于前往冰河湖的沿线路段。",
-    "rating": null
+    "description": "前往冰河湖途中看草皮教堂。",
+    "rating": null,
+    "mapLabel": "Hof 村"
   },
   {
     "query": "Fjallsárlón Iceland",
@@ -1128,8 +1185,9 @@
     "id": "p67",
     "countryName": "冰岛",
     "countryId": "iceland",
-    "description": "顺路经过 Fjallsárlón 菲亚尔冰川湖，可在前往杰古沙龙途中短停。",
-    "rating": null
+    "description": "前往杰古沙龙冰河湖途中可短停。",
+    "rating": null,
+    "mapLabel": "菲亚尔冰川湖"
   },
   {
     "query": "Jökulsárlón Main Parking Iceland",
@@ -1148,8 +1206,9 @@
     "image": "../nordic/assets/day-13-1.jpg",
     "imageLabel": "Jökulsárlón 冰河湖",
     "imageSource": "https://iceland-lovers.com/en/where-to-stay-iceland-winter-best-places-hotels/",
-    "description": "漂浮蓝冰与冰川背景，是南岸摄影主点；冬季本卡只安排岸边观景，不安排游船。",
-    "rating": null
+    "description": "在岸边拍蓝冰与冰川，不乘船。",
+    "rating": null,
+    "mapLabel": "杰古沙龙冰河湖"
   },
   {
     "query": "Diamond Beach Iceland",
@@ -1168,8 +1227,9 @@
     "image": "../nordic/assets/day-13-2.jpg",
     "imageLabel": "Fellsfjara 钻石沙滩",
     "imageSource": "https://www.kimkim.com/c/12-day-ring-road-including-westfjords",
-    "description": "透明冰块散落黑沙滩，可拍冰与海浪的对比；按现场浪况选择远处机位。",
-    "rating": null
+    "description": "远离浪线，拍黑沙上的透明冰块。",
+    "rating": null,
+    "mapLabel": "钻石沙滩"
   },
   {
     "query": "Skeiðarársandur Iceland",
@@ -1188,8 +1248,9 @@
     "image": "../nordic/assets/day-14-0.jpg",
     "imageLabel": "Skeiðarársandur 冰川平原",
     "imageSource": "https://cromwell-intl.com/travel/iceland/vik-hali/",
-    "description": "沿1号公路返回，按需要安排加油、洗手间与短休息。今天核心目标是为次日飞机保留缓冲。",
-    "rating": null
+    "description": "沿 1 号公路西返，途中加油、休息。",
+    "rating": null,
+    "mapLabel": "Skeiðarársandur"
   },
   {
     "query": "Blue Lagoon Iceland",
@@ -1206,7 +1267,8 @@
     "image": "../nordic/assets/day-14-1.jpg",
     "imageLabel": "蓝湖温泉 Blue Lagoon",
     "imageSource": "https://www.nordicvisitor.com/blog/iceland-travel/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "蓝湖温泉"
   },
   {
     "query": "Copenhagen Airport",
@@ -1227,7 +1289,8 @@
     "image": "../nordic/assets/day-15-0.jpg",
     "imageLabel": "Nyhavn 新港",
     "imageSource": "https://foreverkaren.com/travel/copenhagen-cruise-port/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "哥本哈根机场"
   },
   {
     "query": "Nyhavn Copenhagen",
@@ -1246,8 +1309,9 @@
     "image": "../nordic/assets/day-15-0.jpg",
     "imageLabel": "Nyhavn 新港",
     "imageSource": "https://foreverkaren.com/travel/copenhagen-cruise-port/",
-    "description": "Nyhavn 新港： 哥本哈根最具代表性的彩色运河街区，17–18 世纪的彩色建筑、木船与水岸咖啡馆构成经典明信片画面；建议停留 45–60 分钟",
-    "rating": null
+    "description": "彩色老屋、木船和水岸咖啡馆。约 45–60 分钟。",
+    "rating": null,
+    "mapLabel": "新港"
   },
   {
     "query": "Amalienborg Copenhagen",
@@ -1266,8 +1330,9 @@
     "image": "../nordic/assets/day-15-1.jpg",
     "imageLabel": "Amalienborg 阿美琳堡宫",
     "imageSource": "https://www.ad-magazin.de/artikel/schloesser-der-daenischen-koenigsfamilie",
-    "description": "Amalienborg Palace 阿美琳堡宫： 丹麦王室的主要居所之一，四座洛可可宫殿环绕八角形广场，中央骑马雕像与卫兵换岗仪式很有特色；建议停留 30–60 分钟",
-    "rating": null
+    "description": "四座宫殿围绕八角广场，中央有骑马雕像。约 30–60 分钟。",
+    "rating": null,
+    "mapLabel": "阿美琳堡宫"
   },
   {
     "query": "Kongens Nytorv Copenhagen",
@@ -1287,8 +1352,9 @@
     "image": "../nordic/assets/day-15-0.jpg",
     "imageLabel": "Nyhavn 新港",
     "imageSource": "https://foreverkaren.com/travel/copenhagen-cruise-port/",
-    "description": "往新港方向可乘M2至Kongens Nytorv，地铁全天运行；具体班次查Rejseplanen；酒店在中央火车站方向可选火车。",
-    "rating": null
+    "description": "去新港坐 M2。地铁全天运行，班次查 Rejseplanen。往中央车站可坐火车。",
+    "rating": null,
+    "mapLabel": "国王新广场站"
   },
   {
     "query": "Copenhagen Central Station",
@@ -1306,7 +1372,8 @@
     "image": "../nordic/assets/day-15-0.jpg",
     "imageLabel": "Nyhavn 新港",
     "imageSource": "https://foreverkaren.com/travel/copenhagen-cruise-port/",
-    "rating": null
+    "rating": null,
+    "mapLabel": "哥本哈根中央站"
   },
   {
     "query": "Designmuseum Danmark Copenhagen",
@@ -1325,8 +1392,9 @@
     "image": "../nordic/assets/day-16-0.jpg",
     "imageLabel": "Designmuseum Danmark",
     "imageSource": "https://danishdesignreview.com/blog/2017/10/19/chairs-at-designmuseum-danmark",
-    "description": "Designmuseum Danmark 丹麦设计博物馆： 展示丹麦经典家具、椅子、工业设计与工艺美学，能系统了解北欧设计的发展，对设计从业者尤其值得一看；建议停留 1.5–2 小时",
-    "rating": null
+    "description": "丹麦家具、经典椅子与工业设计。约 1.5–2 小时。",
+    "rating": null,
+    "mapLabel": "丹麦设计博物馆"
   },
   {
     "query": "Strøget Copenhagen",
@@ -1345,8 +1413,9 @@
     "image": "../nordic/assets/day-16-1.jpg",
     "imageLabel": "Strøget 步行街",
     "imageSource": "https://lex.dk/hvid_jul",
-    "description": "Strøget 购物街： 欧洲著名的步行购物街，沿途聚集丹麦设计品牌、时尚店铺和家居商店，适合逛街、买手店探索与城市街拍；建议停留 2–3 小时",
-    "rating": null
+    "description": "服饰、设计与家居店。约 2–3 小时。",
+    "rating": null,
+    "mapLabel": "Strøget"
   },
   {
     "query": "Louisiana Museum Humlebæk Denmark",
@@ -1363,8 +1432,9 @@
     "image": "../nordic/assets/day-17-0.jpg",
     "imageLabel": "Louisiana 现代艺术博物馆",
     "imageSource": "https://arquitecturayempresa.es/noticia/arte-arquitectura-y-paisaje-museo-louisiana-de-jorgen-bo-y-vilhelm-wohlert",
-    "description": "Louisiana Museum of Modern Art 路易斯安那现代艺术博物馆： 丹麦最著名的现代艺术博物馆之一，玻璃展廊、雕塑花园与厄勒海峡自然景观融为一体，建筑本身就值得参观；市中心乘火车约 40 分钟，建议安排 3–4 小时（周一闭馆）",
-    "rating": null
+    "description": "玻璃展廊、雕塑花园与海峡。市区乘火车约 40 分钟，预留 3–4 小时。周一闭馆。",
+    "rating": null,
+    "mapLabel": "路易斯安那美术馆"
   },
   {
     "query": "Torvehallerne Copenhagen",
@@ -1381,8 +1451,9 @@
     "image": "../nordic/assets/day-17-1.jpg",
     "imageLabel": "Torvehallerne 美食市场",
     "imageSource": "https://www.cntraveler.com/stories/2012-06-02/torvehallerne-copenhagen-scandinavian-food-market-photos",
-    "description": "TorvehallerneKBH 美食市场： 两座玻璃建筑组成的人气室内市场，汇集丹麦开放式三明治、海鲜、烘焙、精品咖啡与特色食材，适合体验当地饮食文化；建议停留 1–1.5 小时",
-    "rating": null
+    "description": "开放式三明治、海鲜、烘焙和咖啡。约 1–1.5 小时。",
+    "rating": null,
+    "mapLabel": "Torvehallerne"
   },
   {
     "query": "Rosenborg Castle Copenhagen",
@@ -1399,8 +1470,9 @@
     "image": "../nordic/assets/day-17-2.jpg",
     "imageLabel": "Rosenborg 罗森堡城堡",
     "imageSource": "https://skandibaking.com/5-castles-and-palaces-you-should-visit-in-denmark/",
-    "description": "Rosenborg Castle 罗森堡城堡： 17 世纪文艺复兴风格的皇家城堡，红砖尖塔、历史宫廷内饰与丹麦王室珍宝极具代表性；建议停留 1–1.5 小时，若时间紧可只看外观",
-    "rating": null
+    "description": "红砖尖塔与王室珍宝。约 1–1.5 小时，赶时间可只看外观。",
+    "rating": null,
+    "mapLabel": "罗森堡城堡"
   },
   {
     "id": "p83",
@@ -1414,13 +1486,14 @@
     "kind": "shopping",
     "countryName": "丹麦",
     "countryId": "denmark",
-    "description": "Nørrebro 的独立小店街，集中逛陶瓷、首饰与设计店，搭配 Coffee Collective 咖啡休息。D16 下午预留约1.5–2小时；各店营业时间行前核实。",
+    "description": "Nørrebro 陶瓷、首饰与设计店，附近有 Coffee Collective。约 1.5–2 小时。",
     "source": "https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/street-guide-jaegersborggade",
     "rating": null,
     "imageReference": true,
     "image": "../nordic/assets/day-16-1.jpg",
     "imageLabel": "Strøget 步行街",
-    "imageSource": "https://lex.dk/hvid_jul"
+    "imageSource": "https://lex.dk/hvid_jul",
+    "mapLabel": "Jægersborggade"
   },
   {
     "id": "p84",
@@ -1434,13 +1507,14 @@
     "kind": "shopping",
     "countryName": "丹麦",
     "countryId": "denmark",
-    "description": "Vesterbro 的服饰、设计小店与咖啡街道，从中央车站西侧步行进入。D17 下午预留约1–1.5小时，可看 Istedgade 95 的 Kyoto；若去 Louisiana 则缩短，17:00左右取行李去机场。",
+    "description": "从中央车站西侧步行到服饰街。Kyoto 在 Istedgade 95，约 1–1.5 小时。",
     "source": "https://www.visitcopenhagen.com/copenhagen/areas/neighborhoods/where-to-shop-in-vesterbro",
     "rating": null,
     "imageReference": true,
     "image": "../nordic/assets/day-17-1.jpg",
     "imageLabel": "Torvehallerne 美食市场",
-    "imageSource": "https://www.cntraveler.com/stories/2012-06-02/torvehallerne-copenhagen-scandinavian-food-market-photos"
+    "imageSource": "https://www.cntraveler.com/stories/2012-06-02/torvehallerne-copenhagen-scandinavian-food-market-photos",
+    "mapLabel": "Istedgade"
   },
   {
     "id": "p-hesten",
@@ -1459,9 +1533,10 @@
     "image": "../nordic/assets/experiences/hesten-segla-0.jpg",
     "imageLabel": "Hesten 徒步集合区域 · Fjordgård",
     "imageSource": "https://senjabyheart.no/en/product/snowshoe-hike-to-hesten-with-segla-view/",
-    "description": "自主前往Fjordgård的Hesten起点；地图为起点区域示意，不是雪山导航。",
+    "description": "Fjordgård 起点区域，勿用此定位导航上山。",
     "rating": null,
-    "imageReference": true
+    "imageReference": true,
+    "mapLabel": "Hesten 起点"
   },
   {
     "id": "p-reindeer",
@@ -1480,9 +1555,10 @@
     "image": "../nordic/assets/experiences/reindeer-sledding.jpg",
     "imageLabel": "驯鹿雪橇 · 短程体验",
     "imageSource": "https://tromsoarcticreindeer.com/short-reindeer-sledding",
-    "description": "2 月 8 日 12:40 到 Tromsø Havn Prostneset 一楼巴士总站集合，13:00 出发，约 17:00 返回。雪橇体验约 25–30 分钟。",
+    "description": "12:40 在 Tromsø Havn Prostneset 一楼巴士总站集合。13:00 出发，约 17:00 返回。",
     "rating": null,
-    "imageReference": false
+    "imageReference": false,
+    "mapLabel": "驯鹿雪橇集合点"
   },
   {
     "id": "p-prestvannet",
@@ -1501,7 +1577,7 @@
     "image": "https://d2exd72xrrp1s7.cloudfront.net/www/000/1ka/kk/kkxjqhpgoh7w4o2a6rd5mqup5p3wf6as-uhi98432466/0?crop=true&height=576&width=768",
     "imageLabel": "Prestvannet 冬日湖岸 · Komoot",
     "imageSource": "https://www.komoot.com/fr-fr/smarttour/21061205",
-    "description": "2 月 7 日 10:30–11:10 散步拍照。地图标在南岸步道入口附近，自驾导航至 Langnesvegen 10 附近，按标志停在 Bymyra 或沿路划定车位。沿步道向东南岸走，10:50 左右折返，11:10 前往 Fjellet P-hus。",
+    "description": "南岸入口近 Langnesvegen 10。停 Bymyra 或路边划线车位。10:50 折返，11:10 去 Fjellet P-hus。",
     "rating": null,
     "searchTerms": [
       "雪林",
@@ -1511,7 +1587,8 @@
       "Bymyra",
       "Prestvatnet",
       "Tromsøya"
-    ]
+    ],
+    "mapLabel": "Prestvannet 湖"
   },
   {
     "id": "p-sami-market",
@@ -1530,7 +1607,7 @@
     "image": "../nordic-v2/assets/dining/raketten-1.webp",
     "imageLabel": "Stortorget 广场旁 · 火箭小亭",
     "imageSource": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
-    "description": "2 月 7 日 11:35–12:10 逛萨米冬季集市。Stortorget 中心广场靠近 Raketten 火箭小亭，开摊时间以现场为准。12:10 从广场步行去 Tromsø Kulturhus 附近看驯鹿竞速。",
+    "description": "11:35–12:10，Raketten 火箭小亭附近。开摊时间待定，随后步行去 Tromsø Kulturhus。",
     "rating": null,
     "searchTerms": [
       "萨米集市",
@@ -1542,7 +1619,8 @@
       "Tromsø",
       "Raketten",
       "火箭小亭"
-    ]
+    ],
+    "mapLabel": "萨米集市"
   },
   {
     "id": "p-reindeer-racing",
@@ -1561,7 +1639,7 @@
     "image": "https://images.citybreak.com/image.aspx?ImageId=3130654&crop=1&height=300",
     "imageLabel": "萨米周 · 驯鹿竞速（MSM）",
     "imageSource": "https://www.visittromso.no/sami-week-tromso-reindeer-racing-and-lasso-throwing",
-    "description": "2 月 7 日 13:00 在 Grønnegata 开赛。地图定位到附近的售票点 Tromsø Kulturhus（Erling Bangsunds plass 1, 9008 Tromsø）。建议 12:30 前到达，观众入口以现场指示为准。",
+    "description": "12:30 前到场，13:00 开赛。定位为售票点 Tromsø Kulturhus（Erling Bangsunds plass 1），观众入口看现场标识。",
     "rating": null,
     "imageReference": false,
     "placeId": "ChIJU0cmHlPExEURDsVqATrZGRA",
@@ -1571,7 +1649,8 @@
       "Tromsø Cultural Center",
       "Erling Bangsunds plass 1, 9008 Tromsø",
       "驯鹿竞赛"
-    ]
+    ],
+    "mapLabel": "驯鹿竞速"
   },
   {
     "id": "p-frama",
@@ -1592,7 +1671,8 @@
     "imageSource": "https://www.visitcopenhagen.com/copenhagen/planning/frama-gdk1106176",
     "description": "历史药房里的家具、灯具、香氛与生活设计店。",
     "rating": null,
-    "imageCredit": "Frama Studio / PR photo / VisitCopenhagen"
+    "imageCredit": "Frama Studio / PR photo / VisitCopenhagen",
+    "mapLabel": "FRAMA"
   },
   {
     "id": "p-frederik",
@@ -1611,9 +1691,10 @@
     "image": "../nordic-v2/assets/architecture/frederiks-church-960.webp",
     "imageLabel": "腓特列教堂 · 室内建筑参考",
     "imageSource": "https://www.marmorkirken.dk/",
-    "description": "阿美琳堡宫附近的穹顶教堂，主行程安排外观。",
+    "description": "阿美琳堡宫附近，看穹顶外观。",
     "rating": null,
-    "imageCredit": "Marmorkirken / Mads Grønbeck, Tom Misiak m.fl."
+    "imageCredit": "Marmorkirken / Mads Grønbeck, Tom Misiak m.fl.",
+    "mapLabel": "腓特列教堂"
   },
   {
     "id": "p-illums",
@@ -1632,9 +1713,10 @@
     "image": "../nordic/assets/day-16-0.jpg",
     "imageLabel": "Illums Bolighus 设计家居店",
     "imageSource": "https://www.illumsbolighus.dk",
-    "description": "丹麦设计家具、灯具与家居购物重点。",
+    "description": "丹麦家具、灯具与家居用品。",
     "rating": null,
-    "imageReference": true
+    "imageReference": true,
+    "mapLabel": "Illums 家居"
   },
   {
     "id": "p-diamond",
@@ -1655,7 +1737,8 @@
     "imageSource": "https://www.kb.dk/en/about-us/press/press-photos-black-diamond",
     "description": "临水黑色建筑与通透中庭，公共区域免费。",
     "rating": null,
-    "imageCredit": "Laura Stamer / Royal Danish Library"
+    "imageCredit": "Laura Stamer / Royal Danish Library",
+    "mapLabel": "黑钻图书馆"
   },
   {
     "id": "p-fjellheisen",
@@ -1672,7 +1755,8 @@
     "countryId": "norway",
     "countryName": "挪威",
     "rating": null,
-    "description": "2 月 7 日观赛后前往缆车下站。争取 15:00 前登顶拍蓝调，约 16:30 下山，视排队和天气调整。"
+    "description": "争取 15:00 前上山拍蓝调，约 16:30 下山。视天气和排队调整。",
+    "mapLabel": "缆车下站"
   },
   {
     "id": "p-pust",
@@ -1689,7 +1773,8 @@
     "countryId": "norway",
     "countryName": "挪威",
     "rating": null,
-    "description": "2月8日晚海港桑拿，建议18:00–19:30参考；提前预约，150 NOK起，费用暂未计入预算。"
+    "description": "18:00–19:30 备选，需预约。150 NOK 起，预算另计。",
+    "mapLabel": "Pust 桑拿"
   },
   {
     "id": "p-vestrahorn",
@@ -1709,8 +1794,9 @@
     "imageLabel": "冰岛南岸 · 冰川平原参考图",
     "imageSource": "https://cromwell-intl.com/travel/iceland/vik-hali/",
     "imageReference": true,
-    "description": "2月18日上午在山脚黑沙丘与海滩拍山峰、倒影和雪景，约1小时；不登山。门票另计，强风、结冰或封路时取消，之后直接西返KEF机场附近。",
-    "rating": null
+    "description": "山脚拍黑沙丘与倒影，约 1 小时。门票另计，强风、结冰或封路时跳过。",
+    "rating": null,
+    "mapLabel": "蝙蝠山"
   },
   {
     "id": "p-kabelvag",
@@ -1729,8 +1815,9 @@
     "image": "../nordic/assets/day-08-1.jpg",
     "imageLabel": "罗弗敦渔村 · 当日行程参考图",
     "imageReference": true,
-    "description": "2月12日09:00–10:00港口短逛，拍彩色木屋、码头和雪山；之后前往亨宁斯维尔。",
-    "rating": null
+    "description": "港口短停，拍彩色木屋、码头与雪山。",
+    "rating": null,
+    "mapLabel": "卡贝尔沃格港"
   },
   {
     "id": "p-haukland",
@@ -1747,8 +1834,9 @@
     "image": "../nordic/assets/day-08-1.jpg",
     "imageLabel": "罗弗敦渔村 · 当日行程参考图",
     "imageReference": true,
-    "description": "2月12日13:15–14:00海滩拍照；从E10绕行，支路积雪或强风时跳过，不安排Mannen登山。",
-    "rating": null
+    "description": "从 E10 绕行拍海滩。积雪或强风时跳过，不登 Mannen。",
+    "rating": null,
+    "mapLabel": "Haukland 海滩"
   },
   {
     "query": "Solsiden Brygge Rorbuer Moloveien 41 Ballstad Norway",
@@ -1769,8 +1857,9 @@
     "image": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/362144981.jpg?k=a81b83ed2e9887a52d5b4a33d03b4322e812b0e7e43e7f7840d33a7482f26183&o=",
     "imageLabel": "Solsiden一卧室公寓 · 海景客厅",
     "imageSource": "https://www.booking.com/hotel/no/solsiden-brygge.zh-cn.html",
-    "description": "2月11–13日默认连住两晚：35㎡一卧室公寓、2位成人，含早餐，设私人厨房与海景露台。住宿有公共桑拿、热水浴缸、餐厅及电车充电设施；洗衣机、烘干机未确认。",
-    "rating": null
+    "description": "2 月 11–13 日连住两晚，含早餐。有厨房、海景露台、公共桑拿、热水池和充电设施。",
+    "rating": null,
+    "mapLabel": "谢尔斯塔公寓"
   },
   {
     "id": "p-reystays",
@@ -1790,8 +1879,9 @@
     "image": "../nordic-v2/assets/stays/rey-stays-1.jpg",
     "imageLabel": "REY Stays - House",
     "imageSource": "https://www.booking.com/hotel/is/reystays-lodges.zh-cn.html",
-    "description": "2月17–18日入住一晚，游览冰河湖与钻石沙滩后前往；2月18日退房后先去Stokksnes再西返。",
-    "rating": null
+    "description": "冰河湖后住一晚，次日经 Stokksnes 西返。",
+    "rating": null,
+    "mapLabel": "REY Stays"
   },
   {
     "id": "p-thingvellir",
@@ -1810,8 +1900,9 @@
     "image": "../nordic-v2/assets/attractions/winter/thingvellir-960.webp",
     "imageLabel": "Þingvellir 辛格维利尔国家公园",
     "imageSource": "https://commons.wikimedia.org/wiki/File:%C3%9Eingvellir_Panoramic.jpg",
-    "description": "2月15日07:15从雷克雅未克公寓酒店出发，晨光时段短逛P1／Hakið观景区与裂谷步道；约09:15继续东行。天光或路况不佳时缩短／跳过，优先下午双瀑布。",
-    "rating": null
+    "description": "P1／Hakið 观景区与裂谷步道，09:15 前离开。天光或路况不佳时跳过，优先双瀑布。",
+    "rating": null,
+    "mapLabel": "辛格维利尔"
   },
   {
     "id": "p-geysir",
@@ -1830,8 +1921,9 @@
     "image": "../nordic-v2/assets/attractions/winter/geysir-960.webp",
     "imageLabel": "Geysir／Strokkur 间歇泉",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Strokkur_erupting.jpg",
-    "description": "2月15日从辛格维利尔东行，约10:15–10:45看Strokkur喷发，之后去黄金瀑布。",
-    "rating": null
+    "description": "10:15–10:45 看 Strokkur 喷发，随后去黄金瀑布。",
+    "rating": null,
+    "mapLabel": "间歇泉"
   },
   {
     "id": "p-gullfoss",
@@ -1850,8 +1942,9 @@
     "image": "../nordic-v2/assets/attractions/winter/gullfoss-960.webp",
     "imageLabel": "Gullfoss 黄金瀑布",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Gullfoss-Falls-Iceland.jpg",
-    "description": "2月15日约11:00–11:45游览，简餐后最迟12:15离开，经35／30号公路接1号公路去南岸双瀑布；下层步道以现场开放为准。",
-    "rating": null
+    "description": "11:00–11:45 观景，下层步道按现场开放。最晚 12:15 经 35、30 号公路转 1 号公路。",
+    "rating": null,
+    "mapLabel": "黄金瀑布"
   },
   {
     "id": "p-reykjavik-residence",
@@ -1870,9 +1963,10 @@
     "countryId": "iceland",
     "image": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634814.jpg?k=fde63df6267703dc8b52406002c8177b77483916e5dc31ddd93361dcd5ff0923&o=",
     "imageLabel": "Reykjavik Residence Hotel · Studio房型参考",
-    "description": "2月14日入住；接待处在Vatnsstígur 2步行街，房间分布在附近楼栋。晚间步行到ÆGIR 101 Bar并步行返回；2月15日07:15退房出发去黄金圈。",
+    "description": "前台在 Vatnsstígur 2 步行街，客房分布在附近楼栋。次日 07:15 出发。",
     "rating": null,
-    "imageSource": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html"
+    "imageSource": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html",
+    "mapLabel": "雷市公寓前台"
   },
   {
     "id": "p-jokulsarlon-hotel",
@@ -1892,8 +1986,9 @@
     "image": "../nordic-v2/assets/stays/booking-jokulsarlon-hotel-645361121-960.webp",
     "imageLabel": "冰川湖酒店 · 冰川景观双人间",
     "imageSource": "https://www.booking.com/hotel/is/jokulsarlon.zh-cn.html",
-    "description": "2月16–17日默认入住双人间，另订三人间；酒店设桑拿、热水池、餐厅、酒吧及健身房。",
-    "rating": null
+    "description": "2 月 16–17 日住冰川景观双人间。酒店有桑拿、热水池和餐厅。",
+    "rating": null,
+    "mapLabel": "冰川湖酒店"
   },
   {
     "id": "p-aegir-101",
@@ -1912,7 +2007,8 @@
     "image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmH1YLJNl69yFRhfzLYtNaadJYHbLdwW8vXaLQW4oh2_sXQ9o3evepWwLfme8zkpN9ZQ7oULxotZcMFj7OqGVatq910NEKZqPKeSlmVIvPhUlEgCEY_kFTnVHg-gO_wtKN00IhXCnhBPQ=w600-h450-p-k-no",
     "imageLabel": "ÆGIR 101 · 本地精酿",
     "imageSource": "https://aegirbrugghus.is/101",
-    "description": "2月14日19:30–21:30晚餐与精酿，结束后步行回雷克雅未克公寓酒店。至Vatnsstígur 2接待处约300米、4分钟。",
-    "rating": null
+    "description": "19:30–21:30 晚餐与精酿。从酒店前台步行约 300 米，约 4 分钟。",
+    "rating": null,
+    "mapLabel": "ÆGIR 101"
   }
 ]

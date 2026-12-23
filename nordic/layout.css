@@ -275,3 +275,45 @@ body.budget-calculation-open{overflow:hidden}
   .memo-provider{grid-column:2;grid-row:1/3}
   .memo-stop>span:first-of-type{grid-column:1}
 }
+
+/* Permanent, tap-friendly place labels. Leaflet translates the marker to its
+   geographic anchor; only the label's margin shifts to avoid nearby names. */
+.leaflet-container .geo-pin {
+  width:max-content;
+  min-height:28px;
+  box-sizing:border-box;
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  padding:5px 9px;
+  margin:0;
+  border:1px solid #c6e2df;
+  border-radius:16px;
+  box-shadow:0 1px 5px #00131855;
+  color:#fff;
+  background:#15343d;
+  font:500 12px/16px -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;
+}
+.geo-pin .route-stop-number{color:#c0e6e1;font-weight:650;font-variant-numeric:tabular-nums;font-size:11px}
+.geo-pin .route-stop-emoji{line-height:16px;font-size:14px}
+.geo-pin .pin-name{line-height:16px;letter-spacing:0}
+.leaflet-container .geo-group{background:#294955;gap:5px}
+.geo-group b{display:inline-grid;min-width:17px;height:17px;place-items:center;padding:0 3px;color:#0c3137;background:#c7e5df;border-radius:12px;font:650 11px/1 sans-serif}
+.geo-pin:hover,.geo-pin:focus-visible{background:#20515a;outline:2px solid #c9ece5;outline-offset:1px;z-index:2200!important}
+.pin-leaders,.pin-leader{position:absolute;top:0;left:0;pointer-events:none}
+.pin-leaders{z-index:150}
+.pin-leader{height:1px;background:#d3edebbf;transform-origin:left center}
+.pin-leader:before{content:"";position:absolute;top:-2px;left:-2px;width:5px;height:5px;border-radius:50%;background:#d3edeb;box-shadow:0 0 0 1px #12343dbb}
+@media(max-width:860px){
+  .map-section .map-canvas{height:375px}
+  #country-map{height:370px}
+  .leaflet-container .geo-pin{font-size:11px;padding:5px 7px;gap:3px}
+  .geo-pin .route-stop-emoji{font-size:13px}
+}
+
+.leaflet-container .geo-city{flex-direction:column;gap:0;align-items:flex-start;padding:4px 7px;border:1px solid #93bfb769;border-radius:6px;background:#142932f5}
+.geo-city .city-label-name{font-size:11px;line-height:15px;font-weight:600}
+.geo-city .city-label-days{font-size:9px;line-height:13px;color:#bcdbd4;font-variant-numeric:tabular-nums}
+@media(max-width:860px){#home-map{height:385px}}

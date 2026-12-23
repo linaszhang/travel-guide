@@ -11,11 +11,11 @@
       ],
       "kind": "咖啡／芬兰菜",
       "meal": "下午茶或早晚餐",
-      "summary": "大教堂对面的老咖啡馆，热汤和莓果派适合冬天歇脚。",
+      "summary": "大教堂对面的老咖啡馆，招牌是三文鱼汤和莓果派。",
       "description": [
-        "窗边能看广场与教堂，空间保留老城区咖啡馆的温暖尺度。可以把它作为落地后第一顿简餐，吃饱后继续看建筑。"
+        "窗边可看参议院广场和教堂。"
       ],
-      "route": "D1逛完参议院广场后直接进店，再沿街走向Esplanadi；不用为了喝咖啡另绕路。",
+      "route": "参议院广场 → 咖啡馆 → Esplanadi。",
       "address": "Aleksanterinkatu 26, 00170 Helsinki, Finland",
       "google": {
         "rating": 4.5,
@@ -46,18 +46,18 @@
           "炖驯鹿配土豆泥与越橘 · €20.40"
         ],
         "url": "https://www.cafeengel.fi/menu",
-        "note": "推荐菜与价格据店方菜单；照片来自本店Google Maps，摆盘以实际出品为准。",
+        "note": "价格据店方菜单，实拍图来自 Google Maps。",
         "dishes": [
           {
             "name": "奶油三文鱼汤",
             "price": "€16.70",
-            "description": "配黑麦面包，适合冷天暖身。",
+            "description": "配黑麦面包。",
             "photo": "../nordic-v2/assets/dining/engel-dish-1.webp"
           },
           {
             "name": "蓝莓马斯卡彭派",
             "price": "€8.80",
-            "description": "莓果与奶酪馅，适合配咖啡。",
+            "description": "莓果与奶酪馅。",
             "photo": "../nordic-v2/assets/dining/engel-dish-2.webp"
           },
           {
@@ -75,7 +75,7 @@
           {
             "name": "胡萝卜蛋糕",
             "price": "€8.80",
-            "description": "适合下午茶的小份甜点。",
+            "description": "小份甜点。",
             "photo": "../nordic-v2/assets/dining/engel-dish-5.webp"
           },
           {
@@ -216,7 +216,7 @@
         "max": 20,
         "currency": "EUR",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Caf%C3%A9+Engel/@60.1689493,24.9518319,17z/data=!3m1!4b1!4m6!3m5!1s0x46920bcf058bd7df:0x5eb3be175c83c69c!8m2!3d60.1689493!4d24.9518319!16s%2Fg%2F1232nckkq",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -234,12 +234,11 @@
       ],
       "kind": "芬兰菜／咖啡",
       "meal": "晚餐或下午茶",
-      "summary": "Esplanadi公园里的玻璃亭餐厅，建筑和芬兰味道一起体验。",
+      "summary": "Esplanadi 公园的玻璃亭餐厅，1867 年开业。",
       "description": [
-        "1867年开业，曾是芬兰艺术家与城市居民的聚会地。玻璃窗、木结构和墙上的艺术作品是吸引人的部分，冬天坐在室内看公园也很合适。",
-        "小红书上常被提到的是咖啡区的三文鱼汤；咖啡区和正餐区点单不同，到店先确认菜单，续汤规则以现场为准。"
+        "木构大厅里陈列着艺术作品。咖啡区有三文鱼汤，续汤规则问店员。正餐区另有菜单，宜提前订位。"
       ],
-      "route": "D1在Esplanadi与设计商店散步后用餐；餐厅、咖啡区分开服务，想吃正餐提前订餐厅席位。",
+      "route": "逛完公园和设计店后用餐。",
       "address": "Eteläesplanadi 1, 00130 Helsinki, Finland",
       "google": {
         "rating": 4.4,
@@ -263,7 +262,7 @@
           "胡椒牛排配土豆"
         ],
         "url": "https://www.raflaamo.fi/en/restaurant/helsinki/kappeli/menu/8365/kappeli-a-la-carte",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.raflaamo.fi/fi/ravintola/helsinki/kappeli",
       "sources": [
@@ -314,7 +313,7 @@
       "xiaohongshu": {
         "recommended": true,
         "checkedAt": "2026-11-12T06:07:18.447655+00:00",
-        "note": "来自用户提供的小红书 AI 点点“赫尔辛基餐厅”截图：第1名，截图显示67%人推荐。该顺序是本次点点回答的推荐顺序，不代表平台固定榜单；分店按本次市中心路线选择。",
+        "note": "点点截图 · 第 1 名，67% 推荐。",
         "evidence": [
           {
             "url": "https://www.xiaohongshu.com/explore/6946719b000000000d00ef6d",
@@ -343,7 +342,7 @@
         "max": 16.9,
         "currency": "EUR",
         "basis": "官网咖啡区汤品参考",
-        "note": "按咖啡区一人一份当日汤€16.90参考，不含另点咖啡、甜点与酒水；正餐区另价。",
+        "note": "咖啡区当日汤 €16.90，不含饮品和甜点。正餐区另价。",
         "sourceUrl": "https://www.raflaamo.fi/en/restaurant/helsinki/kappeli/menu/9627/cafes-soup",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -361,11 +360,11 @@
       ],
       "kind": "鸡尾酒吧",
       "meal": "晚餐后小酌",
-      "summary": "设计街区里的小酒吧，适合喜欢经典调酒和暗调室内的人。",
+      "summary": "设计街区的暗调小酒吧，主打经典鸡尾酒。",
       "description": [
-        "2012年开业，室内带有布鲁克林酒吧的气质。菜单按季节变化，也可告诉调酒师喜欢的基酒与酸甜程度；这里更适合喝一杯聊天，正餐先在别处解决。"
+        "2012 年开业。酒单随季节更新，可按基酒和酸甜度调酒。"
       ],
-      "route": "D1晚餐后从Esplanadi步行到Erottajankatu；次日有早班机，作为有精力再去的选择。",
+      "route": "晚餐后从 Esplanadi 步行至 Erottajankatu，次日早班机。",
       "address": "Erottajankatu 5, 00130 Helsinki, Finland",
       "google": {
         "rating": 4.5,
@@ -389,7 +388,7 @@
           "季节创意鸡尾酒"
         ],
         "url": "http://www.sonofapunch.com/restaurants/liberty-or-death",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.sonofapunch.com/restaurants/liberty-or-death",
       "sources": [
@@ -447,7 +446,7 @@
         "max": 20,
         "currency": "EUR",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Liberty+or+Death/@60.1647106,24.9443036,17z/data=!3m1!4b1!4m6!3m5!1s0x46920bc90d5ab175:0x9b37ee6491e5aa3!8m2!3d60.1647106!4d24.9443036!16s%2Fg%2F11b6zxj33p",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -462,12 +461,11 @@
       ],
       "kind": "越南菜",
       "meal": "晚餐备选",
-      "summary": "热汤越南粉与春卷，想吃亚洲口味时的市中心选择。",
+      "summary": "越南牛肉河粉配香草和慢熬汤底。",
       "description": [
-        "招牌是牛肉河粉，官网介绍汤底长时间熬煮，搭配香草与米粉；也有鸡肉和豆腐版本、春卷以及炒米粉。比起慢慢吃套餐，更适合落地后吃一碗热汤再回住宿休息。",
-        "点点截图未指定分店。这里选 Mikonkatu 8 分店，靠近中央车站与市中心步行区；Eerikinkatu 1 也有同品牌分店，导航时请核对地址。"
+        "另有鸡肉粉、豆腐粉、春卷和炒米粉。中央车站附近选 Mikonkatu 8 店，另一家在 Eerikinkatu 1。"
       ],
-      "route": "D1从Oodi或中央车站一带步行前往，或作为建筑散步结束后的晚餐备选；不需要另排一顿。",
+      "route": "从 Oodi 或中央车站步行前往。",
       "address": "Mikonkatu 8, 00100 Helsinki, Finland",
       "google": {
         "rating": 4.6,
@@ -490,7 +488,7 @@
           "炒米粉与米饭类"
         ],
         "url": "https://phoviethelsinki.fi/",
-        "note": "当前菜单参考；菜品、价格与时段以到店当日为准。"
+        "note": ""
       },
       "website": "https://phoviethelsinki.fi/",
       "sources": [
@@ -547,7 +545,7 @@
         "rank": 2,
         "checkedAt": "2026-11-12T06:07:18.447655+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“赫尔辛基餐厅”截图：第2名，截图显示14%人推荐。该顺序是本次点点回答的推荐顺序，不代表平台固定榜单；分店按本次市中心路线选择。",
+        "note": "点点截图 · 第 2 名，14% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -560,7 +558,7 @@
         "max": 20,
         "currency": "EUR",
         "basis": "Google Maps人均消费区间",
-        "note": "Google Maps访客报送区间；官网河粉€15.50。",
+        "note": "访客消费区间。官网河粉 €15.50。",
         "sourceUrl": "https://www.google.com/maps/place/Pho+Viet/@60.1695327,24.9452009,17z/data=!3m1!4b1!4m6!3m5!1s0x46920b003c8d43df:0x35ddb024e0cba191!8m2!3d60.1695327!4d24.9452009!16s%2Fg%2F11vqxjzkmr",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -575,19 +573,18 @@
       ],
       "kind": "芬兰菜／鱼汤",
       "meal": "提前吃晚餐",
-      "summary": "Stockmann地下超市里的小餐馆，鱼汤和当日热菜适合购物时顺路吃。",
+      "summary": "Stockmann 百货地下的鱼汤小馆。",
       "description": [
-        "位于 Stockmann 百货 –2A 层 Food Market Herkku 内、鱼柜台旁。官方资料介绍这里的鱼汤与鱼肉、肉类和时蔬日菜，菜单随季节变化；可以把逛百货与一顿热餐放在一起。",
-        "截图中的“Bistro in Food Market H…”按现有名称与位置对应这里。Google Maps 当前可核对的是 Food Market Herkku 整体商户评分，包含超市体验，并非 Bistro 单独评分。"
+        "在 –2A 层鱼柜旁，当日菜单有鱼、肉和时蔬。周六供餐早于超市结束。"
       ],
-      "route": "D1从中央车站或Oodi回到Stockmann一带时用餐，再去Esplanadi；周六参考供餐至18:00，适合提前吃晚餐。",
+      "route": "中央车站或 Oodi → Stockmann → Esplanadi。",
       "address": "Aleksanterinkatu 52, Stockmann –2A, 00100 Helsinki, Finland",
       "google": {
         "rating": 4.3,
         "reviewCount": 1645,
         "url": "https://www.google.com/maps/place/Food+Market+Herkku/@60.1684735,24.9399537,17z/data=!3m1!4b1!4m6!3m5!1s0x46920bcc3ddae45d:0xb0fd312211edd02d!8m2!3d60.1684735!4d24.9425286!16s%2Fg%2F1th0x02w",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00",
-        "note": "Food Market Herkku 整体商户评分，非 Bistro 独立评分"
+        "note": "Food Market Herkku 整体评分"
       },
       "hours": {
         "lines": [
@@ -605,7 +602,7 @@
           "午间汤＋主菜套餐 · 参考 €21.90"
         ],
         "url": "https://info.stockmann.com/info/tavaratalot/helsingin-keskusta/ravintolat-ja-kahvilat/",
-        "note": "当前菜单参考；菜品、价格与时段以到店当日为准。"
+        "note": ""
       },
       "website": "https://info.stockmann.com/info/tavaratalot/helsingin-keskusta/ravintolat-ja-kahvilat/",
       "sources": [
@@ -662,7 +659,7 @@
         "rank": 3,
         "checkedAt": "2026-11-12T06:07:18.447655+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“赫尔辛基餐厅”截图：第3名，截图显示7%人推荐。该顺序是本次点点回答的推荐顺序，不代表平台固定榜单；分店按本次市中心路线选择。",
+        "note": "点点截图 · 第 3 名，7% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -675,7 +672,7 @@
         "max": 21.9,
         "currency": "EUR",
         "basis": "午餐菜单参考",
-        "note": "第三方午餐目录：汤€11.95起、汤＋主菜€21.90；不含另点酒水，非2027年锁定价格。",
+        "note": "第三方参考价，汤 €11.95 起，汤配主菜 €21.90，酒水另计。",
         "sourceUrl": "https://www.luncher.fi/helsinki/stockmann-herkku-bistro/lunch/",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -690,12 +687,11 @@
       ],
       "kind": "日式自助／铁板烧",
       "meal": "午晚餐备选",
-      "summary": "寿司、热菜和现做铁板烧自助，适合想多吃几种亚洲口味时选择。",
+      "summary": "现做铁板烧、寿司和热菜自助。",
       "description": [
-        "位于Forum购物中心三楼。先选肉类、海鲜、面条或蔬菜交由厨师铁板烹调，再搭配寿司、沙拉、热菜和甜点；属于自助餐，不是寿司吧的单点套餐。",
-        "点点截图只写品牌名，未标分店。这里选市中心Forum店，官网表示不接受订位；周末用周末自助价，和工作日午间价格不同。"
+        "Forum 三楼。自选肉、海鲜、面或蔬菜交给厨师烹调。周末另价，不接受订位。"
       ],
-      "route": "D1靠近中央车站与Stockmann，建筑散步后回市中心吃晚餐即可；无须绕去Itis或Espoo分店。",
+      "route": "靠近中央车站和 Stockmann。",
       "address": "Mannerheimintie 20, Forum 3rd floor, 00100 Helsinki, Finland",
       "google": {
         "rating": 4.4,
@@ -719,7 +715,7 @@
           "周末自助 · €21.90（D1周六适用）"
         ],
         "url": "https://www.itsuyaki.fi/ravintolat/forum",
-        "note": "当前菜单参考；菜品、价格与时段以到店当日为准。"
+        "note": ""
       },
       "website": "https://www.itsuyaki.fi/ravintolat/forum",
       "sources": [
@@ -776,7 +772,7 @@
         "rank": 4,
         "checkedAt": "2026-11-12T06:07:18.447655+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“赫尔辛基餐厅”截图：第4名，截图显示6%人推荐。该顺序是本次点点回答的推荐顺序，不代表平台固定榜单；分店按本次市中心路线选择。",
+        "note": "点点截图 · 第 4 名，6% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -789,7 +785,7 @@
         "max": 21.9,
         "currency": "EUR",
         "basis": "官网周末自助价",
-        "note": "D1周六适用周末自助€21.90；工作日午间€15.50、晚间€18.90，酒精饮料另计。",
+        "note": "周末自助 €21.90，工作日午间 €15.50、晚间 €18.90，酒精饮料另计。",
         "sourceUrl": "https://www.itsuyaki.fi/ravintolat/forum",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -804,12 +800,11 @@
       ],
       "kind": "咖啡／甜点",
       "meal": "下午茶",
-      "summary": "1891年开业的Fazer老店，巧克力、糕点和咖啡适合建筑散步间歇。",
+      "summary": "1891 年开业的巧克力和糕点老店。",
       "description": [
-        "Kluuvikatu 3是Karl Fazer在1891年开设糕点店的历史地址，今天仍是品牌的市中心咖啡馆与甜点商店。看完广场建筑后，可以挑一块蛋糕配咖啡，也可买巧克力作伴手礼。",
-        "官网列有早餐、平日午餐及周末早午餐；午间汤自助限工作日，不能直接套用到D1周六。咖啡馆与店铺部分的营业时间也有差别。"
+        "周末有早午餐，午间汤自助仅限工作日。咖啡馆与商店分时营业。"
       ],
-      "route": "D1从参议院广场往Esplanadi走时在Kluuvikatu短停，安排咖啡与糕点，不必额外挤一顿正餐。",
+      "route": "参议院广场 → Kluuvikatu → Esplanadi。",
       "address": "Kluuvikatu 3, 00100 Helsinki, Finland",
       "google": {
         "rating": 4.4,
@@ -833,7 +828,7 @@
           "工作日11:00–15:00汤自助 · €15.90（周六不适用）"
         ],
         "url": "https://www.fazer.fi/fazer-cafe/kahvilat/karl-fazer-cafe/",
-        "note": "当前菜单参考；菜品、价格与时段以到店当日为准。"
+        "note": ""
       },
       "website": "https://www.fazer.fi/fazer-cafe/kahvilat/karl-fazer-cafe/",
       "sources": [
@@ -890,7 +885,7 @@
         "rank": 5,
         "checkedAt": "2026-11-12T06:07:18.447655+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“赫尔辛基餐厅”截图：第5名，截图显示6%人推荐。该顺序是本次点点回答的推荐顺序，不代表平台固定榜单；分店按本次市中心路线选择。",
+        "note": "点点截图 · 第 5 名，6% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -903,7 +898,7 @@
         "max": 15,
         "currency": "EUR",
         "basis": "Google Maps人均消费区间",
-        "note": "Google Maps咖啡甜点消费区间；早午餐另价。",
+        "note": "咖啡和甜点消费区间，早午餐另价。",
         "sourceUrl": "https://www.google.com/maps/place/Fazer+Caf%C3%A9+Kluuvikatu/@60.1686468,24.9450987,17z/data=!3m1!4b1!4m6!3m5!1s0x46920bce92f7f08b:0xc84e0004f019a04d!8m2!3d60.1686468!4d24.9476736!16s%2Fg%2F1tkksjjm",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -919,16 +914,15 @@
       "viewTags": [
         "海边红屋"
       ],
-      "summary": "海边小红屋、肉桂卷与户外火炉，适合冬日散步时暖手。",
+      "summary": "海边红木屋，有肉桂卷和户外烤肠。",
       "description": [
-        "小红木屋坐在海岸边，门口的水面、码头和远处岸线比豪华室内更有记忆点。官网确认全年营业，有新鲜肉桂卷，也出售可在户外火炉烤制的香肠；大风时不生火。",
-        "D1只有一个下午，建议在市中心建筑与海边咖啡之间做取舍。若已去西贝柳斯公园就顺访，不要为了喝咖啡挤掉全部市中心建筑；室内小，二月不保证有室内座位。"
+        "全年营业，室内座位少。去西贝柳斯公园时可顺访。"
       ],
       "visitOnly": false,
       "visitNote": "",
       "stage": "赫尔辛基 · D1",
       "meal": "景观咖啡／用餐备选",
-      "route": "D1只有一个下午，建议在市中心建筑与海边咖啡之间做取舍。若已去西贝柳斯公园就顺访，不要为了喝咖啡挤掉全部市中心建筑；室内小，二月不保证有室内座位。",
+      "route": "西贝柳斯公园附近，和市中心建筑路线择一。",
       "address": "Merikannontie 8, 00260 Helsinki, Finland",
       "google": {
         "rating": 4.6,
@@ -953,7 +947,7 @@
           "户外烤香肠（视火炉开放）"
         ],
         "url": "https://www.caferegatta.fi/",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.caferegatta.fi/",
       "photos": [
@@ -1011,7 +1005,7 @@
         "max": 10,
         "currency": "EUR",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送区间；景观咖啡与正式正餐消费不同，酒水另按点单。",
+        "note": "咖啡与正餐价格不同，酒水另计。",
         "sourceUrl": "https://www.google.com/maps/place/Cafe+Regatta/@60.1801568,24.9117599,17z/data=!3m1!4b1!4m6!3m5!1s0x46920a24add90a3d:0x43493f61d60df4c4!8m2!3d60.1801568!4d24.9117599!16s%2Fg%2F11b6_8jjfy",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -1028,28 +1022,27 @@
         "海景",
         "木构建筑"
       ],
-      "summary": "看海边木构建筑即可；想停留再选临海餐厅，不必安排桑拿。",
+      "summary": "木片外墙和临海平台是看点。",
       "description": [
-        "木片包裹的建筑与临海平台本身就是看点。餐厅与收费桑拿是不同服务，默认以公共步道旁外观短停为主；进入餐厅用餐、占用座位或桑拿按店方规则办理。",
-        "若想坐下看海，官网菜单的Jasper鱼汤与Löyly汉堡是固定经典。D1作为南部海岸备选，会增加市中心外的移动；选这里就减少其他远端咖啡点。"
+        "餐厅有 Jasper 鱼汤和 Löyly 汉堡。"
       ],
       "visitOnly": true,
-      "visitNote": "以海边公共步道上的建筑外观为主；餐厅座位需要消费，桑拿需另付费预约。",
+      "visitNote": "从公共步道看外观。入座需消费，桑拿另行预约付费。",
       "stage": "赫尔辛基 · D1",
-      "meal": "外观短停／自选消费",
-      "route": "若想坐下看海，官网菜单的Jasper鱼汤与Löyly汉堡是固定经典。D1作为南部海岸备选，会增加市中心外的移动；选这里就减少其他远端咖啡点。",
+      "meal": "外观短停",
+      "route": "南部海岸备选，离市中心较远。",
       "address": "Hernesaarenranta 4, 00150 Helsinki, Finland",
       "google": {
         "rating": 4.4,
         "reviewCount": 8101,
         "url": "https://www.google.com/maps/place/L%C3%B6yly+Helsinki/@60.1520656,24.9302737,17z/data=!4m7!3m6!1s0x46920bb1e7ac65ed:0xfa81abed565b9424!8m2!3d60.1520656!4d24.9302737!10e2!16s%2Fg%2F11bzxyk_vm",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00",
-        "note": "Löyly整体商户评分，包含桑拿体验，非餐厅独立评分"
+        "note": "含桑拿的整体评分"
       },
       "hours": {
         "lines": [
           "周一至周四11:00–23:00；周五、周六10:00–次日00:00；周日10:00–22:00",
-          "餐厅与桑拿时段不同，餐厅营业不代表桑拿可直接进入"
+          "餐厅与桑拿时段不同。"
         ],
         "note": "当地时间；常规时段出发前复核。",
         "sourceUrl": "https://www.google.com/maps/place/L%C3%B6yly+Helsinki/@60.1520656,24.9302737,17z/data=!4m7!3m6!1s0x46920bb1e7ac65ed:0xfa81abed565b9424!8m2!3d60.1520656!4d24.9302737!10e2!16s%2Fg%2F11bzxyk_vm",
@@ -1063,7 +1056,7 @@
           "蘑菇烩饭 · €24"
         ],
         "url": "https://www.loylyhelsinki.fi/menut/a-la-carte",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.loylyhelsinki.fi/menut/a-la-carte",
       "photos": [
@@ -1121,7 +1114,7 @@
         "max": 42,
         "currency": "EUR",
         "basis": "官网菜单主菜参考",
-        "note": "按一人一份主菜参考，不含酒水及桑拿；只看公共步道外观不计餐饮消费。",
+        "note": "按一份主菜估算，不含酒水和桑拿。",
         "sourceUrl": "https://www.loylyhelsinki.fi/menut/a-la-carte",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -1137,13 +1130,11 @@
       ],
       "kind": "咖啡／音乐酒吧",
       "meal": "咖啡／周日爵士夜",
-      "summary": "有氛围的咖啡厅，周日晚上可听免费的 Sunday Jam 即兴爵士。",
+      "summary": "周日有机会听免费的 Sunday Jam 即兴爵士。",
       "description": [
-        "店在Skippergata，离主街与老港口不远。白天供应酸面包吐司、咖啡和植物性轻食，适合散步途中歇脚。",
-        "小红书到店分享：周日晚上有免费的 Sunday Jam 爵士即兴表演，当地音乐家会来演奏，也能听到不同语言的歌声。观众也可以报名上台唱歌或弹奏，适合喜欢现场音乐和热闹交流氛围的人。",
-        "分享者向店员了解的时间是约20:00–21:00开始，持续到午夜。具体开场时间、参与方式与当周是否举办，请以店方当周公告为准；这是一则到店体验分享，并非2027年2月的已确认演出场次。"
+        "店在老港口附近的 Skippergata，供应酸面包吐司和植物性轻食。往期演出约 20:00–21:00 开始，持续至午夜，观众可报名上台。2 月 7 日场次待确认，返程司机不饮酒。"
       ],
-      "route": "D2（2月7日，周日）观赛前有空可以来喝咖啡。若当周举办 Sunday Jam，可在晚餐后约 20:00 回来听一会儿。当天还要自驾回 EIRA，司机选无酒精饮品。D3 可以在 12:40 集合前来吃简餐，周一 16:00 关门。",
+      "route": "D2 观赛前或晚餐后，D3 12:40 集合前。",
       "address": "Skippergata 1C, 9008 Tromsø, Norway",
       "google": {
         "rating": 4.5,
@@ -1168,7 +1159,7 @@
           "咖啡与热巧克力"
         ],
         "url": "https://www.finttromso.no/menus?menu=middagsmeny",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://finttromso.no/",
       "sources": [
@@ -1242,7 +1233,7 @@
         "max": 300,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/FINT+kaf%C3%A9+%26+bar/@69.6521789,18.9606857,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c5f1073de16b:0xe0221753ccc40830!8m2!3d69.6521789!4d18.9606857!16s%2Fg%2F11p11dwm6j",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -1259,11 +1250,11 @@
       ],
       "kind": "北挪威海鲜",
       "meal": "晚餐",
-      "summary": "老港口的海鲜餐厅，用风干鱼与北挪威饮食接上城市历史。",
+      "summary": "老港口的海鲜餐厅，主打北挪威风干鱼。",
       "description": [
-        "港口建筑里的餐厅与展示空间相连，主打北挪威鱼类料理。适合对当地渔业文化有兴趣、又想吃一顿热正餐的晚上；参观与用餐分别确认，不把餐费当作展览门票。"
+        "毗邻渔业展厅，展览与餐饮分开。周日宜早吃，周一晚到先确认厨房末单。"
       ],
-      "route": "D3驯鹿活动返回后或桑拿后用晚餐较顺路，需确认厨房最后点单；D2周日18:00结束，须早吃。",
+      "route": "D3 驯鹿活动或桑拿后顺路。",
       "address": "Søndre Tollbodgate 3, 9008 Tromsø, Norway",
       "google": {
         "rating": 4.2,
@@ -1286,7 +1277,7 @@
           "风干鳕鱼料理"
         ],
         "url": "http://www.fullsteam.no/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.fullsteam.no/",
       "sources": [
@@ -1344,7 +1335,7 @@
         "max": 800,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Full+Steam+Troms%C3%B8+AS/@69.6519833,18.9620552,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c5cb2070a8b7:0x2b65d1d03358e035!8m2!3d69.6519833!4d18.9620552!16s%2Fg%2F11fkdtp9wg",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -1361,11 +1352,11 @@
       ],
       "kind": "啤酒吧",
       "meal": "晚餐后",
-      "summary": "Mack啤酒馆，适合比较不同挪威啤酒风格。",
+      "summary": "木质老酒馆，供应多款 Mack 生啤。",
       "description": [
-        "木质老酒馆和密集酒头是这里的重点，选择比一般餐厅丰富。它适合作为酒吧停留，正餐另安排；不必为了一次打卡压缩白天的户外时间。"
+        "正餐另选。D8 入住后可步行来，D2、D3 还要开回 EIRA，司机不饮酒。"
       ],
-      "route": "D8住特罗姆瑟市区，停车入住后步行来最合适；D2、D3还要开车回EIRA，司机选无酒精饮品。",
+      "route": "D8 从市区住处步行往返。",
       "address": "Storgata 4, 9008 Tromsø, Norway",
       "google": {
         "rating": 4.6,
@@ -1388,7 +1379,7 @@
           "不同风格啤酒品饮"
         ],
         "url": "http://www.mack.no/olhallen/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.mack.no/olhallen/",
       "sources": [
@@ -1446,7 +1437,7 @@
         "max": 300,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/%C3%98lhallen/@69.6458507,18.9503876,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c5adb36e7311:0x3ee96febd3cace6d!8m2!3d69.6458507!4d18.9503876!16s%2Fg%2F1tfz_n7h",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -1461,11 +1452,11 @@
       ],
       "kind": "北挪威料理",
       "meal": "需预约的晚餐",
-      "summary": "老建筑里的季节性小馆，想吃驯鹿或本地鱼可以考虑。",
+      "summary": "老面包房改成的小馆，主打驯鹿肉与本地鱼。",
       "description": [
-        "餐厅所在建筑曾是面包房与影院，菜式把北挪威食材放进欧洲小馆的结构里。想吃的菜可能随渔获与季节变化；精简点两道主菜，也能比较海鲜与驯鹿的不同风味。"
+        "这里也曾是影院。菜单随季节和渔获更换，D8 回城早可提前订位。"
       ],
-      "route": "仅建议D8早些回城后预约；周日、周一餐厅休息，D2、D3不安排。D8晚到就改方便的简餐。",
+      "route": "周日、周一休息，D8 晚到可改简餐。",
       "address": "Cora Sandels gate 4, 9008 Tromsø, Norway",
       "google": {
         "rating": 4.6,
@@ -1490,7 +1481,7 @@
           "贻贝"
         ],
         "url": "http://www.bardus.no/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.bardus.no/",
       "sources": [
@@ -1548,7 +1539,7 @@
         "max": 800,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Bardus+Bistro/@69.6505327,18.9556603,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c452d8436687:0x53751f72f0c12ce4!8m2!3d69.6505327!4d18.9556603!16s%2Fg%2F11b66l5p1h",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -1563,16 +1554,15 @@
       ],
       "kind": "地标／快餐",
       "viewTags": [],
-      "summary": "世界最北麦当劳，顺路拍照留念即可，不必预留一顿正餐。",
+      "summary": "Storgata 主街地标，2024 年 3 月开业。",
       "description": [
-        "麦当劳挪威官方确认，Storgata这家店于2024年3月开业时成为世界最北麦当劳。体验重点是地点与品牌地标感，汉堡口味不作为专程前往的理由。",
-        "逛主街或去老港口时顺路短停，D8 回城时间更宽松。若排队长，门头拍照后继续散步，纪念品是否供应以现场为准。"
+        "去老港口时顺路。纪念品供应不定。"
       ],
       "visitOnly": true,
-      "visitNote": "门头与地标标识打卡为主，建议10–20分钟；不强制安排用餐。",
+      "visitNote": "拍门头和地标标识，约 10–20 分钟。",
       "stage": "特罗姆瑟 · D2–D4／D8",
-      "meal": "外观短停／自选消费",
-      "route": "逛主街或去老港口时顺路短停，D8 回城时间更宽松。若排队长，门头拍照后继续散步，纪念品是否供应以现场为准。",
+      "meal": "外观短停",
+      "route": "逛 Storgata 或去老港口时短停。",
       "address": "Storgata 70, 9008 Tromsø, Norway",
       "google": {
         "rating": 3.8,
@@ -1597,7 +1587,7 @@
           "咖啡／薯条"
         ],
         "url": "https://www.mcdonalds.com/no/nb-no/om-oss/presserom/artikler/I-dag-apner-verdens-nordligste-McDs-restaurant-i-Troms.html",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.mcdonalds.com/no/nb-no/om-oss/presserom/artikler/I-dag-apner-verdens-nordligste-McDs-restaurant-i-Troms.html",
       "photos": [
@@ -1655,7 +1645,7 @@
         "max": 200,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "如选择消费，参考Google Maps访客报送区间；外观参观不计餐饮消费。",
+        "note": "访客消费区间。",
         "sourceUrl": "https://www.google.com/maps/place/McDonald%E2%80%99s+Troms%C3%B8/@69.6498496,18.9557747,17z/data=!4m6!3m5!1s0x45c4c500540a0255:0x84a32a9db2b3507d!8m2!3d69.6498496!4d18.9557747!16s%2Fg%2F11y3dqp9_d",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -1670,22 +1660,22 @@
       ],
       "kind": "地标／热狗",
       "viewTags": [],
-      "summary": "主街旁的小火箭亭，建筑与街头热狗文化比正式用餐更重要。",
+      "summary": "建于 1911 年的热狗亭，自称“宇宙最小酒吧”。",
       "description": [
-        "这座小亭子有1911年的历史，店方以“宇宙最小酒吧”自称。适合把它当城市散步的小地标，观察亭子外形和街头气氛，有兴趣再买热狗。",
-        "当前地图有同名双条目；这里采用Storgata 94B、评论较多的店铺条目，避免导航到不同条目。"
+        "地图有两个同名条目，认准 Storgata 94B。"
       ],
       "visitOnly": true,
-      "visitNote": "在公共街道欣赏小亭外观；热狗和饮品自愿购买，不安排正式正餐。",
+      "visitNote": "从街边拍小亭外观。",
       "stage": "特罗姆瑟 · D2–D4／D8",
-      "meal": "外观短停／自选消费",
-      "route": "当前地图有同名双条目；这里采用Storgata 94B、评论较多的店铺条目，避免导航到不同条目。",
+      "meal": "外观短停",
+      "route": "Storgata 94B，主街旁。",
       "address": "Storgata 94B, 9008 Tromsø, Norway",
       "google": {
         "rating": 4.6,
         "reviewCount": 1709,
         "url": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
-        "checkedAt": "2026-11-12T06:46:39.879767+00:00"
+        "checkedAt": "2026-11-12T06:46:39.879767+00:00",
+        "note": "价格下限 1 为地图分档边界"
       },
       "hours": {
         "lines": [
@@ -1702,7 +1692,7 @@
           "热巧克力"
         ],
         "url": "https://www.visittromso.no/media/564",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.visittromso.no/media/564",
       "photos": [
@@ -1760,7 +1750,7 @@
         "max": 100,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "如选择消费，参考Google Maps访客报送区间；外观参观不计餐饮消费。 地图按价格档位统计，下限1不是商品售价。",
+        "note": "访客消费区间。",
         "sourceUrl": "https://www.google.com/maps/place/Raketten+Bar+%26+P%C3%B8lse/@69.6514011,18.9576555,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c4531c14bc57:0x178af8af99249f3c!8m2!3d69.6514011!4d18.9576555!16s%2Fg%2F11gbk2rb3c",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -1777,16 +1767,15 @@
         "城市全景",
         "峡湾雪山"
       ],
-      "summary": "缆车上站的窗边咖啡，俯瞰城市、海峡与雪山。",
+      "summary": "缆车上站的窗边座位能看城市、海峡和雪山。",
       "description": [
-        "这里的推荐重点是景色。窗边可以看城市和海峡，喝杯热巧克力、吃华夫饼，就能把上山等日落的空档用得舒服一些；餐饮评价与景色价值分开看。",
-        "你们D2已安排Fjellheisen，不额外绕路。咖啡消费不包含上下山缆车票；天气、缆车运行和窗边座位都会影响体验。"
+        "等日落时可点热巧克力和华夫饼。缆车票另购。"
       ],
       "visitOnly": false,
       "visitNote": "",
       "stage": "特罗姆瑟 · D2–D4／D8",
       "meal": "景观咖啡／用餐备选",
-      "route": "你们D2已安排Fjellheisen，不额外绕路。咖啡消费不包含上下山缆车票；天气、缆车运行和窗边座位都会影响体验。",
+      "route": "D2 搭 Fjellheisen 缆车上山。",
       "address": "Sollivegen 12, 9020 Tromsdalen, Norway",
       "google": {
         "rating": 3.8,
@@ -1812,7 +1801,7 @@
           "当日热餐"
         ],
         "url": "https://www.visittromso.no/fjellstua",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.visittromso.no/fjellstua",
       "photos": [
@@ -1870,7 +1859,7 @@
         "max": 200,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送区间；景观咖啡与正式正餐消费不同，酒水另按点单。",
+        "note": "咖啡与正餐价格不同，酒水另计。",
         "sourceUrl": "https://www.google.com/maps/place/Fjellstua+Caf%C3%A9+Og+Restaurant/@69.6358037,18.9962447,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c503e5cd42a9:0x6a382ba6e8a46a02!8m2!3d69.6358037!4d18.9962447!16s%2Fg%2F11hdpp6jbb",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -1887,16 +1876,15 @@
       "viewTags": [
         "海峡山景"
       ],
-      "summary": "靠近极地博物馆的烘焙店，窗边看海峡与山，适合白天停留。",
+      "summary": "海峡景观烘焙店，供应现烤面包、糕点和三明治。",
       "description": [
-        "店内现场烘焙面包、糕点和三明治；旅游局特别介绍其海与山的视野。相较晚间酒吧，更适合白天咖啡与面包的小停留。",
-        "可和极地博物馆、Skansen一带散步结合。D2周日目前15:00关门，和下午缆车不容易同时安排；D8回城若已傍晚也会错过，不能把它当夜间备选。"
+        "靠近极地博物馆和 Skansen。周日 15:00 关门，宜在坐缆车前去。"
       ],
       "visitOnly": false,
       "visitNote": "",
       "stage": "特罗姆瑟 · D2–D4／D8",
       "meal": "景观咖啡／用餐备选",
-      "route": "可和极地博物馆、Skansen一带散步结合。D2周日目前15:00关门，和下午缆车不容易同时安排；D8回城若已傍晚也会错过，不能把它当夜间备选。",
+      "route": "极地博物馆、Skansen 一带，限白天。",
       "address": "Gjøastredet 1, 9008 Tromsø, Norway",
       "google": {
         "rating": 4.7,
@@ -1921,7 +1909,7 @@
           "咖啡"
         ],
         "url": "https://www.visittromso.no/no/vervet-bakeri",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.visittromso.no/no/vervet-bakeri",
       "photos": [
@@ -1979,7 +1967,7 @@
         "max": 200,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送区间；景观咖啡与正式正餐消费不同，酒水另按点单。",
+        "note": "咖啡与正餐价格不同，酒水另计。",
         "sourceUrl": "https://www.google.com/maps/place/Vervet+Bakeri/@69.6531832,18.9655606,17z/data=!3m1!4b1!4m6!3m5!1s0x45c4c53b7806a1a9:0xa27ef614d9ba70ee!8m2!3d69.6531832!4d18.9655606!16s%2Fg%2F11mw49ldh8",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -1994,12 +1982,11 @@
       ],
       "kind": "挪威家常菜",
       "meal": "转场晚餐备选",
-      "summary": "Silsand的本地餐厅，过桥进出塞尼亚时比绕去远端餐厅实用。",
+      "summary": "塞尼亚岛入口的 Silsand 餐厅，供应鱼肉热菜。",
       "description": [
-        "菜单以鱼类与肉类热菜为主，适合长距离驾车途中坐下吃一顿。它在岛的入口一侧，不在Botnhamn住处旁；D5不要专程往返这里吃饭。",
-        "D4可能接近21:00才经过，务必电话确认能否接单；赶不上就使用提前准备的晚餐。"
+        "离 Botnhamn 较远。D4 可能接近 21:00 才到，提前电话确认能否点餐，另备路餐。"
       ],
-      "route": "D4从特罗姆瑟进入塞尼亚时如能赶在关门前可吃；D6清晨就出发，别等13:00开门再走。优先提前备好转场路餐。",
+      "route": "D4 过桥进岛时用餐，D6 清晨出发时尚未营业。",
       "address": "Laukhellaveien 2, 9303 Silsand, Norway",
       "google": {
         "rating": 4.5,
@@ -2022,7 +2009,7 @@
           "当日挪威家常热菜"
         ],
         "url": "http://www.senjastua.no/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.senjastua.no/",
       "sources": [
@@ -2080,7 +2067,7 @@
         "max": 400,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Senjastua/@69.2444634,17.9495944,17z/data=!3m1!4b1!4m6!3m5!1s0x45db4420dc7269e1:0xcb30049ae02bc89e!8m2!3d69.2444634!4d17.9495944!16s%2Fg%2F1wrghrbq",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -2095,11 +2082,11 @@
       ],
       "kind": "北挪威海鲜",
       "meal": "徒步后晚餐备选",
-      "summary": "Mefjordvær渔港的北挪威餐厅，二月营业需提前确认。",
+      "summary": "Mefjordvær 渔港餐厅，主打塞尼亚鲜鱼和热鱼汤。",
       "description": [
-        "Mefjord Brygge的餐厅以塞尼亚周边的鱼与北挪威食材为主。海港环境与热鱼汤很适合冬天，但目前地图显示季节性暂休，不能把夏季时刻直接当成二月承诺。"
+        "D5 看完 Hesten 或海岸风景后可去。冬季先确认营业和座位。"
       ],
-      "route": "D5结束Hesten或海岸观景后，顺路去Mefjordvær；餐厅冬季须提前问清营业和桌位，再决定是否绕入。",
+      "route": "从 Hesten 或海岸线前往 Mefjord Brygge。",
       "address": "Fv252 13, 9386 Senjahopen, Norway",
       "google": {
         "rating": 4.7,
@@ -2124,7 +2111,7 @@
           "鱼汤"
         ],
         "url": "https://www.mefjordbrygge.no/restaurant/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.mefjordbrygge.no/restaurant/",
       "sources": [
@@ -2182,7 +2169,7 @@
         "max": 600,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Salteriet+Restaurant+%26+Bar/@69.5191015,17.4390037,17z/data=!3m1!4b1!4m6!3m5!1s0x45dcab87a1e27005:0x34c0db209b4ffb92!8m2!3d69.5191015!4d17.4390037!16s%2Fg%2F11vb510b85",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -2202,16 +2189,15 @@
       "viewTags": [
         "港湾山景"
       ],
-      "summary": "Hamn小港湾里的景观餐厅，适合走塞尼亚西海岸时坐下看海。",
+      "summary": "临海望山的港湾餐厅，主打北挪威海鲜。",
       "description": [
-        "餐厅面向Hamn港湾与周围山体，官网写明全年营业，主打北挪威海鲜与当地食材；可以考虑鱼汤或咖啡作为较轻的停留。",
-        "这不是Botnhamn或Hesten旁边的餐厅。仅在选择塞尼亚西海岸观景线时使用；D6长途赶往罗弗敦，不建议为一餐专门绕去。官网可见冬季时段为2025/26版本，2027年供餐时间需再确认。"
+        "可点鱼汤或咖啡。仅走塞尼亚西海岸时顺路，离 Botnhamn 和 Hesten 较远。"
       ],
       "visitOnly": false,
       "visitNote": "",
       "stage": "塞尼亚 · D4–D6",
       "meal": "景观咖啡／用餐备选",
-      "route": "这不是Botnhamn或Hesten旁边的餐厅。仅在选择塞尼亚西海岸观景线时使用；D6长途赶往罗弗敦，不建议为一餐专门绕去。官网可见冬季时段为2025/26版本，2027年供餐时间需再确认。",
+      "route": "西海岸观景线备选，D6 去罗弗敦不绕行。",
       "address": "Hamnveien 1145, 9385 Skaland, Norway",
       "google": {
         "rating": 3.8,
@@ -2236,7 +2222,7 @@
           "咖啡"
         ],
         "url": "https://www.hamnisenja.no/en/restaurant",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.hamnisenja.no/en/restaurant",
       "photos": [
@@ -2294,7 +2280,7 @@
         "max": 500,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送区间；景观咖啡与正式正餐消费不同，酒水另按点单。",
+        "note": "咖啡与正餐价格不同，酒水另计。",
         "sourceUrl": "https://www.google.com/maps/place/Storbrygga+Spiseri/@69.4172731,17.1636313,17z/data=!3m1!4b1!4m6!3m5!1s0x45dca947e14ffa25:0xd808c5f3c107b5ed!8m2!3d69.4172731!4d17.1636313!16s%2Fg%2F11kgzrb_x3",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -2309,11 +2295,11 @@
       ],
       "kind": "挪威菜／海鲜",
       "meal": "抵达后晚餐备选",
-      "summary": "Reine的历史渔村餐厅，炉火与木梁有冬季气氛；需确认二月开业。",
+      "summary": "Reine 老渔村餐厅，保留木梁和炉火。",
       "description": [
-        "餐厅设在修复过的老建筑中，海鲜、风干鳕鱼和季节肉类是主要方向。适合想坐下来慢慢吃的一晚；目前为季节休业状态，官方旅游页列二月至五月晚餐18:00–21:00，仍需确认2027开放。"
+        "主打风干鳕鱼、海鲜和季节肉菜。冬季开业日期待确认，午餐可去 Anita。"
       ],
-      "route": "D7南部渔村游览时可作餐饮备选；D6长途自驾抵达Ballstad后在住宿附近用餐，不再专程往返Reine。D7中午不开，午餐选Anita。",
+      "route": "D6 抵达 Ballstad 后就近吃，D7 游渔村时再考虑这里。",
       "address": "Reineveien 165, 8390 Reine, Norway",
       "google": {
         "rating": 4.7,
@@ -2337,7 +2323,7 @@
           "棕奶酪冰淇淋"
         ],
         "url": "https://reinerorbuer.no/restaurant-og-selskap/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://reinerorbuer.no/restaurant-og-selskap/?utm_source=google&utm_medium=organic&utm_campaign=google_business&utm_content=gammelbua",
       "sources": [
@@ -2395,7 +2381,7 @@
         "max": 900,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Restaurant+Gammelbua/@67.9353387,13.0882326,17z/data=!3m1!4b1!4m6!3m5!1s0x45de3cc0fa100b13:0x51fd94aed5cfb94!8m2!3d67.9353387!4d13.0882326!16s%2Fg%2F11c6z10417",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -2413,11 +2399,11 @@
       ],
       "kind": "海鲜／轻食",
       "meal": "午餐",
-      "summary": "Sakrisøy黄房子旁的海鲜店，鱼汤、鱼饼汉堡都适合顺路吃。",
+      "summary": "Sakrisøy 黄房子旁的海鲜店，推荐鱼汤和鱼饼汉堡。",
       "description": [
-        "店兼有海鲜熟食柜与可坐下用餐的空间，能够轻松吃一顿再继续开车。鱼饼汉堡和烟熏鱼体现罗弗敦渔业传统；想看窗景可预留一点等座时间。"
+        "熟食柜有烟熏鱼，窗边座位可能要等。周五 16:00 打烊。"
       ],
-      "route": "D7拍Reine、Sakrisøy和Hamnøy时安排午餐；按目前周五时段11:00–16:00，别留到傍晚回程才来。",
+      "route": "D7 走 Reine、Sakrisøy 和 Hamnøy 一线时午餐。",
       "address": "Sakrisøya, 8390 Reine, Norway",
       "google": {
         "rating": 4.6,
@@ -2442,7 +2428,7 @@
           "烟熏三文鱼 · 229 NOK"
         ],
         "url": "https://sakrisoy.no/menu/",
-        "note": "官网现行菜单，核对于2026-11-12；2027出行时以当日菜单为准。"
+        "note": "官网菜单，2026-11-12 核对。"
       },
       "website": "http://www.sakrisoy.no/",
       "sources": [
@@ -2493,7 +2479,7 @@
       "xiaohongshu": {
         "recommended": true,
         "checkedAt": "2026-11-12",
-        "note": "已核对多位作者的独立到店推荐，并在搜索结果中反复出现。互动数为核对当日快照；并非小红书官方榜单。",
+        "note": "多篇到店笔记推荐，非官方榜单。",
         "evidence": [
           {
             "url": "https://www.xiaohongshu.com/explore/680cdc84000000001a0067b2",
@@ -2516,7 +2502,7 @@
         "max": 300,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Anita's+Sj%C3%B8mat/@67.941906,13.1112626,17z/data=!3m1!4b1!4m6!3m5!1s0x45de3ce8b86f3719:0xe2576f2831b33e3a!8m2!3d67.941906!4d13.1112626!16s%2Fg%2F11b7bxv74p",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -2534,11 +2520,11 @@
       ],
       "kind": "海鲜／酒吧",
       "meal": "晚餐",
-      "summary": "斯沃尔维尔港边的休闲餐厅，晚到时比南部小村更好衔接。",
+      "summary": "斯沃尔维尔港边的休闲餐厅，供应炸鱼薯条。",
       "description": [
-        "菜单和环境都偏轻松，可吃炸鱼薯条，也可在港边坐一会儿。地图评分比一些精致餐厅低，主要推荐它的位置与转场便利；厨房可能早于酒吧关门。"
+        "D7 住 Ballstad，D8 返程经过港口时再考虑。"
       ],
-      "route": "斯沃尔维尔用餐备选；D7续住Ballstad，不为晚餐专门北上。D8返特罗姆瑟前仅在时间合适时顺路用餐，不为等开门延误返程。",
+      "route": "斯沃尔维尔港口备选，D7 不专程北上。",
       "address": "Torget 23, 8300 Svolvær, Norway",
       "google": {
         "rating": 4.2,
@@ -2561,7 +2547,7 @@
           "季节港口料理"
         ],
         "url": "https://www.bacalaobar.no/_files/ugd/7f2592_34ef9720a3c1498985a7e5b3affaba73.pdf",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.bacalaobar.no/",
       "sources": [
@@ -2619,7 +2605,7 @@
         "max": 700,
         "currency": "NOK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Bacalao/@68.2324874,14.56641,17z/data=!3m1!4b1!4m6!3m5!1s0x45de8079fab97959:0x4b9e83ff1d63127b!8m2!3d68.2324874!4d14.56641!16s%2Fg%2F1ts2yvw8",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -2637,18 +2623,18 @@
       ],
       "kind": "咖啡／酒吧",
       "meal": "咖啡停留备选",
-      "summary": "旧工厂里的咖啡、烘焙与海景空间，适合亨宁斯维尔短停。",
+      "summary": "亨宁斯维尔海湾边的旧工厂，现有咖啡和烘焙。",
       "description": [
-        "厂房改成咖啡、餐饮和住宿的复合空间，工业结构与海湾景色是亮点。咖啡区和Hermetikken酒吧营业不同，Google评分覆盖整个场所，不能当作独立餐厅评分。"
+        "D8 早走可先问早餐是否接待非住客。咖啡区和 Hermetikken 酒吧营业时间不同。"
       ],
-      "route": "D8如果在10:30以后结束亨宁斯维尔散步，可喝杯咖啡再走；当天回特罗姆瑟路很长，若计划更早离开就跳过。早餐08:00–10:30另有供应，需先向店方确认外客接待。",
+      "route": "亨宁斯维尔散步后短停，10:30 前离开可略过。",
       "address": "Dreyers gate 72, 8312 Henningsvær, Norway",
       "google": {
         "rating": 4.6,
         "reviewCount": 1024,
         "url": "https://www.google.com/maps/place/Trevarefabrikken+%E2%80%93+hotel,+caf%C3%A9+%26+restaurant/@68.1529254,14.1991662,17z/data=!4m9!3m8!1s0x45de7b08f8dd66f5:0x79248e396bba0659!5m2!4m1!1i2!8m2!3d68.1529254!4d14.1991662!16s%2Fg%2F11b76ttvll",
         "checkedAt": "2026-11-12T05:30:14.011Z",
-        "note": "此评分覆盖酒店、咖啡与餐饮的复合场所。"
+        "note": "含酒店和咖啡区的整体评分"
       },
       "hours": {
         "lines": [
@@ -2668,7 +2654,7 @@
           "酒吧季节菜品"
         ],
         "url": "https://www.trevarefabrikken.no/food-and-drinks",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://trevarefabrikken.no/",
       "sources": [
@@ -2726,7 +2712,7 @@
         "max": 265,
         "currency": "NOK",
         "basis": "官网披萨菜单参考",
-        "note": "按一人一张披萨参考，不含饮品；咖啡点心消费另计。冬季是否供应披萨需提前确认。",
+        "note": "按一张披萨估算，冬季供应待确认。饮品和点心另计。",
         "sourceUrl": "https://www.trevarefabrikken.no/pizza",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -2745,19 +2731,18 @@
       ],
       "kind": "精酿啤酒／冰岛菜／酒吧",
       "meal": "D9晚餐与精酿",
-      "summary": "彩虹街尽头的本地精酿酒吧，配冰岛羊肉汤、鱼炖菜和桌游，适合市区散步后歇脚。",
+      "summary": "彩虹街尽头的精酿酒吧，有冰岛羊肉汤和鱼炖菜。",
       "description": [
-        "位于Laugavegur 2，彩虹街与主购物街交汇处。店内生啤来自自家位于Grandi的ÆGIR酒厂，可以选品鉴盘尝试不同风格，也有桌游和不定期现场音乐。",
-        "除了喝酒，还能点冰岛羊肉汤、传统鱼炖菜、烟熏羊肉薄饼和炸鱼薯条。音乐活动以店方公布为准；2月14日把车停好后步行到店，结束后步行返回酒店。"
+        "自家 Grandi 酒厂供应生啤，可点品鉴盘。店内有桌游，偶有现场音乐。2 月 14 日停车后步行往返。"
       ],
-      "route": "D9约19:30–21:30到店，结束后沿Laugavegur步行回雷克雅未克公寓酒店；到Vatnsstígur 2接待处约300米、4分钟，实际房间门牌以酒店分配为准。D13进雷市时仍可作为用餐备选。",
+      "route": "D9 19:30–21:30。从 Vatnsstígur 2 酒店前台步行约 300 米、4 分钟，客房地址以分配为准。D13 进城备选。",
       "address": "Laugavegur 2, 101 Reykjavík, Iceland",
       "google": {
         "rating": 4.8,
         "reviewCount": 330,
         "url": "https://www.google.com/maps/place/%C3%86GIR+101+Bar+-+Taproom/@64.1463763,-21.9327994,17z/data=!3m1!4b1!4m6!3m5!1s0x48d675064c7e06b1:0xb3f20674e54f05b0!8m2!3d64.1463763!4d-21.9327994!16s%2Fg%2F11s8zclb9n",
         "checkedAt": "2026-11-15",
-        "note": "评分及评论数于2026-11-15核对。"
+        "note": ""
       },
       "hours": {
         "lines": [
@@ -2778,7 +2763,7 @@
           "维京拼盘（羊肉汤、鱼炖菜、烟熏羊肉、Skyr）· 3,490 ISK"
         ],
         "url": "https://aegirbrugghus.is/101",
-        "note": "餐食价格据官网菜单；生啤酒头定期轮换，具体酒款与价格以当日酒单为准。"
+        "note": "餐价据官网菜单，生啤品种和价格轮换。"
       },
       "website": "https://aegirbrugghus.is/101",
       "sources": [
@@ -2850,7 +2835,7 @@
         "max": 4000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "34位访客报送；饮酒与餐食选择会影响消费。",
+        "note": "34 位访客报送，酒水因点单而异。",
         "sourceUrl": "https://www.google.com/maps/place/%C3%86GIR+101+Bar+-+Taproom/@64.1463763,-21.9327994,17z/data=!3m1!4b1!4m6!3m5!1s0x48d675064c7e06b1:0xb3f20674e54f05b0!8m2!3d64.1463763!4d-21.9327994!16s%2Fg%2F11s8zclb9n",
         "checkedAt": "2026-11-15"
       }
@@ -2863,11 +2848,11 @@
       "days": [],
       "kind": "披萨／精酿",
       "meal": "INNI备选住宿附近晚餐",
-      "summary": "INNI同镇的披萨与酿酒厂，保留为惠拉盖尔济住宿备选附近餐厅。",
+      "summary": "惠拉盖尔济的披萨店兼酿酒厂。",
       "description": [
-        "把地热小镇的特色与披萨结合，点一份披萨配热食很适合第一晚。啤酒是店内亮点，但需要驾驶的人选择无酒精饮料；菜单有不同配料可按口味选择。"
+        "仅改住 INNI 时考虑。司机选无酒精饮品。"
       ],
-      "route": "仅在改住INNI时使用：入住后在Hveragerði吃晚餐，厨房21:00结束；当前D9主行程在雷克雅未克市内用餐。",
+      "route": "D9 默认在雷市用餐，改住 INNI 时就近前往。",
       "address": "Breiðamörk 2, 810 Hveragerði, Iceland",
       "google": {
         "rating": 4.6,
@@ -2891,7 +2876,7 @@
           "店内精酿"
         ],
         "url": "http://olverk.is/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://olverk.is/",
       "sources": [
@@ -2949,7 +2934,7 @@
         "max": 4000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/%C3%96lverk+Pizza+%26+Brewery/@63.9975944,-21.1890779,17z/data=!3m1!4b1!4m6!3m5!1s0x48d666c905f9439d:0xa12eb29a5e593ff7!8m2!3d63.9975944!4d-21.1890779!16s%2Fg%2F11dzt0p2ls",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -2964,11 +2949,11 @@
       ],
       "kind": "汉堡／精酿",
       "meal": "晚餐",
-      "summary": "维克镇的啤酒厂餐厅，瀑布和黄金圈长日程后吃汉堡热餐。",
+      "summary": "维克的啤酒厂餐厅，主打汉堡和薯条。",
       "description": [
-        "工业风空间内能看到酿酒设备，食物以汉堡、薯条等酒馆菜为主。相较正式多道菜餐厅，点餐灵活，适合当天开车较累、想轻松吃饱的晚上。"
+        "用餐区可看到酿酒设备。D10 入住 Black Beach Suites 后开车进镇。"
       ],
-      "route": "D10傍晚入住Black Beach Suites后开车进维克吃；D11往东走前也可考虑，但午间营业再确认。",
+      "route": "D10 晚餐或 D11 东行前，午间营业待确认。",
       "address": "Sunnubraut 15, 870 Vík, Iceland",
       "google": {
         "rating": 4.7,
@@ -2991,7 +2976,7 @@
           "店内精酿"
         ],
         "url": "https://smidjanbrugghus.is/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://smidjanbrugghus.is/",
       "sources": [
@@ -3049,7 +3034,7 @@
         "max": 6000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Smi%C3%B0jan+Bruggh%C3%BAs/@63.4172706,-19.0108966,17z/data=!3m1!4b1!4m6!3m5!1s0x48d74a381786058f:0xa6686a4ab75afa86!8m2!3d63.4172706!4d-19.0108966!16s%2Fg%2F11fy191742",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -3065,11 +3050,11 @@
       ],
       "kind": "热汤／简餐",
       "meal": "午餐或晚餐",
-      "summary": "热汤配面包碗，黑沙滩吹风后暖身方便。",
+      "summary": "面包碗盛热汤，招牌是羊肉汤和红色辣汤。",
       "description": [
-        "汤品包括冰岛羊肉汤与招牌红色辣汤，也有蔬食方向，具体按当日供应。相比把正式大餐塞进赶路中午，这里更适合预留约45分钟补充热量。"
+        "素汤按当日供应。黑沙滩游览后可留约 45 分钟用餐。"
       ],
-      "route": "D11黑沙滩与维克结束后在镇里午餐，再一路东行；与Smiðjan二选一，不额外安排两顿。",
+      "route": "D11 维克午餐后东行，与 Smiðjan 二选一。",
       "address": "Víkurbraut 5 870, 870 Vik, Iceland",
       "google": {
         "rating": 4.7,
@@ -3091,7 +3076,7 @@
           "冰岛羊肉汤"
         ],
         "url": "https://www.thesoupcompanyiceland.com/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.thesoupcompanyiceland.com/",
       "sources": [
@@ -3142,7 +3127,7 @@
       "xiaohongshu": {
         "recommended": true,
         "checkedAt": "2026-11-12",
-        "note": "已核对独立到店推荐；其中一篇冰岛餐厅体验笔记获1,091赞，并明确推荐本店。并非小红书官方榜单。",
+        "note": "一篇到店推荐笔记获 1,091 赞，非官方榜单。",
         "evidence": [
           {
             "url": "https://www.xiaohongshu.com/explore/689ddd87000000001b022453",
@@ -3165,7 +3150,7 @@
         "max": 4000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/The+Soup+Company/@63.4185083,-19.0099389,17z/data=!3m1!4b1!4m6!3m5!1s0x48d74bd07cba9129:0xb9a1e09c5773df8d!8m2!3d63.4185083!4d-19.0099389!16s%2Fg%2F11g0mrs1t1",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -3180,16 +3165,15 @@
       ],
       "kind": "地标／咖啡",
       "viewTags": [],
-      "summary": "黄色校车咖啡是维克特色地标；二月冬休，不安排店内消费。",
+      "summary": "维克的黄色校车咖啡店，二月冬休。",
       "description": [
-        "改装校车里的微型咖啡店，以咖啡与热巧克力出名。但官网明确说明12月至3月冬季停业，你们二月不能按常规时刻表安排入内。",
-        "仅在路过时车辆仍在、且可从公共区域看见的前提下短暂停留；若场地关闭或车辆不在就直接略过，不进入停业场地。照片展示的是营业季实景。"
+        "招牌是咖啡和热巧克力，照片摄于营业季。"
       ],
       "visitOnly": true,
-      "visitNote": "二月冬季停业；仅从可进入的公共区域看外观，不保证冬季现场可见。",
+      "visitNote": "仅从公共区域看外观，冬季不一定能看到校车。",
       "stage": "维克 · D10–D11",
-      "meal": "外观短停／自选消费",
-      "route": "仅在路过时车辆仍在、且可从公共区域看见的前提下短暂停留；若场地关闭或车辆不在就直接略过，不进入停业场地。照片展示的是营业季实景。",
+      "meal": "外观短停",
+      "route": "校车不在或场地关闭就略过。",
       "address": "Mósastallur, 870 Vík, Iceland",
       "google": {
         "rating": 4.9,
@@ -3199,7 +3183,7 @@
       },
       "hours": {
         "lines": [
-          "12月至3月冬季停业；二月不安排入内消费"
+          "12 月至次年 3 月冬休"
         ],
         "note": "当地时间；常规时段出发前复核。",
         "sourceUrl": "https://www.skoolbeans.com/aboutus",
@@ -3214,7 +3198,7 @@
           "二月冬休，不安排购买"
         ],
         "url": "https://www.skoolbeans.com/aboutus",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.skoolbeans.com/aboutus",
       "photos": [
@@ -3272,7 +3256,7 @@
         "max": 2000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "营业季Google Maps消费档位；二月冬季停业，不安排消费。下限1为地图价格分档边界，不代表商品售价。",
+        "note": "营业季消费区间，下限 1 为分档边界。",
         "sourceUrl": "https://www.google.com/maps/place/Skool+Beans/@63.4203031,-18.9813256,17z/data=!3m1!4b1!4m6!3m5!1s0x48d74bc91a292edf:0x201541c27078f6a6!8m2!3d63.4203031!4d-18.9813256!16s%2Fg%2F11jptydxlr",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -3288,11 +3272,11 @@
       ],
       "kind": "冰岛菜／简餐",
       "meal": "转场午餐备选",
-      "summary": "教堂镇的中途用餐点，能把长距离南岸车程分成两段。",
+      "summary": "教堂镇的 1 号公路沿线餐厅。",
       "description": [
-        "菜单覆盖鱼类、肉类和较轻松的快餐选择，适合两个人口味不同又不想四处找店时用。它的价值是沿1号公路转场方便，时间紧就缩短停留，优先保证冬季行车余量。"
+        "有鱼、肉类主菜和快餐。D11 东行或 D13 西返时可在此用午餐。"
       ],
-      "route": "D11维克出发后若到教堂镇正好中午，可在这里吃；D13西返也可使用，不要再折回维克吃同一顿。",
+      "route": "维克与南岸东段之间，往返均顺路。",
       "address": "205 13, 880 Kirkjubæjarklaustur, Iceland",
       "google": {
         "rating": 4.5,
@@ -3314,7 +3298,7 @@
           "冰岛热餐"
         ],
         "url": "http://www.systrakaffi.is/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.systrakaffi.is/",
       "sources": [
@@ -3372,7 +3356,7 @@
         "max": 6000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Systrakaffi/@63.7904318,-18.0474509,17z/data=!3m1!4b1!4m6!3m5!1s0x48d0e54554253d8d:0x70b314f94e874fd8!8m2!3d63.7904318!4d-18.0474509!16s%2Fg%2F1hd_6rtw4",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -3388,11 +3372,11 @@
       ],
       "kind": "冰岛海鲜",
       "meal": "晚餐",
-      "summary": "霍芬港口的海鲜餐厅，想吃海螯虾可以专门留一顿。",
+      "summary": "霍芬港口的老仓库餐厅，招牌是海螯虾。",
       "description": [
-        "历史港区的仓库建筑给用餐带来很强的地方感。菜单围绕海鲜、羊肉和冰岛食材，海螯虾是热门选择。人气高也有口味与价格争议，点菜前看当日菜单和份量，别把旧笔记价当现价。"
+        "另有羊肉和当地海鲜。热门时段预留等位时间，点单前确认当日价格和分量。"
       ],
-      "route": "D11抵达霍芬或D12冰川团结束返回后去；从REY住处进镇用餐。长团结束时间不确定，预留等位与厨房截止时间。",
+      "route": "从 REY 进霍芬镇，晚到先确认厨房末单。",
       "address": "Krosseyjarvegur 3, 780 Höfn, Iceland",
       "google": {
         "rating": 4.7,
@@ -3416,7 +3400,7 @@
           "羊肉"
         ],
         "url": "http://www.pakkhus.is/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.pakkhus.is/",
       "sources": [
@@ -3467,7 +3451,7 @@
       "xiaohongshu": {
         "recommended": true,
         "checkedAt": "2026-11-13T06:17:59.166506+00:00",
-        "note": "来自用户提供的小红书 AI 点点“冰岛餐厅”截图：第6名，截图显示15%人推荐。该顺序仅代表本次点点回答，不代表平台固定榜单。",
+        "note": "点点截图 · 第 6 名，15% 推荐。",
         "evidence": [
           {
             "url": "https://www.xiaohongshu.com/explore/682784af00000000220359d5",
@@ -3496,7 +3480,7 @@
         "max": 16000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Pakkh%C3%BAs+Restaurant/@64.2502212,-15.2040662,17z/data=!3m1!4b1!4m6!3m5!1s0x48cfac5a44dc1ad7:0x18c6bf98c2f3c25!8m2!3d64.2502212!4d-15.2040662!16s%2Fg%2F1hc2702x8",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -3515,11 +3499,11 @@
       ],
       "kind": "冰岛菜／海鲜",
       "meal": "晚餐备选",
-      "summary": "木屋餐厅里的龙虾汤和汉堡，作为Pakkhús排队时的另一选项。",
+      "summary": "木屋餐厅，供应龙虾汤和汉堡。",
       "description": [
-        "气氛偏休闲，菜单范围较广，从海鲜汤到肉类主菜都能选择。冬天可以先点热汤暖身，再按饥饿程度选主菜；返程有自驾就不搭配酒精。"
+        "Pakkhús 等位太久时可改来这里。自驾返程，司机不饮酒。"
       ],
-      "route": "D11、D12从REY进霍芬镇吃晚餐均可；与Pakkhús作为同一顿的备选，避免为了吃饭重复往返。",
+      "route": "从 REY 进霍芬镇用晚餐。",
       "address": "Hafnarbraut 42, 780 Höfn, Iceland",
       "google": {
         "rating": 4.5,
@@ -3541,7 +3525,7 @@
           "驯鹿汉堡"
         ],
         "url": "https://kaffihornid.is/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://kaffihornid.is/",
       "sources": [
@@ -3599,7 +3583,7 @@
         "max": 6000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Kaffi+Hornid/@64.2546423,-15.2088351,17z/data=!3m1!4b1!4m6!3m5!1s0x48cfac5a097e45b7:0xe5fbc31409d8b5ef!8m2!3d64.2546423!4d-15.2088351!16s%2Fg%2F1ts3kt0v",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -3614,11 +3598,11 @@
       ],
       "kind": "海鲜／冰岛菜",
       "meal": "返程日晚餐",
-      "summary": "凯夫拉维克海边的热餐选择，住Hotel Berg一晚时方便就近解决。",
+      "summary": "凯夫拉维克的海景餐厅，主打鱼类和西式热菜。",
       "description": [
-        "餐厅有面向海的窗边座位，菜单以鱼类与常见西式热菜为主。适合把最后一晚留给港镇散步和热饭，不必追求一次完整的城市美食巡游。"
+        "Hotel Berg 入住后可在镇上吃晚餐，窗边座位朝海。"
       ],
-      "route": "D13长途西返后先入住Hotel Berg，再到镇内晚餐；不再为了吃饭折返雷市。次日早班机，早点回房。",
+      "route": "D13 西返后就近用餐，次日早班机。",
       "address": "Hafnargata 19, 230 Keflavík, Iceland",
       "google": {
         "rating": 4.4,
@@ -3640,7 +3624,7 @@
           "当日汤配面包"
         ],
         "url": "http://rain.is/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://rain.is/",
       "sources": [
@@ -3698,7 +3682,7 @@
         "max": 6000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Veitingasta%C3%B0urinn+R%C3%A1in/@64.0042661,-22.5555999,17z/data=!3m1!4b1!4m6!3m5!1s0x48d60223b2970881:0xa49fbb57d0eaea0d!8m2!3d64.0042661!4d-22.5555999!16s%2Fg%2F11r8ydn3n",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
@@ -3717,16 +3701,15 @@
       "viewTags": [
         "雷市全景"
       ],
-      "summary": "玻璃穹顶下看雷克雅未克，适合已经决定进城时作为景观备选。",
+      "summary": "珍珠楼五层，透过玻璃穹顶看雷市和山海。",
       "description": [
-        "咖啡区位于珍珠楼五层，和餐厅同在玻璃穹顶下，可看城市与远处山海。咖啡区供糕点、三明治、可颂与冷热饮；餐厅还有炸鱼薯条和披萨。",
-        "官网明确室外观景台包含在展馆门票内，不能假设买杯咖啡就能进入收费观景台。你们D13从霍芬长途西返凯夫拉维克，默认不硬加雷市；只有提前西返、已决定进城且天光足够时再选。"
+        "咖啡区供应糕点和三明治，餐厅有炸鱼薯条和披萨。室外观景台需展馆门票。"
       ],
       "visitOnly": false,
       "visitNote": "",
       "stage": "西返 → 凯夫拉维克 · D13",
       "meal": "景观咖啡／用餐备选",
-      "route": "官网明确室外观景台包含在展馆门票内，不能假设买杯咖啡就能进入收费观景台。你们D13从霍芬长途西返凯夫拉维克，默认不硬加雷市；只有提前西返、已决定进城且天光足够时再选。",
+      "route": "D13 提早抵达且天光充足时的雷市备选。",
       "address": "Varmahlíð 1, 105 Reykjavík, Iceland",
       "google": {
         "rating": 4.3,
@@ -3752,7 +3735,7 @@
           "披萨"
         ],
         "url": "https://perlan.is/visit",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://perlan.is/visit",
       "photos": [
@@ -3810,7 +3793,7 @@
         "max": 6000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送区间；景观咖啡与正式正餐消费不同，酒水另按点单。",
+        "note": "咖啡与正餐价格不同，酒水另计。",
         "sourceUrl": "https://www.google.com/maps/place/Perlan+Restaurant+%26+Caf%C3%A9/@64.129221,-21.918744,17z/data=!3m1!4b1!4m6!3m5!1s0x48d60b4cb9a125b5:0x4b62d126dc12121e!8m2!3d64.129221!4d-21.918744!16s%2Fg%2F11fxzqp1t_",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -3824,22 +3807,22 @@
       ],
       "kind": "地标／热狗",
       "viewTags": [],
-      "summary": "雷市的经典热狗小亭，以街头地标打卡为主，不必专程绕路吃。",
+      "summary": "雷市老热狗亭，可点全配料热狗。",
       "description": [
-        "这家老热狗亭是雷克雅未克的常见城市名片。可以从公共街道看亭子、顺手拍照；若刚好饿了，再买一份加全配料的热狗即可。",
-        "选择Tryggvagata 1的经典小亭条目，避免跳到Laugavegur分店。D13长途西返时，只有本来就进雷市才顺路看，不为热狗额外进城。"
+        "老店在 Tryggvagata 1，Laugavegur 另有分店。"
       ],
       "visitOnly": true,
-      "visitNote": "公共街边小亭打卡，消费自愿；你们不进雷市时直接跳过。",
+      "visitNote": "从街边拍照，D13 不进城就略过。",
       "stage": "西返 → 凯夫拉维克 · D13",
-      "meal": "外观短停／自选消费",
-      "route": "选择Tryggvagata 1的经典小亭条目，避免跳到Laugavegur分店。D13长途西返时，只有本来就进雷市才顺路看，不为热狗额外进城。",
+      "meal": "外观短停",
+      "route": "D13 西返途中进雷市时顺访。",
       "address": "Tryggvagata 1, 101 Reykjavík, Iceland",
       "google": {
         "rating": 4.4,
         "reviewCount": 9549,
         "url": "https://www.google.com/maps/place/B%C3%A6jarins+Beztu+Pylsur/@64.1481882,-21.9378861,17z/data=!4m6!3m5!1s0x48d60b2d30a5aebb:0xeea12cdcfc633a79!8m2!3d64.1481882!4d-21.9378861!16s%2Fg%2F12hsmwdjb",
-        "checkedAt": "2026-11-12T06:46:39.879767+00:00"
+        "checkedAt": "2026-11-12T06:46:39.879767+00:00",
+        "note": "价格下限 1 为地图分档边界"
       },
       "hours": {
         "lines": [
@@ -3857,7 +3840,7 @@
           "热狗配饮料"
         ],
         "url": "http://www.bbp.is/",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.bbp.is/",
       "photos": [
@@ -3916,14 +3899,14 @@
         ],
         "rank": 5,
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“冰岛餐厅”截图：第5名，截图显示15%人推荐。该顺序仅代表本次点点回答，不代表平台固定榜单。"
+        "note": "点点截图 · 第 5 名，15% 推荐。"
       },
       "averagePrice": {
         "min": 1,
         "max": 2000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "如选择消费，参考Google Maps访客报送区间；外观参观不计餐饮消费。 地图按价格档位统计，下限1不是商品售价。",
+        "note": "访客消费区间。",
         "sourceUrl": "https://www.google.com/maps/place/B%C3%A6jarins+Beztu+Pylsur/@64.1481882,-21.9378861,17z/data=!4m6!3m5!1s0x48d60b2d30a5aebb:0xeea12cdcfc633a79!8m2!3d64.1481882!4d-21.9378861!16s%2Fg%2F12hsmwdjb",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -3938,13 +3921,12 @@
         15
       ],
       "kind": "汉堡／快餐",
-      "meal": "快速午餐",
-      "summary": "Landgreven加油站原店，市中心走累时补一只汉堡。",
+      "meal": "外观短停",
+      "summary": "2016 年起家的加油站汉堡店，牛肉饼现做。",
       "description": [
-        "2016年起从加油站出发的汉堡品牌，以简短菜单、现做牛肉饼和酱汁见长。原店不接受订位，售完即止；小店打卡可能排队，时间紧别硬等。",
-        "本次默认作为原加油站外观打卡点；不强制安排汉堡正餐，排队较长时可只看门面后继续走。"
+        "Landgreven 原店靠近新港和皇宫区，冬天想坐室内可选其他分店。"
       ],
-      "route": "D14新港与皇宫区之间可顺路吃，D15逛市中心也能用；原店只有户外座，二月怕冷可改官网所列室内分店。",
+      "route": "D14 新港至皇宫区途中，或 D15 逛市中心时。",
       "address": "Landgreven 10, 1301 København, Denmark",
       "google": {
         "rating": 4.4,
@@ -3968,7 +3950,7 @@
           "薯条"
         ],
         "url": "https://www.gasolinegrill.com/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.gasolinegrill.com/",
       "sources": [
@@ -4027,12 +4009,12 @@
         "max": 200,
         "currency": "DKK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Gasoline+Grill/@55.683242,12.5851505,17z/data=!3m1!4b1!4m6!3m5!1s0x46525319a9ee66e1:0xb6850b6a3fa2148a!8m2!3d55.683242!4d12.5851505!16s%2Fg%2F11cn31cbll",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       },
       "visitOnly": true,
-      "visitNote": "原加油站门头是打卡重点，从公共街道拍照即可；是否购买汉堡自行决定。"
+      "visitNote": "从街边拍加油站门头。"
     },
     {
       "id": "ruby",
@@ -4044,11 +4026,11 @@
       ],
       "kind": "鸡尾酒吧",
       "meal": "晚餐后",
-      "summary": "运河旁的客厅式酒吧，适合旅程最后一个晚上喝一杯。",
+      "summary": "运河旁的客厅式酒吧，供应经典和季节鸡尾酒。",
       "description": [
-        "2007年开业，气氛像有沙发和老家具的城市客厅，鸡尾酒在季节创作与经典配方之间切换。可以从喜欢的风味入手请调酒师推荐，也可选无酒精饮品。"
+        "2007 年开业，有老家具和沙发，可调无酒精饮品。"
       ],
-      "route": "D14晚餐后从市中心步行去，再回Aperon；D15晚上要飞上海，不另排酒吧。",
+      "route": "D14 晚餐后步行前往，再步行回 Aperon。",
       "address": "Nybrogade 10, 1203 København, Denmark",
       "google": {
         "rating": 4.5,
@@ -4071,7 +4053,7 @@
           "经典调酒"
         ],
         "url": "https://rby.dk/wp-content/uploads/2025/04/MENU_Ruby.pdf",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://rby.dk/",
       "sources": [
@@ -4130,7 +4112,7 @@
         "max": 300,
         "currency": "DKK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Ruby/@55.6767538,12.5766669,17z/data=!3m1!4b1!4m6!3m5!1s0x4652531145a4d87d:0xc5eb75572ba9a10d!8m2!3d55.6767538!4d12.5766669!16s%2Fg%2F1tfxwmtk",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -4145,11 +4127,11 @@
       ],
       "kind": "丹麦开放三明治",
       "meal": "午餐",
-      "summary": "经典丹麦smørrebrød，返程当天留一顿正式午餐。",
+      "summary": "丹麦开放三明治 smørrebrød，黑麦面包配鲱鱼或烟熏鱼。",
       "description": [
-        "用黑麦面包承载鲱鱼、烟熏鱼等配料，适合两人各点不同口味交换尝试。店面有传统丹麦餐馆的气氛，午餐时段较受欢迎，建议提前订位。"
+        "午市人气高，宜提前订位。D15 逛完老城可在 12:00 左右用餐。"
       ],
-      "route": "D15逛设计商店、老城和河岸时安排12:00左右午餐；吃完继续步行，留足取行李和去机场的时间。",
+      "route": "设计商店、老城与河岸之间的午餐点。",
       "address": "Brolæggerstræde 12, 1211 København, Denmark",
       "google": {
         "rating": 4.5,
@@ -4174,7 +4156,7 @@
           "烟熏三文鱼"
         ],
         "url": "http://www.restaurantkronborg.dk/",
-        "note": "列出已见菜单／地图餐饮亮点，菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "http://www.restaurantkronborg.dk/",
       "sources": [
@@ -4232,7 +4214,7 @@
         "max": 700,
         "currency": "DKK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送的消费区间；酒水是否计入因点单不同而异。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Restaurant+Kronborg/@55.6776472,12.5745583,17z/data=!3m1!4b1!4m6!3m5!1s0x465253110b0175df:0x5adc8a312ca9da23!8m2!3d55.6776472!4d12.5745583!16s%2Fg%2F1tdvhsk8",
         "checkedAt": "2026-11-12T06:07:18.447655+00:00"
       }
@@ -4247,16 +4229,15 @@
       ],
       "kind": "地标／蛋糕咖啡",
       "viewTags": [],
-      "summary": "1870年创立的老甜品店，门面橱窗值得看，想坐下再选蛋糕和热巧克力。",
+      "summary": "1870 年创立的甜品店，木饰、黄铜和玻璃橱窗很有特色。",
       "description": [
-        "Skoubogade的老店保留木饰、玻璃与黄铜的老式糕点店气氛，招牌Sportskage是牛轧糖、奶油和泡芙组成的经典蛋糕。可先把门面与橱窗作为步行购物时的打卡点。",
-        "“仅参观”是本次默认安排，并非店内免费参观许可：不消费只在公共街道看外观；想体验室内则正常入座点单。营业结束前30分钟停止堂食服务。"
+        "招牌 Sportskage 由牛轧糖、奶油和泡芙制成，可配热巧克力。"
       ],
       "visitOnly": true,
-      "visitNote": "先看外观和橱窗，不安排强制下午茶；店内座位需要正常消费。",
+      "visitNote": "街边看橱窗，入座需消费。",
       "stage": "哥本哈根市中心 · D14–D15",
-      "meal": "外观短停／自选消费",
-      "route": "“仅参观”是本次默认安排，并非店内免费参观许可：不消费只在公共街道看外观；想体验室内则正常入座点单。营业结束前30分钟停止堂食服务。",
+      "meal": "外观短停",
+      "route": "逛 Skoubogade 时短停。",
       "address": "Skoubogade 3, 1158 København, Denmark",
       "google": {
         "rating": 4.4,
@@ -4281,7 +4262,7 @@
           "热巧克力 · 95 DKK"
         ],
         "url": "https://laglace.live/menukort",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://laglace.live/menukort",
       "photos": [
@@ -4339,7 +4320,7 @@
         "max": 184,
         "currency": "DKK",
         "basis": "菜单蛋糕＋热饮参考",
-        "note": "一块Sportskage 89 DKK，加咖啡85或热巧克力95；仅在店外看橱窗无需购买。",
+        "note": "Sportskage 89 DKK，咖啡 85 DKK，热巧克力 95 DKK。",
         "sourceUrl": "https://laglace.live/menukort",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -4356,16 +4337,15 @@
       "viewTags": [
         "港湾水景"
       ],
-      "summary": "码头边的小屋咖啡厅，适合喜欢港湾景色的人在白天慢坐。",
+      "summary": "Refshaleøen 旧工业区的码头小屋咖啡馆。",
       "description": [
-        "位于Refshaleøen旧工业区水边，咖啡、烘焙、有机鱼素餐和自然酒是其特色。冬天也有咖啡服务，但不能把夏季露台热闹程度当成二月实际体验。",
-        "离新港与市中心购物线有距离。若已经打算去Refshaleøen建筑区再顺访；你们在哥本哈根仅一晚，不建议为了这一家压缩全部市中心行程。桑拿另外预约付费，咖啡消费不含桑拿。"
+        "供应烘焙、有机鱼素餐和自然酒。距新港较远，参观旧工业区时顺路。桑拿另约另付。"
       ],
       "visitOnly": false,
       "visitNote": "",
       "stage": "哥本哈根市中心 · D14–D15",
       "meal": "景观咖啡／用餐备选",
-      "route": "离新港与市中心购物线有距离。若已经打算去Refshaleøen建筑区再顺访；你们在哥本哈根仅一晚，不建议为了这一家压缩全部市中心行程。桑拿另外预约付费，咖啡消费不含桑拿。",
+      "route": "Refshaleøen 建筑区备选。",
       "address": "Refshalevej 141, 1432 København, Denmark",
       "google": {
         "rating": 4.6,
@@ -4390,7 +4370,7 @@
           "自然酒"
         ],
         "url": "https://www.labanchina.dk/visit",
-        "note": "菜品与消费口径供参考，以当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.labanchina.dk/visit",
       "photos": [
@@ -4448,7 +4428,7 @@
         "max": 400,
         "currency": "DKK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送区间，咖啡小点与正式用餐价格不同；不含桑拿。",
+        "note": "咖啡与正餐消费区间，不含桑拿。",
         "sourceUrl": "https://www.google.com/maps/place/La+Banchina/@55.6893015,12.6109311,17z/data=!3m1!5s0x465252d7e1a417dd:0x4f4f33c0384691ec!4m7!3m6!1s0x465252d7e174647b:0x4b04e382875aca3e!8m2!3d55.6893015!4d12.6109311!10e2!16s%2Fg%2F11cn0s82p4",
         "checkedAt": "2026-11-12T06:46:39.879767+00:00"
       }
@@ -4463,12 +4443,11 @@
       ],
       "kind": "意大利菜／海鲜",
       "meal": "进雷市时的用餐备选",
-      "summary": "雷市老城的意大利餐厅，海鲜、烩饭与老房子里的用餐氛围是看点。",
+      "summary": "雷市老城的意大利餐厅，主打海鲜、烩饭和意面。",
       "description": [
-        "位于老城 Austurstræti，适合想吃海鲜、意面或羊肉、同时喜欢老房子氛围的一餐。",
-        "建筑历史可追溯到1801年；2007年火灾后重建，历史街区的尺度与室内陈设仍是体验的一部分。两人可从一份汤、两道主菜开始点，海鲜与酒水会明显拉高消费。"
+        "Austurstræti 老屋始建于 1801 年，2007 年火灾后重建。另有羊肉，海鲜和酒水花费较高。"
       ],
-      "route": "D13西返后，只有本来就进雷克雅未克、时间与路况允许时选用；不为用餐额外绕路。次日早班机，仍住凯夫拉维克。",
+      "route": "D13 西返途经雷市且路况允许时用餐，夜宿凯夫拉维克。",
       "address": "Austurstræti 22, 101 Reykjavík, Iceland",
       "google": {
         "rating": 4.3,
@@ -4496,7 +4475,7 @@
           "烤龙虾（以当日供应为准）"
         ],
         "url": "https://www.caruso.is/matsedill/menu-evening/?lang=en",
-        "note": "菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.caruso.is/?lang=en",
       "sources": [
@@ -4553,7 +4532,7 @@
         "rank": 1,
         "checkedAt": "2026-11-13T06:17:59.166506+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“冰岛餐厅”截图：第1名，截图显示33%人推荐。该顺序仅代表本次点点回答，不代表平台固定榜单。",
+        "note": "点点截图 · 第 1 名，33% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -4566,7 +4545,7 @@
         "max": 14000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送消费区间，点单及酒水影响较大。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Caruso/@64.1472762,-21.9372139,17z/data=!3m1!4b1!4m6!3m5!1s0x48d674cd55210aa1:0xcf638379efd7b08e!8m2!3d64.1472762!4d-21.9372139!16s%2Fg%2F12qgww58s",
         "checkedAt": "2026-11-13T06:17:59.166506+00:00"
       }
@@ -4581,12 +4560,11 @@
       ],
       "kind": "冰岛海鲜／鱼锅",
       "meal": "进雷市时的用餐备选",
-      "summary": "雷市市中心的海鲜餐厅，招牌是直接连锅上桌、配黄油土豆与蔬菜的鱼锅。",
+      "summary": "连锅上桌的招牌鱼锅，配黄油土豆和蔬菜。",
       "description": [
-        "这里重点吃鱼锅：现做的鱼配土豆和蔬菜，连锅端上桌，适合两人分着尝不同鱼种。选择的是 Lækjargata 的雷市店，不是其他城市的同名分店。",
-        "菜单有北极红点鲑、鳕鱼、大西洋狼鱼与海鲜意面；鱼锅大多是浓郁的黄油或奶油风味。想吃清淡一点，可以点单时问当天鱼种与做法，乳制品过敏也应先告知。"
+        "Lækjargata 店有北极红点鲑、鳕鱼和大西洋狼鱼。多用黄油或奶油，乳制品过敏需提前说明。"
       ],
-      "route": "D13西返后，只有本来就进雷克雅未克、时间与路况允许时选用；不为用餐额外绕路。次日早班机，仍住凯夫拉维克。",
+      "route": "D13 西返途经雷市且路况允许时用餐，夜宿凯夫拉维克。",
       "address": "Lækjargata 6b, 101 Reykjavík, Iceland",
       "google": {
         "rating": 4.6,
@@ -4613,7 +4591,7 @@
           "干邑龙虾浓汤 · 3,990 ISK"
         ],
         "url": "https://dineout-sites-messinn.cdn.prismic.io/dineout-sites-messinn/abqrcbbci2UF6MEp_messinnMENUen.pdf",
-        "note": "菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://www.messinn.com/en",
       "sources": [
@@ -4670,7 +4648,7 @@
         "rank": 2,
         "checkedAt": "2026-11-13T06:17:59.166506+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“冰岛餐厅”截图：第2名，截图显示25%人推荐。该顺序仅代表本次点点回答，不代表平台固定榜单。",
+        "note": "点点截图 · 第 2 名，25% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -4683,7 +4661,7 @@
         "max": 16000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送消费区间，点单及酒水影响较大。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Messinn/@64.1465831,-21.9377267,17z/data=!3m1!4b1!4m6!3m5!1s0x48d60b2d5e1084f3:0xaa96132cf3b45ef7!8m2!3d64.1465831!4d-21.9377267!16s%2Fg%2F11byxgc8c4",
         "checkedAt": "2026-11-13T06:17:59.166506+00:00"
       }
@@ -4698,12 +4676,11 @@
       ],
       "kind": "冰岛菜／酒吧",
       "meal": "进雷市时的用餐备选",
-      "summary": "市中心的冰岛菜酒吧，鱼炖菜、慢炖羊小腿和本地啤酒适合暖身。",
+      "summary": "冰岛菜酒吧，主打焗烤鱼炖菜和慢炖羊小腿。",
       "description": [
-        "比正式餐厅更轻松的冰岛菜酒吧，适合想尝传统口味、又希望菜单里有炸鱼薯条这类熟悉选项的一餐。店内同时有餐食与酒吧氛围，厨房关闭后仍营业不代表还能点正餐。",
-        "Plokkfiskur 是把鱼与土豆等做成的家常鱼炖菜，这里做成焗烤版本，配黑麦面包与黄油。慢炖羊小腿配土豆泥、红卷心菜和啤酒酱，份量与风味都更适合冬天晚餐。"
+        "Plokkfiskur 用鱼和土豆焗烤，配黑麦面包与黄油。羊小腿配土豆泥、红卷心菜和啤酒酱。厨房比酒吧早关。"
       ],
-      "route": "D13西返后，只有本来就进雷克雅未克、时间与路况允许时选用；不为用餐额外绕路。次日早班机，仍住凯夫拉维克。",
+      "route": "D13 西返途经雷市且路况允许时用餐，夜宿凯夫拉维克。",
       "address": "Ingólfsstræti 1a, 101 Reykjavík, Iceland",
       "google": {
         "rating": 4.7,
@@ -4731,7 +4708,7 @@
           "本地啤酒（按当日酒单点选）"
         ],
         "url": "https://islenskibarinn.is/",
-        "note": "菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://islenskibarinn.is/",
       "sources": [
@@ -4799,7 +4776,7 @@
         "rank": 3,
         "checkedAt": "2026-11-13T06:17:59.166506+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“冰岛餐厅”截图：第3名，截图显示25%人推荐。该顺序仅代表本次点点回答，不代表平台固定榜单。",
+        "note": "点点截图 · 第 3 名，25% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -4812,7 +4789,7 @@
         "max": 6000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送消费区间，点单及酒水影响较大。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/%C3%8Dslenski+Barinn+-+The+Icelandic+Bar/@64.1469718,-21.933154,17z/data=!3m1!4b1!4m6!3m5!1s0x43812fcd8fbbeea9:0xb747b528932f1372!8m2!3d64.1469718!4d-21.933154!16s%2Fg%2F11b6s3d1c0",
         "checkedAt": "2026-11-13T06:17:59.166506+00:00"
       }
@@ -4827,12 +4804,11 @@
       ],
       "kind": "面包房／咖啡／早午餐",
       "meal": "进雷市时的白天备选",
-      "summary": "Laugavegur 主街的家族面包房，酸种面包、甜点和早午餐适合白天进城时选。",
+      "summary": "Laugavegur 主街的四代家族面包房。",
       "description": [
-        "传承到第四代的家族面包房，把传统面包工艺与现代早午餐放在一起。可以只买面包、糕点和咖啡，也可以坐下来吃三文鱼吐司、华夫饼或热食。",
-        "这家更适合早餐、早午餐或下午茶，18:00就关门。你们D13从霍芬长途西返，只有提早到达并本来就进雷市才考虑；不用为赶关门时间压缩沿途行程。"
+        "可外带酸种面包和糕点，堂食有三文鱼吐司和华夫饼。D13 白天进城才赶得上。"
       ],
-      "route": "D13西返后，只有本来就进雷克雅未克、时间与路况允许时选用；不为用餐额外绕路。次日早班机，仍住凯夫拉维克。",
+      "route": "D13 西返若提前抵达雷市，可在 18:00 前短停。",
       "address": "Laugavegur 36, 101 Reykjavík, Iceland",
       "google": {
         "rating": 4.6,
@@ -4859,7 +4835,7 @@
           "卡布奇诺 · 750 ISK"
         ],
         "url": "https://sandholt.is/en/our-menu",
-        "note": "菜品与价格以到店当日菜单为准。"
+        "note": ""
       },
       "website": "https://sandholt.is/en",
       "sources": [
@@ -4916,7 +4892,7 @@
         "rank": 4,
         "checkedAt": "2026-11-13T06:17:59.166506+00:00",
         "rankingSource": "user-supplied-diandian-screenshot",
-        "note": "来自用户提供的小红书 AI 点点“冰岛餐厅”截图：第4名，截图显示16%人推荐。该顺序仅代表本次点点回答，不代表平台固定榜单。",
+        "note": "点点截图 · 第 4 名，16% 推荐。",
         "evidence": [
           {
             "title": "用户提供的 AI 点点推荐截图",
@@ -4929,7 +4905,7 @@
         "max": 4000,
         "currency": "ISK",
         "basis": "Google Maps人均消费区间",
-        "note": "访客报送消费区间，点单及酒水影响较大。",
+        "note": "访客报送，可能含酒水。",
         "sourceUrl": "https://www.google.com/maps/place/Sandholt/@64.1450318,-21.9263398,17z/data=!3m1!4b1!4m6!3m5!1s0x48d674c7c735704b:0xa9e2be015da85d40!8m2!3d64.1450318!4d-21.9263398!16s%2Fg%2F1tfm67c4",
         "checkedAt": "2026-11-13T06:17:59.166506+00:00"
       }

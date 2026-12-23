@@ -10,8 +10,8 @@
       "days": [
         1
       ],
-      "summary": "石雕人像与车站大厅，抵达市中心后的建筑第一站。",
-      "route": "从住宿附近步行出发，再向北去Oodi；不需要为车站单独绕路。",
+      "summary": "花岗岩钟楼、拱窗与手托球灯的石像。",
+      "route": "从住处步行到车站，再向北去 Oodi。",
       "duration": "20–30分钟",
       "query": "Helsinki Central Railway Station",
       "source": {
@@ -59,8 +59,7 @@
         }
       ],
       "description": [
-        "中央车站由芬兰建筑师 Eliel Saarinen 设计，1919年启用，正处在芬兰独立后重新塑造国家形象的时期。厚重的花岗岩、钟楼与入口两侧手托球灯的石雕人物，让交通建筑也有了城市纪念碑般的存在感。",
-        "值得先退到广场看立面的对称与钟楼，再走近观察石材、拱形大窗和雕塑的比例。这里仍是日常通勤的车站：列车、来往的人群和大厅的尺度，比单独拍一张正面照更能说明赫尔辛基如何围绕铁路发展成现代城市。"
+        "Eliel Saarinen 设计，1919 年启用。从广场看对称立面，进大厅看列车和通勤人群。"
       ],
       "descriptionSources": [
         "https://paarautatieasema.fi/en/info/history",
@@ -71,7 +70,7 @@
         "lines": [
           "车站大厅每天 05:00–次日02:00。"
         ],
-        "note": "大厅内商店、餐厅各有自己的营业时间。",
+        "note": "站内商铺和餐厅各有营业时间。",
         "sourceUrl": "https://paarautatieasema.fi/palvelut",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -86,8 +85,8 @@
       "days": [
         1
       ],
-      "summary": "木质外立面、通透阅读层，是这次建筑线的优先项。",
-      "route": "行程写明抵达顺利时优先来这里；建议先看室内，再去参议院广场。",
+      "summary": "弧形木外墙、玻璃幕墙和起伏的顶棚。",
+      "route": "中央车站 → Oodi → 参议院广场。",
       "duration": "45–60分钟",
       "query": "Oodi Helsinki",
       "source": {
@@ -135,8 +134,7 @@
         }
       ],
       "description": [
-        "Oodi 由 ALA Architects 设计，将图书馆做成了面向所有人的公共空间。建筑以弯曲的木质外墙、通透的玻璃和起伏的顶棚，把传统阅读场所扩展成可以交流、创作、工作和休息的城市客厅。",
-        "三层空间的气氛各不相同：底层连接街道与活动，中层安排工作室和制作设施，顶层则是明亮安静的“书的天堂”。参观时可以沿楼层变化观察声音、光线与人的活动；最动人的地方，是一座标志性建筑仍然服务于普通人的日常生活。"
+        "ALA Architects 设计。底层连接街道，中层设创作工坊，顶层是采光充足的阅读区。"
       ],
       "descriptionSources": [
         "https://oodihelsinki.fi/en/what-is-oodi/architecture/"
@@ -146,7 +144,7 @@
         "lines": [
           "周一至周五 08:00–21:00；周六、周日 10:00–20:00。"
         ],
-        "note": "节假日另有安排；这是图书馆公共空间开放时间。",
+        "note": "公共区域开放时间，节假日另计。",
         "sourceUrl": "https://oodihelsinki.fi/en/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -159,8 +157,8 @@
       "name": "Temppeliaukio 岩石教堂",
       "score": 9.0,
       "days": [],
-      "summary": "岩壁、天窗和铜穹顶，建筑摄影很值得补选。",
-      "route": "在Oodi之后向西绕行，再回市中心；抵达日下午时间紧，建议替换部分逛街，不与所有建筑叠加。",
+      "summary": "天然岩壁、铜穹顶和环形天窗。",
+      "route": "从 Oodi 向西绕行，维修期间只看外观。",
       "duration": "45–60分钟",
       "query": "Temppeliaukio Church Lutherinkatu 3 Helsinki",
       "source": {
@@ -197,8 +195,7 @@
         }
       ],
       "description": [
-        "岩石教堂由 Timo 与 Tuomo Suomalainen 兄弟设计，1969年落成。设计没有在岩丘上堆叠传统教堂的体量，而是直接进入天然基岩，以粗粝石壁、铜质穹顶和环形天窗组织礼拜空间。",
-        "它的吸引力来自材料与光线：白天的自然光沿屋顶边缘落下，铜顶和岩壁在不同角度呈现细微的颜色变化。这里也是实际使用的教堂和音乐场所，停下来听一会儿空间里的声音，往往比匆忙走一圈更能体会它的安静与包裹感。"
+        "Suomalainen 兄弟把教堂凿进基岩，1969 年落成。天窗沿穹顶边缘引入自然光。"
       ],
       "descriptionSources": [
         "https://www.temppeliaukionkirkko.fi/uutiset/temppeliaukionkirkkoviettaa50-vuotispaiviaanjuhlaviikoin?asiasana=reference%3AwtFvUhSVt"
@@ -206,9 +203,9 @@
       "descriptionCheckedAt": "2026-11-11",
       "openingHours": {
         "lines": [
-          "2027.1.11–5.31 闭馆维修，你们2月6日到访时无法进入教堂大厅。"
+          "2027 年 1 月 11 日至 5 月 31 日闭馆维修。"
         ],
-        "note": "官网公告6月1日重新开放；不要按平时开放时间安排室内参观。",
+        "note": "官网公告 6 月 1 日重新开放。",
         "sourceUrl": "https://www.helsinginseurakunnat.fi/en/temppeliaukionkirkko/uutiset/temppeliaukionkirkonremontti11.1.-31.5.2027temppeliaukiochurchsrenovations11.1.-31.5.2027",
         "checkedAt": "2026-11-11",
         "status": "closed-during-trip"
@@ -221,8 +218,8 @@
       "name": "Amos Rex／Lasipalatsi 广场",
       "score": 8.0,
       "days": [],
-      "summary": "起伏的广场与艺术空间，适合喜欢当代建筑的人。",
-      "route": "岩石教堂回市中心时可顺看广场；室内展览另留时间，和岩石教堂择一深入。",
+      "summary": "广场起伏的小丘是地下展厅的采光窗。",
+      "route": "从岩石教堂回市中心时经过，入馆看展另留时间。",
       "duration": "外观20分钟／展览1–1.5小时",
       "query": "Amos Rex Helsinki",
       "source": {
@@ -276,8 +273,7 @@
         }
       ],
       "description": [
-        "Amos Rex 把当代展厅藏在广场地下，2018年开放的新空间与1936年的 Lasipalatsi 及 Bio Rex 影院连接在一起。广场上鼓起的小丘与圆形采光窗，正是地下美术馆在城市地面留下的痕迹。",
-        "这里适合看新旧建筑如何共处：低矮、横向展开的旧建筑，与可供人停留的起伏广场形成对照。即使不看展，也能绕着采光口观察坡面、窗框和行人的比例；它让艺术馆的入口从一扇门，延伸成一片可以使用的公共空间。"
+        "2018 年开放的美术馆与 1936 年的 Lasipalatsi 和 Bio Rex 影院相连。"
       ],
       "descriptionSources": [
         "https://www.museot.fi/fi/museot/amos-rex",
@@ -288,7 +284,7 @@
         "lines": [
           "周一、周三至周五 11:00–20:00；周六、周日 11:00–17:00；周二闭馆。"
         ],
-        "note": "这是室内展馆时间；Lasipalatsi 广场不受展馆开馆时间限制，换展期间可能闭馆。",
+        "note": "展馆换展期间可能闭馆，广场不受限。",
         "sourceUrl": "https://amosrex.fi/en/about-us/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -303,8 +299,8 @@
       "days": [
         1
       ],
-      "summary": "白色教堂与开阔广场，是最经典的城市外观机位。",
-      "route": "接在Oodi之后，沿市中心向东走到广场，再南下Esplanadi；现有行程主要看外观。",
+      "summary": "从广场拍白色柱廊、绿穹顶与台阶。",
+      "route": "从 Oodi 向东到广场，看完外观南下 Esplanadi。",
       "duration": "30–45分钟",
       "query": "Helsinki Cathedral Senate Square",
       "source": {
@@ -330,8 +326,7 @@
         }
       ],
       "description": [
-        "大教堂1852年启用，是 Carl Ludwig Engel 参与塑造的赫尔辛基新古典主义城市中心的重要部分。白色柱廊和绿色穹顶抬升在参议院广场之上，与周边建筑共同构成首都的代表性轮廓。",
-        "参观时可以把广场作为整体来看：台阶让教堂显得高远，广场上的人群又把纪念性建筑拉回日常尺度。冬季浅色天空、积雪与白色立面容易融在一起，反而更适合观察穹顶、柱子和阴影的细部，而不只是追求一张蓝天下的明信片。"
+        "教堂于 1852 年启用，是 Carl Ludwig Engel 参与设计的新古典主义街区地标。"
       ],
       "descriptionSources": [
         "https://helsingintuomiokirkko.fi/en/index/historyofthecathedral.html",
@@ -342,7 +337,7 @@
         "lines": [
           "官网按周公布参观时段；当前参考：周一至周五 09:00–18:00、周六 09:00–17:00、周日 12:00–17:00。"
         ],
-        "note": "2027年2月6日的具体时段尚未公布，教会活动可能调整；广场外观与室内参观分开安排。",
+        "note": "2 月 6 日时段待公布，教会活动可能影响入内。",
         "sourceUrl": "https://helsingintuomiokirkko.fi/en/index/uusipaataso.html",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -357,8 +352,8 @@
       "days": [
         1
       ],
-      "summary": "街道尺度、橱窗和芬兰设计店，适合边走边拍。",
-      "route": "从大教堂南下进入Esplanadi；按喜好挑店，别为了打卡把整段商业街走完。",
+      "summary": "林荫步道两侧有雕塑、咖啡馆和芬兰设计店。",
+      "route": "从大教堂向南步行，沿商业街往港口走。",
       "duration": "45–90分钟",
       "query": "Esplanadi Helsinki",
       "source": {
@@ -412,8 +407,7 @@
         }
       ],
       "description": [
-        "Esplanadi 是赫尔辛基市中心一条具有鲜明公共生活气息的绿带，连接商业街区与港口方向。林荫步道、雕塑、临街咖啡馆和设计商店，把这座城市重视散步与日常停留的一面放在同一条路线上。",
-        "冬天少了枝叶遮挡，更容易看到街道两侧建筑的窗饰、屋顶线和店面尺度。可以把它当作观察芬兰设计如何进入生活的地方：从橱窗中的织物、玻璃器皿到街角家具，留意材料与颜色的搭配，比只记住几个品牌名字更有意思。"
+        "冬天能看清屋顶线和窗饰，橱窗里有织物、玻璃器皿和家具。"
       ],
       "descriptionSources": [
         "https://materialbank.myhelsinki.fi/deployedFiles/9dc1fd73bd6dd81511860317734d2a74.pdf"
@@ -427,8 +421,8 @@
       "name": "Suomenlinna 芬兰堡",
       "score": 7.5,
       "days": [],
-      "summary": "海上堡垒与海岛步道，适合多住一天时慢逛。",
-      "route": "从市中心码头乘船往返；你们只有抵达日下午，二月不建议硬塞进当前路线。",
+      "summary": "海岛要塞，城墙和炮位之间仍有居民区。",
+      "route": "市中心码头乘船往返，另留一天时再去。",
       "duration": "至少半天，含船程",
       "query": "Suomenlinna Helsinki",
       "source": {
@@ -482,8 +476,7 @@
         }
       ],
       "description": [
-        "芬兰堡的历史跨越瑞典、俄罗斯与独立芬兰三个时期。它最初作为海上防御体系建设，城墙、炮位、船坞和营房分布在岛屿之间，今天作为世界遗产保留着军事设施与居住社区并存的面貌。",
-        "这里适合沿海岸慢走，理解堡垒为什么要依托岛屿、狭窄水道和视野来布置。冬季的海风、石墙和安静的街巷，会让防御工事显得格外朴素；岛上仍有人生活，游览时可以把城墙与住宅之间的转换也当作这段历史的一部分。"
+        "这处世界遗产经历瑞典、俄罗斯和独立芬兰三个时期。沿岸可见船坞、营房与狭窄水道。"
       ],
       "descriptionSources": [
         "https://suomenlinna.fi/en/explore/history/"
@@ -493,7 +486,7 @@
         "lines": [
           "游客中心冬季每天 10:00–16:00（2026.9.28–2027.5.16）。"
         ],
-        "note": "此时间仅指游客中心，不是整个岛屿或各博物馆的开放时间；展馆需分别核对。",
+        "note": "仅限游客中心，各博物馆单独开放。",
         "sourceUrl": "https://palvelukartta.hel.fi/en/unit/57691",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -508,8 +501,8 @@
       "days": [
         3
       ],
-      "summary": "海湾尽头的雪峰与小渔村，适合开场拍峡湾。",
-      "route": "2 月 8 日 08:30 从 EIRA 出发，预计 09:40 抵达峡湾。10:50 原路返城，预计 11:35 到 Fjellet P-hus，12:40 在 Prostneset 集合。",
+      "summary": "鲸岛峡湾尽头的雪峰、码头与渔村。",
+      "route": "08:30 离开 EIRA，约 09:40 到。10:50 折返，约 11:35 到 Fjellet P-hus，12:40 在 Prostneset 集合。",
       "duration": "停留约 70 分钟",
       "query": "Ersfjordbotn Norway",
       "source": {
@@ -547,8 +540,7 @@
         }
       ],
       "description": [
-        "Ersfjordbotn 位于 Kvaløya 岛的峡湾尽头，山体从海水两侧陡然抬起，村落则落在较平缓的岸边。这里适合直观理解北挪威聚落与地形的关系：有限的平地、连接海湾的道路，以及始终在生活视野中的山和海。",
-        "二月可以留意雪线、岩壁与海面的层次，远处山峰负责构成轮廓，近处码头和房屋则带出人的尺度。它的价值更接近一次短暂的海岸停留，天气、云层和水面的细小变化，会让同一个方向在短时间里呈现不同气氛。"
+        "从海湾拍雪线、岩壁和倒影，用近处的房屋做前景。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/getting-around"
@@ -562,8 +554,8 @@
       "name": "Sommarøy 夏日岛",
       "score": 8.0,
       "days": [],
-      "summary": "海岛、桥梁和白沙海湾，画面与深峡湾不同。",
-      "route": "在Ersfjordbotn这一段继续向西才会到，明显增加驾驶；建议替换当日市区活动，不能视为顺路短停。",
+      "summary": "白沙海湾、低矮渔屋和跨海桥。",
+      "route": "从 Ersfjordbotn 继续向西，需另留车程，避开驯鹿团集合时间。",
       "duration": "至少半天，含绕行",
       "query": "Sommaroy Norway",
       "source": {
@@ -616,8 +608,7 @@
         }
       ],
       "description": [
-        "Sommarøy 是特罗姆瑟外海的渔业社区，名字与过去夏季使用岛屿的历史有关。浅色沙滩、低矮房屋、桥梁与开阔海面，使它呈现出与深切峡湾不同的海岛景观；“夏日岛”这个名字并不意味着冬季温暖。",
-        "可以把海滩与港口放在一起看：一边是浅滩和远山，一边是仍在工作的船只与海岸生活。冬天的色彩通常更克制，白沙、积雪和蓝灰色海水的差别很细，适合放慢脚步观察，而不必把每一处海湾都当成单独的打卡点。"
+        "岛名源于过去的夏季用岛传统。冬季可在港口拍白沙、积雪和蓝灰色海水。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/region/kvaloya-sommaroy"
@@ -633,8 +624,8 @@
       "days": [
         2
       ],
-      "summary": "俯瞰海峡、城市与大桥，日落蓝调是重点。",
-      "route": "2 月 7 日观赛后从 Fjellet P-hus 取车。下站 Solliveien 12 目前不可停车，使用 Solstrandvegen 30 临时停车场，出发前复核调整。",
+      "summary": "日落后从山顶俯瞰海峡、大桥和沿岸灯光。",
+      "route": "观赛后从 Fjellet P-hus 取车。下站 Solliveien 12 暂不可停车，改停 Solstrandvegen 30，出发前复核。",
       "duration": "1.5–2.5小时",
       "query": "Fjellheisen Solliveien 12 Tromsdalen",
       "source": {
@@ -677,8 +668,7 @@
         }
       ],
       "description": [
-        "Fjellheisen 缆车于1961年开放，将城市与 Storsteinen 的高处平台连接起来。它与特罗姆瑟大桥建设的时代接近，反映了这座北方城市逐渐拓展交通与观景设施的过程，也让高山景观进入更广泛的城市生活。",
-        "山顶最值得看的，是岛城、大桥、海峡与远山之间的关系。白天能辨认城市布局，入夜后则变成沿岸灯光勾出的曲线；可以从同一位置观察这段变化，理解特罗姆瑟为何既像一座港城，又始终被大尺度的自然景观包围。"
+        "缆车于 1961 年开放，连接市区与 Storsteinen 观景台。可在同一机位拍白天和蓝调时刻。"
       ],
       "descriptionSources": [
         "https://www.fjellheisen.no/engelsk/about-us"
@@ -692,8 +682,8 @@
       "name": "北极大教堂 Ishavskatedralen",
       "score": 8.0,
       "days": [],
-      "summary": "三角形教堂轮廓，很适合和缆车组合看建筑。",
-      "route": "在缆车下山后、过桥返市区前补看外观即可；室内参观需要替换其他停留。",
+      "summary": "白色三角屋顶和玻璃立面隔海可见。",
+      "route": "缆车下山后、过桥返城前看外观。",
       "duration": "外观20–30分钟",
       "query": "Ishavskatedralen Tromsdalen",
       "source": {
@@ -735,8 +725,7 @@
         }
       ],
       "description": [
-        "通常所说的“北极大教堂”，实际是 Tromsdalen Church，由 Jan Inge Hovig 设计，1965年启用。屋顶两侧连续排列的白色构件，形成鲜明的三角轮廓，让它从海峡、大桥和城市不同方向都很容易辨认。",
-        "外观可以观察白色实体与玻璃立面的对比，室内则以 Victor Sparre 的彩色玻璃马赛克为重要看点。它的现代感并不依靠复杂装饰，而是来自重复结构、光线和清晰几何；与赫尔辛基的岩石教堂对照来看，会很有意思。"
+        "教堂又名 Tromsdalen Church，由 Jan Inge Hovig 设计，1965 年启用。室内有 Victor Sparre 的彩色玻璃马赛克。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/arctic-cathedral"
@@ -746,7 +735,7 @@
         "lines": [
           "官网2026年冬季常规参观时间 10:00–17:00；周三 13:00–14:00 暂停开放。"
         ],
-        "note": "2027年二月时段尚待官网公布；婚礼、葬礼等教会活动期间不接待游客。",
+        "note": "2027 年 2 月时段待公布，婚礼和葬礼等活动期间谢绝参观。",
         "sourceUrl": "https://ishavskatedralen.no/besok/apningstider-3/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -761,8 +750,8 @@
       "days": [
         2
       ],
-      "summary": "港湾、旧建筑与雪山背景，适合短走和晚餐前散步。",
-      "route": "缆车下山后返城，停Fjellet P-hus后步行；不把车开进狭窄港口找机位。",
+      "summary": "雪山下的老木屋、码头与防御土垒。",
+      "route": "缆车下山后返城，停 Fjellet P-hus，步行至港口。",
       "duration": "30–45分钟",
       "query": "Skansen Tromso",
       "source": {
@@ -810,8 +799,7 @@
         }
       ],
       "description": [
-        "Skansen 保存着特罗姆瑟早期历史的痕迹，既有旧防御土垒，也有城市中最早的一批木建筑。这里在特罗姆瑟1794年获得城市地位之前，就已与海关及港口管理有关。",
-        "与热闹街道相比，这片低矮木屋和近海空间更适合慢看。可以留意房屋朝向、码头与海面的距离，再把目光转向远处山峰：特罗姆瑟的城市故事，最初是围绕海上交通、交易和北方资源逐渐展开的。"
+        "特罗姆瑟 1794 年建市前，这里已承担海关和港口管理职能。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/learn-about-history-tromso"
@@ -825,8 +813,8 @@
       "name": "Polarmuseet 极地博物馆",
       "score": 7.5,
       "days": [],
-      "summary": "用室内展览了解极地探险，是风雪天的替换项。",
-      "route": "就在Skansen一带，适合替换港口散步或低云时的缆车；不要额外压缩驯鹿团集合时间。",
+      "summary": "极地探险展，风雪天的室内备选。",
+      "route": "位于 Skansen 附近，可替换港口散步或低云时的缆车。",
       "duration": "1–1.5小时",
       "query": "Polarmuseet Tromso",
       "source": {
@@ -879,8 +867,7 @@
         }
       ],
       "description": [
-        "极地博物馆讲述特罗姆瑟作为北极门户的历史，内容涉及越冬捕猎、极地航行，以及阿蒙森、南森等人的探险故事。展览把宏大的远征叙事放回船舶、装备和个人生活的具体细节中。",
-        "参观时可以关注人如何在极端环境中工作、等待和协作，也留意捕猎贸易背后的资源利用历史。看完再回到港口，船只、仓库和海岸线会有不同的意义：这里曾经是出发、补给与重返陆地的地方。"
+        "通过船舶、装备和生活用品了解越冬捕猎、北极航行及阿蒙森和南森的探险。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/learn-about-history-tromso"
@@ -890,7 +877,7 @@
         "lines": [
           "每天 10:00–18:00。"
         ],
-        "note": "5月1日、5月17日闭馆；2027年二月若有临时调整，以官网当周公告为准。",
+        "note": "5 月 1 日、17 日闭馆，临时调整见当周公告。",
         "sourceUrl": "https://en.uit.no/tmu/polarmuseet/planlegg",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -903,8 +890,8 @@
       "name": "Charlottenlund 雪地公园",
       "score": 8.0,
       "days": [],
-      "summary": "靠近市区的雪林公园，可沿步道短途散步。",
-      "route": "本次未安排。若临时前往，使用公园标示停车位，遵守步道分区指引。",
+      "summary": "市区附近的林间雪地步道。",
+      "route": "停在公园标示车位，按步道分区行走。",
       "duration": "1.5–2小时",
       "query": "Charlottenlund aktivitets og friluftspark Tromso",
       "source": {
@@ -919,7 +906,7 @@
         }
       ],
       "description": [
-        "Charlottenlund 是特罗姆瑟岛上的户外公园。林间步道紧邻住宅区，冬天可以看到当地居民在家门口进行雪地运动。"
+        "公园紧邻住宅区，冬天常有居民练习雪上运动。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/no/topp-8-turer-til-fots-ski-truger"
@@ -935,8 +922,8 @@
       "days": [
         3
       ],
-      "summary": "在海港边泡桑拿，和白天雪地活动形成很好的收尾。",
-      "route": "驯鹿活动返城后去；现有行程有安排但不等于已经订位，时段需另确认。",
+      "summary": "浮动桑拿里能看山海和港口灯光。",
+      "route": "驯鹿团返城后到 Skippergata 1C，时段需另订。",
       "duration": "1–1.5小时",
       "query": "Pust Tromso",
       "source": {
@@ -956,8 +943,7 @@
         }
       ],
       "description": [
-        "Pust 把桑拿放在特罗姆瑟的历史海港中，让热气、海水和城市灯光出现在同一个空间。其不同桑拿的造型分别借鉴北极大教堂和萨米 lavvo 帐篷的形态，把地方建筑意象带进当代休闲体验。",
-        "可以留意木质室内、窗外山峰与海面之间的对比：岸上的城市仍在运转，桑拿里却呈现另一种节奏。这里适合体会北方生活中人与水、寒冷和温暖的关系；海水浸浴只是可选体验，并不是理解这段海港生活的必要条件。"
+        "建筑造型取自北极大教堂和萨米 lavvo 帐篷。可自选海水浸浴。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/pust-sauna"
@@ -967,7 +953,7 @@
         "lines": [
           "每天 06:00–23:00。"
         ],
-        "note": "全年营业，需按实际预订的桑拿时段到场。",
+        "note": "全年营业，按预订时段入场。",
         "sourceUrl": "https://www.pust.io/priser/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -982,8 +968,8 @@
       "days": [
         5
       ],
-      "summary": "山峰与峡湾的层次，是塞尼亚最值得保留的摄影主题。",
-      "route": "从Fjordgård方向跟冬季向导走Hesten观景路线，不是攀登Segla；雪况不合适时由向导改线或取消。",
+      "summary": "从 Hesten 一侧拍 Segla 峭壁和峡湾。",
+      "route": "从 Fjordgård 自主徒步，不登 Segla。强风、结冰或雪崩风险高时改逛村庄和海岸。",
       "duration": "含交通与装备预留4–6小时",
       "query": "Hesten trailhead Fjordgard Norway",
       "source": {
@@ -1002,8 +988,7 @@
         }
       ],
       "description": [
-        "Segla 是塞尼亚最容易辨认的山体之一，陡直岩壁从峡湾上方抬起；从 Hesten 一侧观察，才能获得许多照片中那种完整侧面。吸引人的不只是山峰本身，还有它与峡湾、村落之间强烈的高差。",
-        "可以把这处景观看成理解塞尼亚地形的一扇窗口：海岸线很近，高山却立刻变得陡峭。二月的雪会改变路径与山体轮廓，本次应把实际能到达的安全观景位置作为体验重点，而不把夏季山顶照片当作必须复制的画面。"
+        "山脚的海岸和村落衬出高差。二月按雪况、天光和体力折返。"
       ],
       "descriptionSources": [
         "https://www.visittromso.no/region/senja"
@@ -1016,9 +1001,11 @@
       "group": "塞尼亚 · 海岸支线",
       "name": "Mefjordvær 渔村",
       "score": 8.0,
-      "days": [],
-      "summary": "雪山下的渔港，适合不徒步时轻松看海。",
-      "route": "可放在Fjordgård之后或次日海岸线上，但属于支线；长途去Fredvang当天应减少其他停留。",
+      "days": [
+        6
+      ],
+      "summary": "雪山脚下的彩色木屋、渔船和防波堤。",
+      "route": "塞尼亚海岸支线，从 Ersfjordstranda 前往，长途转场前可略过。",
       "duration": "30–45分钟，另加支线车程",
       "query": "Mefjordvaer Senja Norway",
       "source": {
@@ -1043,8 +1030,7 @@
         }
       ],
       "description": [
-        "Mefjordvær 是塞尼亚面向海洋的一处渔村，木屋、码头和船只集中在山脚的狭窄海岸带。村落与群山贴得很近，能清楚看到北方沿海社区如何利用有限的平地组织生活。",
-        "这里适合看房屋与港湾的组合，而不是只追逐某一座山。雪天的屋顶、系泊绳索、码头边缘和窗里的灯光，都是很有温度的细节；远景表现塞尼亚的粗犷，近景则更能讲出有人居住的海岸是什么样子。"
+        "渔港挤在狭窄岸线上，近处可拍系泊绳、积雪屋顶和窗灯。"
       ],
       "descriptionSources": [
         "https://www.nasjonaleturistveger.no/en/routes/senja/"
@@ -1060,8 +1046,8 @@
       "days": [
         6
       ],
-      "summary": "沙滩与雪山相接，适合从开阔海岸拍山体。",
-      "route": "按现有海岸线先到这里，再去Tungeneset、Bergsbotn；当天转场很长，只在路况允许时短停。",
+      "summary": "白沙滩两侧是陡峭雪山。",
+      "route": "从 Tungeneset 到海滩，路况允许再去 Mefjordvær。",
       "duration": "20–30分钟",
       "query": "Ersfjordstranda Senja Norway",
       "source": {
@@ -1076,8 +1062,7 @@
         }
       ],
       "description": [
-        "Ersfjordstranda 是塞尼亚 Ersfjord 海湾中的沙滩，与特罗姆瑟附近的 Ersfjordbotn 并不是同一地点。开阔滩面两侧立着陡峭山体，海湾像一个把山、海与天空收进来的天然框景。",
-        "它能让自驾的节奏从连续山路短暂转到平坦海岸。冬季可以观察浪线、雪覆盖的沙面与山脊之间的比例；低角度光线下，原本细微的地表纹理会更明显，也很适合用人物远景呈现环境尺度。"
+        "这里在塞尼亚的 Ersfjord 湾，和鲸岛 Ersfjordbotn 分属两地。低角度光线能拍出雪和沙的纹理。"
       ],
       "descriptionSources": [
         "https://www.nasjonaleturistveger.no/en/routes/senja/"
@@ -1093,8 +1078,8 @@
       "days": [
         6
       ],
-      "summary": "海面与锯齿状山峰，是沿海公路的代表画面。",
-      "route": "接在Ersfjordstranda之后，从官方观景点看山；冬季只走开放且无结冰风险的区域。",
+      "summary": "木栈道尽头可看 Okshornan 锯齿状山峰。",
+      "route": "Bergsbotn → Tungeneset → Ersfjordstranda。冬季只走开放且未结冰的路段。",
       "duration": "20–40分钟",
       "query": "Tungeneset Senja Norway",
       "source": {
@@ -1131,8 +1116,7 @@
         }
       ],
       "description": [
-        "Tungeneset 位于 Steinsfjord 与 Ersfjord 之间的海岬，是挪威国家风景路线将建筑介入海岸景观的代表性停靠点。木栈道沿裸露岩石展开，把视线引向海面及 Okshornan 锯齿状山峰。",
-        "这里值得看的既有远处山形，也有脚下栈道如何顺应地形。可以比较木材、岩石、积雪和海水的不同表面，再选择一个简单的构图；建筑没有抢走自然的主角位置，而是让短暂停车也成为一段有方向的观看过程。"
+        "这座海岬位于 Steinsfjord 和 Ersfjord 之间，栈道顺着裸岩伸向海边。"
       ],
       "descriptionSources": [
         "https://www.nasjonaleturistveger.no/en/routes/senja/tungeneset/"
@@ -1148,8 +1132,8 @@
       "days": [
         6
       ],
-      "summary": "从高处看峡湾弯曲的岸线，适合很短的观景停留。",
-      "route": "海岸线最后一站，之后经主干道前往Fredvang；上午三站择1–2处，不全停也不影响主线。",
+      "summary": "从高处俯瞰弧形海岸、峡湾和村落。",
+      "route": "塞尼亚海岸线首站，下一站 Tungeneset。",
       "duration": "15–25分钟",
       "query": "Bergsbotn viewpoint Senja Norway",
       "source": {
@@ -1164,8 +1148,7 @@
         }
       ],
       "description": [
-        "Bergsbotn 观景台位于能俯瞰峡湾与村落的山坡上，由 Code arkitektur 设计，平台长约44米。它属于挪威国家风景路线，通过一条延伸出去的步行空间，把道路边缘变成有停留感的观景位置。",
-        "走到平台不同位置，近处栏杆、峡湾弧线与层叠山体的关系会逐渐变化。这里适合看整体地形，而不必把画面塞满细节；冬季村落与道路在雪地中留下的细线，也能说明居民如何在巨大的自然尺度里生活。"
+        "Code arkitektur 设计的观景台长约 44 米，平台向峡湾伸出。"
       ],
       "descriptionSources": [
         "https://www.nasjonaleturistveger.no/en/routes/senja/bergsbotn/"
@@ -1181,8 +1164,8 @@
       "days": [
         7
       ],
-      "summary": "桥梁连接海湾与村落，住在这里可以从容看晨光。",
-      "route": "前一晚抵达只办理入住；次日早上出发南下Hamnøy，不为了桥上照片临停行车道。",
+      "summary": "两座弧形桥连接小岛、浅滩和村庄。",
+      "route": "从 Ramberg 南下往 Hamnøy，只停合法停车点，勿在桥上或车道临停。",
       "duration": "20–40分钟",
       "query": "Fredvang bridges Lofoten Norway",
       "source": {
@@ -1213,8 +1196,7 @@
         }
       ],
       "description": [
-        "Fredvang 一带的桥梁跨过低矮海岛与水道，将村落与罗弗敦的公路系统连接起来。与雷讷一带高山紧贴海湾的景象相比，这里的桥、浅水和较舒展的地形，带来更明显的道路旅行感。",
-        "可以留意桥梁曲线如何把分散的陆地串起来，远山又如何成为背景。冬天适合从合法停靠点寻找道路与海岸的交汇，不必把跨桥本身变成停留；照片里若保留一些平地和村屋，往往更能表现岛屿之间真实的距离。"
+        "从岸边看公路绕过海湾，把村屋和远山一起拍进画面。"
       ],
       "descriptionSources": [
         "https://www.nasjonaleturistveger.no/en/routes/lofoten/"
@@ -1230,8 +1212,8 @@
       "days": [
         7
       ],
-      "summary": "红屋、雪峰与海面，是罗弗敦最典型的画面之一。",
-      "route": "从Fredvang南下先到Hamnøy，再去Sakrisøy和Reine；使用指定停车处后步行找机位。",
+      "summary": "红色渔屋、礁石和雪峰同框。",
+      "route": "Fredvang → Hamnøy → Sakrisøy。停指定车位后步行拍摄。",
       "duration": "30–45分钟",
       "query": "Hamnoy Lofoten Norway",
       "source": {
@@ -1268,8 +1250,7 @@
         }
       ],
       "description": [
-        "Hamnøy 的渔屋与港口源于罗弗敦长期的季节性捕鱼和鱼货加工。今天许多渔屋转作住宿，但这类沿岸建筑最初服务于渔民与渔业劳动，红色木屋与陡峭山峰组成的风景，也有明确的生计背景。",
-        "桥附近的经典视角将房屋压在山脚与海面之间，适合观察建筑怎样适应有限的岸线。除了拍整体，也可以看栈桥、屋脚和船只的细节；把它当作仍有生活与工作的地方，会比单纯把渔屋当成布景更容易读懂罗弗敦。"
+        "这些木屋曾服务于季节性捕鱼和鱼货加工，许多已改成旅宿。桥边能拍到栈桥、屋脚和船只。"
       ],
       "descriptionSources": [
         "https://rorbuer.no/history/"
@@ -1285,8 +1266,8 @@
       "days": [
         7
       ],
-      "summary": "黄色木屋与山峰，色彩和Hamnøy很不一样。",
-      "route": "位于Hamnøy与Reine之间，适合沿同一条主线短停；别进入住客私人露台拍摄。",
+      "summary": "小岛上的黄色渔屋与蓝灰色海水相映。",
+      "route": "Hamnøy 和 Reine 之间，勿进入住客私人露台。",
       "duration": "20–40分钟",
       "query": "Sakrisoy Lofoten Norway",
       "source": {
@@ -1334,8 +1315,7 @@
         }
       ],
       "description": [
-        "Sakrisøy 位于 Hamnøy 与 Reine 之间的小岛上，以黄色木建筑和紧凑的临海布局形成鲜明辨识度。它与周边村落共同呈现雷讷峡湾的海岸生活：房屋、道路、食品与海洋彼此靠得很近。",
-        "可以把这里与前后两处村落对照来看，留意不同颜色的木墙如何回应阴天、雪地和蓝灰色海水。岛很小，适合用短时间慢看一两组建筑关系；保留海面与山峰之间的空隙，通常比只贴近一栋房屋更能表现地点的特点。"
+        "木屋沿海岸紧密排列，远景可同时拍到雪山与海湾。"
       ],
       "descriptionSources": [
         "https://sakrisoy.no/"
@@ -1351,8 +1331,8 @@
       "days": [
         7
       ],
-      "summary": "层叠山峰环绕海湾，村落散步已经很有画面感。",
-      "route": "南下段到这里后折返向北；当前不安排冬季攀登Reinebringen。",
+      "summary": "层叠雪峰环绕渔港，沿岸可拍倒影。",
+      "route": "从 Sakrisøy 南下，沿岸散步，冬季不登 Reinebringen。",
       "duration": "45–60分钟",
       "query": "Reinehalsen Lofoten Norway",
       "source": {
@@ -1389,8 +1369,7 @@
         }
       ],
       "description": [
-        "Reine 由桥梁和道路串起的一组岛屿构成，一侧面向 Vestfjord，另一侧深入被高山围合的 Reinefjord。它不仅是著名风景地，也是仍然与鱼货接收、加工及港口生活相联系的社区。",
-        "这里可以从海岸的多个方向观察同一片山峰与聚落，体会峡湾空间如何随着行进而变化。二月的灯光、渔船和雪线很适合一起入镜；与其只追求高处俯瞰，不如在海平面上看道路、桥与房屋怎样连接成完整的村落。"
+        "桥梁串起 Vestfjord 和 Reinefjord 之间的群岛，港内仍有鱼货接收和加工设施。"
       ],
       "descriptionSources": [
         "https://visitlofoten.com/en/destination/reine/"
@@ -1403,9 +1382,11 @@
       "group": "罗弗敦 · 最南端支线",
       "name": "Å 渔村",
       "score": 8.0,
-      "days": [],
-      "summary": "传统渔村与海岸，适合想继续看最南端的人。",
-      "route": "从Reine继续往南，再原路北返；若增加这站，应删掉部分下午海滩，别影响斯沃尔维尔入住。",
+      "days": [
+        7
+      ],
+      "summary": "E10 南端的渔村，保留着木制鱼干架。",
+      "route": "从 Reine 继续南下，原路返回 Ballstad。时间紧就缩短海滩停留。",
       "duration": "45–60分钟，另加往返车程",
       "query": "A village Lofoten Norway",
       "source": {
@@ -1447,8 +1428,7 @@
         }
       ],
       "description": [
-        "Å 保留着理解罗弗敦渔村生活的线索，渔村博物馆与鱼干主题展示，让房屋、生产设施和海上贸易的故事联系起来。鱼干曾是罗弗敦连接挪威其他港口与欧洲市场的重要商品。",
-        "在这里适合把注意力从山海大景转向小尺度：码头、仓房、渔屋与加工空间分别承担什么功能。即使只是沿村落步行，也可以通过建筑之间的距离与方向，想象繁忙捕鱼季中鱼货上岸、处理和运输的连续过程。"
+        "沿码头可见仓房、渔屋和加工场。渔村博物馆与鱼干展介绍罗弗敦和欧洲的鱼干贸易。"
       ],
       "descriptionSources": [
         "https://visitlofoten.com/en/the-history-of-lofoten/"
@@ -1464,8 +1444,8 @@
       "days": [
         7
       ],
-      "summary": "白沙、雪山与海湾，和渔村照片形成变化。",
-      "route": "Reine折返后向北经过，按现有行程与Skagsanden择一；天气好可多停，差时直接北上。",
+      "summary": "Jusnesvika 湾的开阔白沙滩与雪山。",
+      "route": "Skagsanden → Ramberg → Fredvang。时间紧时两处海滩择一。",
       "duration": "20–40分钟",
       "query": "Rambergstranda Lofoten Norway",
       "source": {
@@ -1507,8 +1487,7 @@
         }
       ],
       "description": [
-        "Rambergstranda 位于 Jusnesvika 海湾，浅色沙滩与周边山峰构成罗弗敦极具辨识度的海岸景观。国家风景路线以简洁的木质步道连接沙滩，让公路旁的停靠转为步行观看。",
-        "冬季白沙与积雪的界线可能很淡，真正有层次的是浪线、海水和远山。这里适合留出较多天空或滩面，让画面呼吸；与邻近渔村搭配，会更容易看到罗弗敦既有密集的港口生活，也有这样开阔安静的海岸。"
+        "木步道连通公路和海滩。冬天白沙融入积雪，可用浪线勾出岸边轮廓。"
       ],
       "descriptionSources": [
         "https://www.nasjonaleturistveger.no/en/routes/lofoten/rambergstranda/"
@@ -1524,8 +1503,8 @@
       "days": [
         7
       ],
-      "summary": "沙滩纹理与雪山倒影，适合低机位海岸摄影。",
-      "route": "沿E10北返时停留，与Ramberg同属海岸选择；只在远离浪线的区域构图。",
+      "summary": "深浅沙纹、湿沙和雪山倒影。",
+      "route": "从 E10 进入，下一站 Ramberg，构图时远离浪线。",
       "duration": "30–45分钟",
       "query": "Skagsanden beach Lofoten Norway",
       "source": {
@@ -1567,8 +1546,7 @@
         }
       ],
       "description": [
-        "Skagsanden 是罗弗敦面向外海的沙滩，特别适合观察水流在深浅不同的沙粒间留下的纹理。它的看点较少依赖单独一座建筑，而在于近处滩面与远处山体能够同时进入视野。",
-        "冬季可以把它当成一次“看地表”的停留：细小纹路、薄水反光、岸边石块，都能成为构图起点。天气与潮位会改变这些细节，因此不必执着于复制某张照片；先找到当前最清楚的纹理，再决定是否把远山放进去。"
+        "退潮后薄水能映出远山，适合低机位拍摄。"
       ],
       "descriptionSources": [
         "https://www.nasjonaleturistveger.no/en/routes/lofoten/"
@@ -1584,8 +1562,8 @@
       "days": [
         7
       ],
-      "summary": "完整的港湾聚落，适合喜欢木屋和渔村空间的人。",
-      "route": "现有行程已写为时间与支路条件允许时再加；需从E10拐入，别把它当零绕路停留。",
+      "summary": "港湾边完整的传统渔村建筑群。",
+      "route": "从 Ballstad 出发，经 E10 转入支路，路况差时略过。",
       "duration": "1–1.5小时，另加支线车程",
       "query": "Nusfjord Lofoten Norway",
       "source": {
@@ -1627,8 +1605,7 @@
         }
       ],
       "description": [
-        "Nusfjord 保存着较完整的传统渔村建筑群，港湾周围的渔屋与生产空间记录了罗弗敦依海而生的生活方式。相比在公路边远看几栋房屋，这里更适合把村落作为一个有功能联系的整体来理解。",
-        "可以留意仓房、临水建筑和山坡之间紧凑的布局：哪些地方方便船只靠岸，哪些空间用于储存与加工。冬天的低光会强化木墙、屋顶和水面的质感；它的吸引力也在于历史并未只留在展板上，而是体现在建筑的尺度与位置里。"
+        "木栈桥、老商店、仓房和渔屋紧靠山坡，沿岸可看到旧时储鱼和加工的空间。"
       ],
       "descriptionSources": [
         "https://visitlofoten.com/en/destination/nusfjord-lofotens-hidden-gem/"
@@ -1641,9 +1618,11 @@
       "group": "罗弗敦 · 海滩支线",
       "name": "Haukland／Uttakleiv 海滩",
       "score": 8.5,
-      "days": [],
-      "summary": "开阔海湾与山体，适合专注海岸摄影。",
-      "route": "北返经过Leknes一带时另走支线；建议替换Ramberg或Skagsanden，而不是再叠加一组海滩。",
+      "days": [
+        8
+      ],
+      "summary": "Haukland 的白沙湾与 Uttakleiv 的圆石海岸。",
+      "route": "从 Vik Beach 经 Haukland 去 Uttakleiv，再往 Henningsvær。",
       "duration": "1.5–2小时，含两处短停，不含绕行",
       "query": "Hauklandstranda Lofoten Norway",
       "source": {
@@ -1674,8 +1653,7 @@
         }
       ],
       "description": [
-        "Haukland 与 Uttakleiv 位于 Vestvågøy 的外海一侧，前者以较完整的沙湾见长，后者则把沙地、圆石与开阔海岸结合起来。周边也属于仍有放牧活动的文化景观，自然风景与土地使用并不是截然分开的。",
-        "把两处海滩连在一起看，可以比较同一片海岸如何因山体遮蔽、岸线和地表材料而呈现不同性格。冬季更适合关注浪的节奏、雪地边缘与远山，不必把夏季徒步线路或海边近水机位直接搬进二月行程。"
+        "两处海滩都在 Vestvågøy 外海一侧，周边仍有牧场。冬季留在远离海浪的岸边。"
       ],
       "descriptionSources": [
         "https://visitlofoten.com/en/topic/beaches-in-lofoten/",
@@ -1690,11 +1668,10 @@
       "name": "Svolvær 港口",
       "score": 8.5,
       "days": [
-        7,
         8
       ],
-      "summary": "渔船与港口灯光，适合住宿前后就近散步。",
-      "route": "第7晚住宿就在斯沃尔维尔；第8天经Henningsvær、Kabelvåg后回主线返程。",
+      "summary": "港湾里的渔船、灯光与远山。",
+      "route": "从 Henningsvær 回到主线，经斯沃尔维尔返特罗姆瑟。",
       "duration": "30–45分钟",
       "query": "Svolvaer harbour Norway",
       "source": {
@@ -1709,8 +1686,7 @@
         }
       ],
       "description": [
-        "Svolvær 是罗弗敦最大的城市，渔业、海产品加工、交通、旅游与艺术活动在这里交汇。港口的城市感比小渔村更明显，也能帮助理解群岛不只是分散的摄影地点，还有维系区域生活的服务与交易中心。",
-        "可以沿港湾看船只、旅馆、工作建筑与远山如何排列，再走入画廊或街道观察城市的另一面。冬天港口灯光与山脊线相互呼应，既适合作为途中停留，也适合用来对照前几天较安静的南部村落。"
+        "罗弗敦最大的城市，渔业、加工和交通集中于此，港口附近还有画廊。"
       ],
       "descriptionSources": [
         "https://visitlofoten.com/en/destination/svolvaer/"
@@ -1726,8 +1702,8 @@
       "days": [
         8
       ],
-      "summary": "港湾、桥梁与临海木屋，是北部渔村的重点。",
-      "route": "按现有行程次日上午从斯沃尔维尔前往，再回到主线去Kabelvåg；不当天重返Reine。",
+      "summary": "桥梁串起海岛渔屋、画廊和手工作坊。",
+      "route": "从 Ballstad 沿北部海岸前往，再回主线去斯沃尔维尔。",
       "duration": "45–75分钟",
       "query": "Henningsvaer Lofoten Norway",
       "source": {
@@ -1764,8 +1740,7 @@
         }
       ],
       "description": [
-        "Henningsvær 分布在 Austvågøya 南侧的多个小岛上，渔业曾推动聚落发展，如今仍可看到捕鱼季的码头活动。与此同时，画廊、手工作坊与小店让这里形成了鲜明的文化气氛。",
-        "这里值得看的是港口与街巷之间的转换，而不只是一处网上熟悉的俯拍机位。顺着岸线走，观察船只、鱼架、木建筑与艺术空间如何共存，会更容易理解一个传统渔村怎样逐渐成为既工作、又创作的地方。"
+        "渔村位于 Austvågøya 南侧。沿港口能看到鱼架、作业码头和海边足球场。"
       ],
       "descriptionSources": [
         "https://visitlofoten.com/en/destination/henningsvaer/"
@@ -1781,8 +1756,8 @@
       "days": [
         8
       ],
-      "summary": "传统港口的小尺度街景，适合返程前轻松短停。",
-      "route": "在Henningsvær之后北返短停；当天还要长途回特罗姆瑟，延误时优先跳过这一站。",
+      "summary": "传统渔港，老街上有渔屋和商人住宅。",
+      "route": "从 Henningsvær 北返时短停，赶时间就略过。",
       "duration": "20–30分钟",
       "query": "Kabelvag Lofoten Norway",
       "source": {
@@ -1824,8 +1799,7 @@
         }
       ],
       "description": [
-        "Kabelvåg 与中世纪北挪威的鱼干贸易有深厚联系，历史上的 Vágar 是重要的渔业与交易中心。村落周边的博物馆、教堂与艺术空间，使这里很适合补上罗弗敦风景背后的历史线索。",
-        "可以把它当作港口文化的一次慢阅读：过去渔民为何来到这里，渔屋、商人住宅与宗教建筑又怎样服务季节性人口。与 Svolvær 相比，这里更适合留意老街和建筑尺度，理解渔业如何塑造了北方聚落的社会生活。"
+        "中世纪的 Vágar 是鱼干贸易中心，周边保留着教堂、博物馆和艺术空间。"
       ],
       "descriptionSources": [
         "https://visitlofoten.com/reisemal/opplev-kabelvaag/"
@@ -1841,8 +1815,8 @@
       "days": [
         9
       ],
-      "summary": "落地取车后顺路短停，在教堂门口的秋千与高耸立面合影。",
-      "route": "D9约15:30从KEF取车点出发，约16:30–17:00拍教堂外观与门口秋千；随后约50–70分钟开往INNI。优先找Eiríksgata教堂侧的合法车位，收费按现场标识。面对教堂左侧找秋千；二月是否保留、开放以现场为准。若航班、取车延误或路况不佳，缩短或跳过。",
+      "summary": "用教堂高耸的立面作秋千合影背景。",
+      "route": "从市中心步行前往。若自驾，优先找 Eiríksgata 教堂侧合法车位，按标识缴费。",
       "duration": "约30分钟，外观与秋千拍照",
       "query": "Hallgrimskirkja Reykjavik Iceland",
       "source": {
@@ -1857,9 +1831,7 @@
         }
       ],
       "description": [
-        "Hallgrímskirkja 的建设跨越1945至1986年，名称纪念冰岛宗教诗人 Hallgrímur Pétursson。它既是雷克雅未克的重要城市地标，也是一座仍有礼拜和音乐活动的教堂。",
-        "可以从街道上远看它怎样成为方向标记，再走近观察连续竖向构件与中央塔楼的比例。冬季天空与浅色外墙容易形成克制的色调，适合留意结构和阴影；从建筑外观走入室内，也能感受纪念性尺度如何转为安静的公共空间。",
-        "拍照可先找门口秋千，以教堂立面作为背景。游客记录称秋千位于面向教堂的左侧，属于现场设施，冬季能否使用需到场确认；外观拍照不依赖登塔或室内开放时间。"
+        "教堂建于 1945–1986 年，为纪念诗人 Hallgrímur Pétursson 而得名。面对教堂左侧找秋千，冬季能否使用看现场。"
       ],
       "descriptionSources": [
         "https://visitreykjavik.is/service/hallgrimskirkja-church-tower",
@@ -1870,7 +1842,7 @@
         "lines": [
           "冬季教堂每天 10:00–17:00；塔楼最晚入场 16:45。"
         ],
-        "note": "礼拜、仪式和音乐会期间可能暂停教堂或塔楼参观；按当日公告复核。",
+        "note": "礼拜、仪式和音乐会可能暂停教堂或塔楼参观。",
         "sourceUrl": "https://www.hallgrimskirkja.is/en-gb/opnunartimar",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -1883,8 +1855,8 @@
       "name": "Reykjadalur 热河谷",
       "score": 7.0,
       "days": [],
-      "summary": "地热山谷的户外体验，适合专门留出徒步时间。",
-      "route": "住宿在Hveragerði附近，但热河并不等于下车即到；二月不建议接在落地取车后硬赶，替换次日上午才考虑。",
+      "summary": "地热山谷间的热泉、溪流和蒸汽。",
+      "route": "从 Hveragerði 附近徒步进入，需另留时间，落地日不赶路。",
       "duration": "半天",
       "query": "Reykjadalur trailhead Hveragerdi Iceland",
       "source": {
@@ -1915,8 +1887,7 @@
         }
       ],
       "description": [
-        "Reykjadalur 位于 Hveragerði 周边的地热山谷，蒸汽、热泉与溪流让地下热量变得可见。它展现的是冰岛地热环境较直接的一面，也让人更容易理解附近城镇为何与温泉和地热利用紧密相连。",
-        "可以留意蒸汽如何沿山坡出现，以及雪、裸露地面与流水之间的界线。这里的吸引力来自沿途变化，不只是最终的温热河段；二月应把雪况与实际可通行范围放在前面，不能把夏天轻松抵达的照片当作全年体验。"
+        "步道沿雪坡通往温热河段，冬季以雪况和实际通行范围为准。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/place/reykjadalur-valley"
@@ -1932,8 +1903,8 @@
       "days": [
         10
       ],
-      "summary": "裂谷地形与湖岸，适合把地质景观作为主题。",
-      "route": "2月15日07:15从INNI出发，晨光时段短逛P1／Hakið观景区与裂谷步道；约09:15继续东行。天光或路况不佳时缩短／跳过，优先下午双瀑布。",
+      "summary": "沿裂谷步道看断层和湖岸。",
+      "route": "07:15 从雷市出发，停 P1／Hakið，约 09:15 东行。天光不足或路面结冰时略过。",
       "duration": "30–45分钟",
       "query": "Thingvellir National Park Iceland",
       "source": {
@@ -1964,8 +1935,7 @@
         }
       ],
       "description": [
-        "Þingvellir 是冰岛历史与地质交汇的地方：Alþingi 议会约于930年在此建立，露天集会成为冰岛早期社会生活的重要组成。峡谷、断层与湖岸又呈现板块运动塑造地表的过程，因此这里同时具有文化与自然意义。",
-        "参观时可以把“人在这里聚集”和“土地仍在变化”放在一起理解。行走于步道与岩壁之间，不只看裂谷的宽窄，也想象过去人群如何借助这片开放地形宣讲法律、处理事务与相互交流；它不是一座只有壮观地貌的公园。"
+        "冰岛 Alþingi 议会约于 930 年在这里成立，早期露天集会在岩壁之间举行。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-golden-circle"
@@ -1981,8 +1951,8 @@
       "days": [
         10
       ],
-      "summary": "观察地热喷泉，是与南岸瀑布不同的一组体验。",
-      "route": "2月15日从辛格维利尔东行，约10:15–10:45看Strokkur喷发，之后去黄金瀑布。",
+      "summary": "地热区最常看到的是 Strokkur 喷发。",
+      "route": "从辛格维利尔往东，10:15–10:45 观赏，勿跨围栏。下一站黄金瀑布。",
       "duration": "约30分钟",
       "query": "Strokkur Geysir Iceland",
       "source": {
@@ -2024,8 +1994,7 @@
         }
       ],
       "description": [
-        "Geysir 地热区以间歇泉闻名，今天游客更容易看到的是 Strokkur 的喷发，而不是把所有喷水景象都称为 Geysir。热水、蒸汽与地表水池，让冰岛地下热活动以很直观的方式出现在眼前。",
-        "可以先看水面如何在喷发前鼓起，再观察水柱散开、蒸汽被风带走的变化。等待本身也是体验的一部分：每次喷发的形态与背景光线并不相同。理解这一点之后，停留就不只是按快门，也是在看一段有节奏的自然过程。"
+        "喷发前水面先鼓起，随后水柱散开，蒸汽随风飘散。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-golden-circle"
@@ -2041,8 +2010,8 @@
       "days": [
         10
       ],
-      "summary": "峡谷里的大瀑布，适合专门走黄金圈时作为重点。",
-      "route": "2月15日约11:00–11:45游览，简餐后最迟12:15离开，经35／30号公路接1号公路去南岸双瀑布；下层步道以现场开放为准。",
+      "summary": "河水分段跌入峡谷，在岩壁间隐没。",
+      "route": "11:00–11:45 游览，简餐后最迟 12:15 出发，经 35／30 号公路接 1 号公路去南岸。",
       "duration": "约45分钟",
       "query": "Gullfoss waterfall Iceland",
       "source": {
@@ -2095,8 +2064,7 @@
         }
       ],
       "description": [
-        "Gullfoss 是黄金圈中以水量、落差与峡谷空间取胜的一站。河水分段跌入深切谷地，从不同角度观看，瀑布会时而完整展开，时而像消失在岩壁后的裂口中。",
-        "这里适合留意“能看到多少”的变化，而不只是寻找正面全景：步道、谷缘与水雾会不断改变视线。冬季岩壁上的积雪与冰，让水流的颜色更突出；站在可开放的观景位置听水声，也能感受这片景观超出照片的力量。"
+        "上层观景区可看瀑布全貌，冬季只在下层步道开放时下行。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-golden-circle"
@@ -2112,8 +2080,8 @@
       "days": [
         10
       ],
-      "summary": "细长瀑布与崖壁，南岸的第一组代表景观。",
-      "route": "2月15日完成黄金圈后前往，目标14:30–15:10游览；下午天光优先，只看正面开放步道。",
+      "summary": "约 60 米高的细长水帘从崖壁前落下。",
+      "route": "黄金圈之后，14:30–15:10 走正面开放步道，冬季不绕到瀑布背后。",
       "duration": "30–45分钟",
       "query": "Seljalandsfoss parking Iceland",
       "source": {
@@ -2150,8 +2118,7 @@
         }
       ],
       "description": [
-        "Seljalandsfoss 的水流从约60米高的崖壁前落下，瀑布后方退凹的空间形成了它著名的观景特点。与宽阔、力量感强的瀑布不同，这里更突出细长水帘与岩壁之间的关系。",
-        "可以从侧面观察流水与崖壁的距离，让水帘、岩面和前景共同构成画面。二月的重点应放在外侧可通行位置与冬季光线，绕到水帘后方并不是全年都适合的体验；即使不进入后方，也能读出这处地形的独特结构。"
+        "崖壁向内凹，侧面能看清水帘与岩壁之间的空隙。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-south-coast"
@@ -2165,8 +2132,8 @@
       "name": "Gljúfrabúi 秘境瀑布",
       "score": 8.0,
       "days": [],
-      "summary": "藏在岩隙内的瀑布，适合在第一站附近补选。",
-      "route": "与Seljalandsfoss同一区域，步行接上；若入口积冰、积水或封闭就看外侧，不为照片涉水钻入。",
+      "summary": "藏在狭窄岩隙里的瀑布。",
+      "route": "从 Seljalandsfoss 步行过去。入口积冰、积水或封闭时留在外侧，不涉水。",
       "duration": "额外30–45分钟",
       "query": "Gljufrabui Iceland",
       "source": {
@@ -2186,8 +2153,7 @@
         }
       ],
       "description": [
-        "Gljúfrabúi 的瀑布藏在较窄的岩壁空间中，外侧看到的裂口与内部落水形成明显反差。它与附近开阔的 Seljalandsfoss 可以构成有趣对照：同样是水从高处落下，岩壁围合程度却改变了全部感受。",
-        "这里适合观察水声、光线与湿润岩面的关系，而不只把进入峡缝当成目标。冬季冰、水和狭窄落脚点会改变可达范围；从外侧辨认地形、感受水雾，也是一种完整的观看方式，无需为了内部照片勉强深入。"
+        "外侧可透过岩缝看落水和水雾，光线沿湿润岩壁落下。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-south-coast"
@@ -2203,8 +2169,8 @@
       "days": [
         10
       ],
-      "summary": "宽阔瀑面很有力量，正面人物尺度尤其适合拍照。",
-      "route": "2月15日从塞里雅兰瀑布继续东行，目标15:50–16:35在天光中游览；看完直接去Black Beach Suites。",
+      "summary": "宽阔的水帘适合正面拍人像与瀑布的比例。",
+      "route": "从塞里雅兰瀑布东行，15:50–16:35 游览，之后去 Black Beach Suites。",
       "duration": "45–60分钟",
       "query": "Skogafoss parking Iceland",
       "source": {
@@ -2219,8 +2185,7 @@
         }
       ],
       "description": [
-        "Skógafoss 以宽阔而整齐的落水面形成很强的视觉力量，瀑布前较开敞的地形又使人容易感受到尺度。官方介绍还记载瀑布后的藏宝箱故事；这属于地方传说，可以作为理解当地想象的一条线索。",
-        "看它时可以先保留前景，让人物与大面积水帘形成比例，再观察水雾怎样改变光线。附近的 Skógar 文化场所也提醒人们，南岸不只有自然景观，长期生活在这里的人同样留下了器物、故事与地方记忆。"
+        "当地有瀑布后藏着宝箱的传说。前方地势开阔，可拍水雾中的光线。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/place/skogafoss-waterfall"
@@ -2234,8 +2199,8 @@
       "name": "Kvernufoss 瀑布",
       "score": 8.5,
       "days": [],
-      "summary": "峡谷包围的小瀑布，比主瀑布更适合安静构图。",
-      "route": "在Skógar一带补选，建议替换部分瀑布停留；需要步行，冬季按步道开放情况决定。",
+      "summary": "山谷里的瀑布，沿步道逐渐露出全貌。",
+      "route": "Skógar 附近的徒步备选，冬季按步道开放情况决定。",
       "duration": "45–60分钟",
       "query": "Kvernufoss Skogar Iceland",
       "source": {
@@ -2277,8 +2242,7 @@
         }
       ],
       "description": [
-        "Kvernufoss 位于 Skógar 附近一处较收拢的山谷中，流水、岩壁与通往瀑布的路径构成连续的观看过程。与附近一眼就能感受到力量的 Skógafoss 相比，这里更适合留意随着步行逐渐显露的空间。",
-        "可以看山谷如何先遮住瀑布，再把视线慢慢引向落水处。冬季的裸岩、积雪和细窄河流能形成很简洁的颜色组合；是否继续前行应以当日路径状况为准，不必为了靠近水帘而忽略已经足够完整的远景。"
+        "积雪和裸岩夹着细窄河流，从远处可拍到完整谷线。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/place/kvernufoss-waterfall"
@@ -2292,8 +2256,8 @@
       "name": "Sólheimajökull 冰舌",
       "score": 8.5,
       "days": [],
-      "summary": "近距离看冰川边缘，是南岸景观的一种变化。",
-      "route": "加入黄金圈后未排入2月15日；当天优先双瀑布与入住，仅在重新分配时间后考虑。",
+      "summary": "山谷里的冰舌、裂隙和融水。",
+      "route": "南岸备选，2 月 15 日优先双瀑布和入住。",
       "duration": "45–60分钟，另加支线车程",
       "query": "Solheimajokull parking Iceland",
       "source": {
@@ -2308,8 +2272,7 @@
         }
       ],
       "description": [
-        "Sólheimajökull 是从 Mýrdalsjökull 冰帽伸出的冰舌，展示了冰体如何沿山谷缓慢移动并塑造地表。冰面上深浅不同的颜色与纹理，使这里成为理解冰岛冰川环境的一处直观窗口。",
-        "观看时可以把冰体、谷地与融水放在同一个视野里，而不只寻找一块漂亮的蓝冰。冰川并非静止的白色山坡，裂隙与冰缘会变化；在岸边看清整体地形，与参加有向导的冰上活动，属于不同层次的体验。"
+        "冰舌从 Mýrdalsjökull 冰帽伸出，冰缘和裂隙会变化。可从岸边观察，冰上活动需随向导。"
       ],
       "descriptionSources": [
         "https://www.katlageopark.com/geosites/mainly-geology/solheimajoekull/"
@@ -2323,8 +2286,8 @@
       "name": "Dyrhólaey 迪霍拉里海岬",
       "score": 8.5,
       "days": [],
-      "summary": "海蚀拱门与长黑沙岸，适合从高处看海岸线。",
-      "route": "去维克前或次晨另走支线，建议替换其他海岸停留；二月不把看海鹦当作目标，上山道路按当日开放。",
+      "summary": "从海岬俯瞰天然拱洞和黑沙海岸。",
+      "route": "去维克前或次晨走支线，先确认上山道路开放。",
       "duration": "45–60分钟，另加支线车程",
       "query": "Dyrholaey viewpoint Iceland",
       "source": {
@@ -2377,8 +2340,7 @@
         }
       ],
       "description": [
-        "Dyrhólaey 的名字与海岬上巨大的天然拱洞有关，海水侵蚀与火山地貌共同塑造了这里的轮廓。海岬使视线同时面向长距离黑色海岸、海上岩柱和内陆山地，是理解南岸空间关系的一处高点。",
-        "可以把这里看作一张展开的地形图，先辨认海岸线和岩柱的位置，再看浪与滩面的纹理。二月的吸引力主要在海岬与冬季光线，不能以夏季海鹦照片来期待同样的观鸟体验。"
+        "海蚀和火山地貌塑造了拱门与岩柱。二月以看海岸为主，不专程找海鹦。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/nature/geopark"
@@ -2392,8 +2354,8 @@
       "name": "Vík 教堂外观",
       "score": 8.0,
       "days": [],
-      "summary": "红顶教堂与小镇屋顶，适合简短的傍晚散步。",
-      "route": "加入黄金圈后未排入2月15日；当天优先双瀑布与入住，仅在重新分配时间后考虑。",
+      "summary": "白墙红顶的教堂立在维克镇上方。",
+      "route": "维克镇备选，2 月 15 日优先双瀑布和入住。",
       "duration": "20–30分钟",
       "query": "Vik i Myrdal Church Iceland",
       "source": {
@@ -2413,8 +2375,7 @@
         }
       ],
       "description": [
-        "Vík 教堂立在村庄上方的坡地，白墙与红色屋顶在南岸山海之间形成清晰的人工标记。与大型城市教堂不同，它更适合从聚落和地形的关系来理解：居民生活、山坡与海岸在不大的范围内彼此相连。",
-        "可以从外侧看教堂如何框出村庄、远山与海面，把它当作观察 Vík 布局的一个位置。冬天积雪会简化地表颜色，使红顶尤其醒目；保留周围环境，比只截取教堂本身更容易拍出它属于南岸小镇的气氛。"
+        "从坡地拍教堂外观，可把小镇屋顶、远山和海面带入画面。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-south-coast"
@@ -2430,8 +2391,8 @@
       "days": [
         11
       ],
-      "summary": "玄武岩柱、黑沙与海蚀柱，南岸最鲜明的海岸主题。",
-      "route": "第11天上午先拍，再回维克吃饭加油后东行；远离浪线，遵守现场信号与封闭范围。",
+      "summary": "黑色火山沙、柱状玄武岩和海蚀柱。",
+      "route": "上午拍摄后回维克吃饭加油。遵守现场信号和封闭范围，远离浪线。",
       "duration": "45–60分钟",
       "query": "Reynisfjara beach parking Iceland",
       "source": {
@@ -2457,8 +2418,7 @@
         }
       ],
       "description": [
-        "Reynisfjara 以黑色沙滩、柱状玄武岩和海上岩柱闻名，岩柱的几何形态与熔岩冷却有关。地方民间传说把 Reynisdrangar 岩柱解释为被日光变成石头的巨人；这是故事层面的想象，与地质成因应分开理解。",
-        "这里的画面可以同时呈现规则岩柱与不断变化的海浪，形成很强的秩序对照。冬天尤其适合看黑沙、白浪和灰色天空之间的层次，但海浪本身也是地点的重要现实：观看和拍摄都应留在远离水线的安全位置。"
+        "玄武岩柱由熔岩冷却形成。传说海上的 Reynisdrangar 石柱是见光后石化的巨人。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/travel-info/newsblog/black-sand-and-basalt-columns-discovering-reynisfjara-and-dyrholaey"
@@ -2472,8 +2432,8 @@
       "name": "Fjaðrárgljúfur 羽毛峡谷",
       "score": 8.5,
       "days": [],
-      "summary": "曲折峡谷适合俯瞰构图，是东行途中可考虑的支线。",
-      "route": "在教堂镇附近从主路拐入；当前只有参考照片，没有排入活动，若增加需压缩其他停留。",
+      "summary": "从高处看河流在深谷里转弯。",
+      "route": "教堂镇附近从主路转入，时间充裕再停。",
       "duration": "45–75分钟，另加支线车程",
       "query": "Fjadrargljufur parking Iceland",
       "source": {
@@ -2499,8 +2459,7 @@
         }
       ],
       "description": [
-        "Fjaðrárgljúfur 是河流在漫长时间里塑造的峡谷，弯曲谷线与被切割的岩壁形成连续层次。它的特别之处在于峡谷并不是直线展开，视野会被突出与退凹的岩体反复遮挡。",
-        "从上方观看，可以留意河流如何在谷底转弯，以及雪与暗色岩壁怎样强调深度。这里很适合用纵向构图表现空间，但不必走到草皮边缘追求悬空感；沿规定步道寻找完整的河谷线条，更能把地形讲清楚。"
+        "雪覆盖的谷沿与暗色岩壁勾出纵深。沿规定步道拍摄，不靠近草皮边缘。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-south-coast"
@@ -2516,8 +2475,8 @@
       "days": [
         11
       ],
-      "summary": "小型瀑布适合轻量短停，缓解长途驾驶。",
-      "route": "现有行程写为路过教堂镇时有开放停车点才停；不为了这一站耽误傍晚到霍芬。",
+      "summary": "小瀑布沿弧形岩壁展开。",
+      "route": "路过教堂镇，停车点开放再停。",
       "duration": "15–25分钟",
       "query": "Stjornarfoss Iceland",
       "source": {
@@ -2537,8 +2496,7 @@
         }
       ],
       "description": [
-        "Stjórnarfoss 是南岸途中较小巧的一处瀑布，流水从圆弧形岩壁间展开，尺度与附近的大型瀑布不同。它的吸引力更接近一次安静的近距离观察，可以让连续公路旅行中出现一些较细微的自然片段。",
-        "这里适合看流水与岩石的形状，而不是追求高耸壮阔。冬季水边与步行区域可能结冰，可以从稳妥的位置观察弧线、积雪和水面反光；给小景留一点时间，也能让整段南岸行程的视觉节奏更丰富。"
+        "冬季水边和步道可能结冰，在稳固处拍积雪和水面反光。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/destinations/travel-routes/the-south-coast"
@@ -2552,8 +2510,8 @@
       "name": "Hofskirkja 草皮教堂",
       "score": 8.0,
       "days": [],
-      "summary": "草皮屋顶与小教堂轮廓，是南岸建筑题材的补充。",
-      "route": "第12天本就到Hof集合，可在活动结束后时间允许时看外观；不在08:40集合前临时加景点。",
+      "summary": "草皮屋顶、厚石墙与低矮木门。",
+      "route": "南岸东行经过 Hof 时看外观。",
       "duration": "15–25分钟",
       "query": "Hofskirkja Hof Iceland",
       "source": {
@@ -2579,8 +2537,7 @@
         }
       ],
       "description": [
-        "Hofskirkja 是19世纪后期建造的草皮教堂，位于冰川与冲积平原之间的农庄地区。草皮屋顶和厚重墙体体现了冰岛传统建筑利用当地材料的方式，也让建筑与地表看起来紧密相连。",
-        "它并不是为了成为童话布景而建的房子，而是一处有宗教与社区意义的空间。参观时可以留意草皮、石墙与木构入口的衔接，并从外围观察教堂和墓地的整体关系；冬雪覆盖之后，建筑的低矮体量会更加突出。"
+        "教堂建于 19 世纪后期，位于冰川和冲积平原之间。从外围可看教堂与墓地的布局。"
       ],
       "descriptionSources": [
         "https://whc.unesco.org/fr/listesindicatives/5589",
@@ -2594,11 +2551,9 @@
       "group": "冰河湖 · 冰川与海岸",
       "name": "Jökulsárlón 偏远冰洞与冰川徒步",
       "score": 9.5,
-      "days": [
-        12
-      ],
-      "summary": "从冰河湖集合的6小时冰川体验，徒步探索偏远天然冰洞。",
-      "route": "2027年2月17日10:45前到Jökulsárlón Main Parking（Þjóðvegur, 781, Iceland）集合；坐标64.0480353, -16.1797389。在主停车场寻找带Ice Walkers Tours标志的改装四驱巴士，11:00出发，结束后返回原集合点。",
+      "days": [],
+      "summary": "约 6 小时冰川徒步和天然冰洞体验。",
+      "route": "冰洞团备选。2 月 17 日 10:45 前到 Jökulsárlón Main Parking（Þjóðvegur, 781，64.0480353, -16.1797389），找 Ice Walkers Tours 四驱巴士。11:00 出发，结束后返回集合点。",
       "duration": "约6小时",
       "query": "64.0480353,-16.1797389",
       "source": {
@@ -2613,8 +2568,7 @@
         }
       ],
       "description": [
-        "从冰河湖主停车场乘四驱车接近Breiðamerkurjökull冰川，随向导徒步深入冰川，探索当天适合进入的天然蓝冰洞与冰层纹理。冰上及冰洞停留约3–3.5小时，全程含往返交通与装备讲解约6小时。",
-        "冰川冰洞随融水、季节与冰体运动而变化，同一处冰洞在不同年份可能完全不同。向导会结合当天冰况选择进入路线，照片中的洞形不能保证重现。沿途可观察裂隙、气泡和冰层中的深浅蓝色，了解冰川形成与变化。"
+        "四驱车接驳后，随向导进入 Breiðamerkurjökull 冰川。冰上及洞内约 3–3.5 小时，路线和洞形随冰况变化。"
       ],
       "descriptionSources": [
         "https://www.icewalkers.tours/trip/glacier-hike-to-a-remote-ice-cave-from-jokulsarlon/"
@@ -2630,8 +2584,8 @@
       "days": [
         12
       ],
-      "summary": "湖面与冰舌相接，适合在大冰河湖之前短停。",
-      "route": "现有行程写为前往Jökulsárlón途中可短停；冰洞团结束延误时优先保留主冰河湖。",
+      "summary": "远处冰舌伸入湖中，近岸浮着碎冰。",
+      "route": "去 Jökulsárlón 途中短停，时间紧优先主冰河湖。",
       "duration": "20–40分钟",
       "query": "Fjallsarlon Iceland",
       "source": {
@@ -2662,8 +2616,7 @@
         }
       ],
       "description": [
-        "Fjallsárlón 位于瓦特纳冰川南缘，由 Fjallsjökull 冰舌伸向湖面的景观形成鲜明识别。冰缘、漂浮冰块与山体常常能一起进入视野，因此很适合从整体上理解冰川湖与冰舌的关系。",
-        "可以比较近处碎冰的形状与远处连续冰体，观察同一片冰如何在水中逐渐分散。这里适合慢看层次与尺度，而不是把每一块浮冰都当成独立主角；冬季风、云和水面状态会显著改变湖的气氛。"
+        "位于瓦特纳冰川南缘，可同时拍到 Fjallsjökull 冰舌、浮冰和山体。"
       ],
       "descriptionSources": [
         "https://www.vatnajokulsthjodgardur.is/en/areas/jokulsarlon/b4-fjallsarlon",
@@ -2680,8 +2633,8 @@
       "days": [
         12
       ],
-      "summary": "浮冰与远处冰川，是东段最值得留时间的岸边机位。",
-      "route": "冰洞活动后先简餐，再向东到这里；当前安排岸边观景，不默认有冬季游船。",
+      "summary": "岸边看蓝白浮冰随水流漂移。",
+      "route": "钻石沙滩之后沿开放步道观景，冬季不安排游船。",
       "duration": "45–60分钟",
       "query": "Jokulsarlon glacier lagoon parking Iceland",
       "source": {
@@ -2696,8 +2649,7 @@
         }
       ],
       "description": [
-        "Jökulsárlón 随 Breiðamerkurjökull 冰川退缩逐渐形成并扩展，今天的壮阔湖面也记录着冰缘在历史时期的变化。漂浮的冰块经过湖泊与入海水道，使冰川、湖水和海洋成为连续的景观系统。",
-        "可以留意浮冰之间的空隙、蓝白色变化，以及水流如何推动冰块移动。它的美不只来自“蓝”，还来自不断改变的位置和比例；把岸边、远山或入海方向保留在画面里，更容易表达这里是一处正在变化的环境。"
+        "冰河湖随 Breiðamerkurjökull 冰川退缩而扩大，湖水经水道流向海洋。"
       ],
       "descriptionSources": [
         "https://www.vedur.is/gogn/joklar/utgafa/horfandi-joklar-melting-glaciers-fraedslubaeklingur-brochure-2017.pdf"
@@ -2713,8 +2665,8 @@
       "days": [
         12
       ],
-      "summary": "黑沙上的冰块，适合拍透明质感与海岸对比。",
-      "route": "与Jökulsárlón相邻，接着去开放停车区后步行；从远离浪线的位置拍摄，再回霍芬住宿。",
+      "summary": "透明和乳白冰块散落在黑沙上。",
+      "route": "从开放停车区步行到海滩，远离浪线。下一站 Jökulsárlón。",
       "duration": "30–45分钟",
       "query": "Diamond Beach Fellsfjara Iceland",
       "source": {
@@ -2729,8 +2681,7 @@
         }
       ],
       "description": [
-        "钻石沙滩是冰河湖与海洋相连的下一段景观：部分冰块被带向海中，又随海浪回到黑色沙滩。透明或乳白色冰体与深色滩面形成强烈对比，因此获得了这个形象化的名字。",
-        "可以把它与冰河湖连起来理解，一边看冰从哪里来，一边看海浪如何重新排列它们。冰块数量、大小与位置会随天气和潮水变化，不能期待每次都有相同场面；这里更适合观察当下的细节，而不是寻找固定“钻石”机位。"
+        "部分浮冰流入大海后又被海浪推回岸边。冰块的数量和位置随天气、潮汐变化。"
       ],
       "descriptionSources": [
         "https://www.south.is/en/glaciers-and-glacier-activities"
@@ -2746,8 +2697,8 @@
       "days": [
         13
       ],
-      "summary": "山体剪影与黑沙倒影，是这段路线的摄影重点。",
-      "route": "第13天早上去，约10:00开始长途西返；入口在Viking Café一带，按现场购票与停车指引进入。",
+      "summary": "锯齿山脊、黑沙丘和湿沙上的倒影。",
+      "route": "Viking Café 入口购票后按指引停车，11:30–12:30 拍摄后西返。遇强风、结冰或封路则取消。",
       "duration": "1–1.5小时",
       "query": "Viking Cafe Stokksnes Iceland",
       "source": {
@@ -2800,8 +2751,7 @@
         }
       ],
       "description": [
-        "Vestrahorn 从 Stokksnes 的黑沙海岸后方升起，锯齿状山脊、沙丘与湿润滩面使这里成为极具层次的山海景观。景区中的“维京村”是仿建场景，应与真正的历史遗址区分看待。",
-        "可以先观察山体在水面或湿沙上的倒影，再看沙丘草与黑沙能否形成前景。这里适合以光线和天气决定观看方式，阴云与局部阳光都可能让山脊更有立体感；不需要把晴天完整倒影作为唯一值得停留的条件。"
+        "沙丘草可作前景。景区内的“维京村”是仿建场景。"
       ],
       "descriptionSources": [
         "https://www.vestrahorn.is/"
@@ -2815,8 +2765,8 @@
       "name": "Harpa 音乐厅",
       "score": 9.0,
       "days": [],
-      "summary": "玻璃立面与室内光影，适合建筑摄影和坏天气备选。",
-      "route": "与教堂组成雷市建筑支线；当前无市区停留，若选它要重新留出进出城与停车时间。",
+      "summary": "几何玻璃幕墙映出天色和海港。",
+      "route": "雷市建筑线备选，可与哈尔格林姆教堂连逛。",
       "duration": "45–60分钟",
       "query": "Harpa concert hall Reykjavik Iceland",
       "source": {
@@ -2830,8 +2780,7 @@
         }
       ],
       "description": [
-        "Harpa 于2011年开放，玻璃表皮由艺术家 Ólafur Elíasson 与建筑团队合作完成，几何单元借鉴了冰岛柱状玄武岩的形态。它的建造过程经历金融危机中的停顿与继续，也使这座音乐厅具有城市文化重建的象征意味。",
-        "参观时可以把玻璃当作不断变化的材料来看：同一块表面会反射海港、天空和行人，也会因角度改变色彩。外部的整体轮廓与内部近看的构件节奏都值得停留；即使没有演出安排，也能从建筑本身读出光、海与音乐空间的联系。"
+        "音乐厅于 2011 年开放，Ólafur Elíasson 与建筑团队借鉴柱状玄武岩设计玻璃单元。"
       ],
       "descriptionSources": [
         "https://www.harpa.is/sagan",
@@ -2842,7 +2791,7 @@
         "lines": [
           "公共建筑：周一、周二和周日 10:00–18:00；周三至周六 10:00–20:00。"
         ],
-        "note": "这是公共区域开放时间；演出厅需相应演出票，活动夜可能延长开放。",
+        "note": "公共区域开放时间，演出厅凭票入场，演出夜可能延时。",
         "sourceUrl": "https://www.harpa.is/en/opening-hours",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -2855,8 +2804,8 @@
       "name": "Blue Lagoon 蓝湖",
       "score": 7.5,
       "days": [],
-      "summary": "地热蓝色水面，适合把温泉体验作为专门目的。",
-      "route": "现有落地日已经改住INNI，不包含蓝湖；不要叠加在长途西返后的深夜，预约前核对当日营业与道路。",
+      "summary": "乳蓝色地热海水、黑色熔岩与蒸汽。",
+      "route": "另留时间，预约前确认营业和路况，西返深夜不加行程。",
       "duration": "2–3小时，另加支线车程",
       "query": "Blue Lagoon Iceland",
       "source": {
@@ -2874,8 +2823,7 @@
         }
       ],
       "description": [
-        "蓝湖的形成与20世纪70年代 Svartsengi 地热能源开发有关，富含矿物质的地热海水在周边熔岩地形中汇集，后来逐渐发展为沐浴与度假场所。它并不是一处从未受人类活动影响的天然湖泊。",
-        "从景观上看，乳蓝色水体、黑色熔岩与蒸汽构成鲜明对照，也提供了理解冰岛如何利用地热资源的一个角度。这里保留为行程外候选介绍，不能把热门温泉的图像直接理解为本次已安排的体验。"
+        "蓝湖源于 20 世纪 70 年代 Svartsengi 地热开发，富含矿物质的海水在熔岩间汇集。"
       ],
       "descriptionSources": [
         "https://www.bluelagoon.com/30years/timeline"
@@ -2885,7 +2833,7 @@
         "lines": [
           "官网1–5月常规时间每天 08:00–20:00；19:30 前离开水池。"
         ],
-        "note": "按预订入场时段到达；营业安排也可能随当地临时公告调整。",
+        "note": "按预约时段入场，留意临时公告。",
         "sourceUrl": "https://www.bluelagoon.com/en/opening-hours",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -2900,8 +2848,8 @@
       "days": [
         14
       ],
-      "summary": "彩色立面与运河，第一次到哥本哈根很值得保留。",
-      "route": "从住宿寄存行李后开始，沿水边向阿美琳堡走；别为追求每个机位重复来回。",
+      "summary": "沿运河看彩色老房子、桅杆和水中倒影。",
+      "route": "寄存行李后从新港沿水边走向阿美琳堡。",
       "duration": "30–45分钟",
       "query": "Nyhavn Copenhagen",
       "source": {
@@ -2948,8 +2896,7 @@
         }
       ],
       "description": [
-        "Nyhavn 可追溯至1673年的商业港口，过去的船只、水手与贸易活动塑造了沿岸街区。今天色彩鲜明的老房子与停泊船只成为城市代表画面，但港口曾经首先是一处工作的地方。",
-        "可以从运河两岸比较立面颜色、房屋宽度与船桅的排列，留意水面如何把建筑分成上下两层。冬季少了夏天的露天热闹，更容易看清街区轮廓；把支路、桥与港口入口也纳入步行，会比只停在最密集的一段更丰富。"
+        "新港曾是商业港口，历史可追溯至 1673 年。从桥上能同时拍到两岸立面和船只。"
       ],
       "descriptionSources": [
         "https://www.visitcopenhagen.dk/koebenhavn/planlaeg-din-tur/nyhavn-gdk474735"
@@ -2965,8 +2912,8 @@
       "days": [
         14
       ],
-      "summary": "广场与宫殿立面，适合看城市轴线和尺度。",
-      "route": "从新港向北步行过来，接腓特列教堂；现有行程只看外观，不代表包含宫内参观或换岗。",
+      "summary": "四座宫邸围着八角广场，骑马雕像与教堂连成轴线。",
+      "route": "从新港向北步行，只看外观，接着去腓特列教堂。",
       "duration": "20–30分钟",
       "query": "Amalienborg Palace Square Copenhagen",
       "source": {
@@ -3003,8 +2950,7 @@
         }
       ],
       "description": [
-        "阿美琳堡由四座围绕八角形广场的宫邸组成，原本为贵族住宅。1794年克里斯蒂安堡失火后，王室迁入这里，使这组建筑成为丹麦王室与城市日常空间相互接近的一处重要场所。",
-        "广场中央的骑马雕像、四周相对克制的宫邸与通向腓特列教堂的轴线，值得作为整体来观看。这里的吸引力也在尺度：城市道路与宫廷建筑没有被完全分隔，步行穿过广场时，能直接感受到王室空间如何嵌在街区之中。"
+        "宫邸原为贵族住宅。1794 年克里斯蒂安堡失火后，王室迁入。"
       ],
       "descriptionSources": [
         "https://www.kongehuset.dk/en/palaces-and-the-royal-yacht/amalienborg/"
@@ -3014,7 +2960,7 @@
         "lines": [
           "室内博物馆常规周二至周日 10:00–16:00；周一休馆。"
         ],
-        "note": "假期可能加开；官网尚未公布2027年二月专项日历。室外宫殿广场与博物馆分开安排。",
+        "note": "广场与博物馆分开开放。2027 年 2 月日历待公布，假期可能加开。",
         "sourceUrl": "https://denkongeligesamling.dk/en/amalienborg-museum/plan-your-visit/opening-hours",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3029,8 +2975,8 @@
       "days": [
         14
       ],
-      "summary": "穹顶与街道轴线，适合经典建筑摄影。",
-      "route": "从阿美琳堡走到教堂再去FRAMA；当前行程是外观，若想入内，先查当天礼拜与参观安排。",
+      "summary": "从街道远看穹顶与宫殿的轴线。",
+      "route": "阿美琳堡 → 教堂外观 → FRAMA。",
       "duration": "20–40分钟",
       "query": "Frederiks Kirke Copenhagen",
       "source": {
@@ -3053,8 +2999,7 @@
         }
       ],
       "description": [
-        "腓特列教堂又称“大理石教堂”，1749年奠基，却直到1894年才正式开放，漫长建设经历成为建筑故事的一部分。名称保留了最初的宏大设想，而最终材料与实施方案也经历了调整。",
-        "它与阿美琳堡、海港方向形成鲜明轴线，适合先从街道远看穹顶，再进入观察内部圆形空间。与周边宫邸较平展的立面相比，教堂的高度和集中体量非常突出，是理解 Frederiksstaden 街区规划的一处关键建筑。"
+        "又称“大理石教堂”，1749 年奠基，1894 年开放。穹顶下是圆形大厅。"
       ],
       "descriptionSources": [
         "https://www.visitcopenhagen.com/copenhagen/planning/the-marble-church-gdk414142"
@@ -3064,7 +3009,7 @@
         "lines": [
           "周一至周四、周六 10:00–17:00；周五 12:00–17:00；周日 13:00–17:00。"
         ],
-        "note": "礼拜、音乐会或排练期间不开放观光；穹顶导览通常周六、周日13:30，可能因天气或活动取消。",
+        "note": "礼拜、音乐会或排练时谢绝参观。穹顶导览通常周末 13:30，天气或活动可能影响开放。",
         "sourceUrl": "https://www.marmorkirken.dk/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3079,8 +3024,8 @@
       "days": [
         14
       ],
-      "summary": "历史药房里的设计空间，适合你偏好的材质与家居。",
-      "route": "接在皇宫区之后，按原计划关店前去；它是设计店，不是大型博物馆。",
+      "summary": "旧药房里的家具、灯具和香氛陈列。",
+      "route": "逛完皇宫区，关店前抵达。",
       "duration": "45–60分钟",
       "query": "FRAMA Fredericiagade 57 Copenhagen",
       "source": {
@@ -3113,8 +3058,7 @@
         }
       ],
       "description": [
-        "FRAMA 的 Studio Store 位于1878年创立的 St. Paul’s Apotek 旧药房中。品牌把家具、灯具、香氛与空间陈列放在带有历史感的建筑里，使参观更像进入一个持续变化的设计工作环境。",
-        "可以留意旧木作、墙面痕迹和新陈列之间如何衔接，再看灯光与材料怎样影响人的停留。这里适合观察设计如何把旧空间重新使用，而不只是购物；与当天的宫殿和教堂相比，它把城市历史缩小到了可以触摸的室内尺度。"
+        "St. Paul’s Apotek 药房创立于 1878 年，店内保留旧木作和墙面痕迹。"
       ],
       "descriptionSources": [
         "https://framacph.com/blogs/stores/frama-studio-store"
@@ -3124,7 +3068,7 @@
         "lines": [
           "周一至周五 10:00–17:00；周六、周日 10:00–15:00。"
         ],
-        "note": "这是 Studio Store 时间；旁边咖啡店有独立营业安排。",
+        "note": "邻近咖啡店另有营业时间。",
         "sourceUrl": "https://us.framacph.com/blogs/stores/frama-studio-store",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3139,8 +3083,8 @@
       "days": [
         15
       ],
-      "summary": "家具与工艺主题，最贴合这次的设计兴趣。",
-      "route": "第15天上午优先，之后进入Strøget；想换成独立小店街区时，就替掉这段，不全部叠加。",
+      "summary": "从丹麦椅子的结构、材料和弧线看家具工艺。",
+      "route": "上午参观后去 Strøget。若逛独立小店，可替换这段。",
       "duration": "1–1.5小时",
       "query": "Designmuseum Danmark Bredgade 68 Copenhagen",
       "source": {
@@ -3173,8 +3117,7 @@
         }
       ],
       "description": [
-        "丹麦设计博物馆1926年迁入原皇家腓特列医院，旧建筑由 Ivar Bentsen 与 Kaare Klint 改造为博物馆。院落、长廊与展厅之间的关系，让建筑的历史用途仍有迹可循，也为理解丹麦设计如何把功能与传统结合提供了实际例子。",
-        "参观时可以选一种熟悉物件来慢看，例如椅子：支撑结构、材料、弧线与使用方式怎样互相影响。这样比只记住经典型号更容易理解丹麦设计，也能帮助你在后续商店和城市空间中认出相似的设计语言。"
+        "博物馆于 1926 年迁入原皇家腓特列医院，Ivar Bentsen 与 Kaare Klint 将院落和长廊改成展览空间。"
       ],
       "descriptionSources": [
         "https://designmuseum.dk/en/om-museet-2/history-architecture/"
@@ -3184,7 +3127,7 @@
         "lines": [
           "周二、周三、周五至周日 10:00–18:00；周四 10:00–20:00；周一闭馆。"
         ],
-        "note": "闭馆前1小时停止售票、前30分钟停止进入展厅。",
+        "note": "闭馆前 1 小时停售，前 30 分钟停止进入展厅。",
         "sourceUrl": "https://designmuseum.dk/en/besog-os/opening-hours-admission/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3197,8 +3140,8 @@
       "name": "Rosenborg 罗森堡宫",
       "score": 8.0,
       "days": [],
-      "summary": "城堡与花园，是喜欢历史建筑时的补选。",
-      "route": "从设计博物馆去市中心时向西绕入；若参观宫内，建议替换博物馆，保留机场缓冲。",
+      "summary": "花园里看红砖、铜顶、塔楼和水面。",
+      "route": "从设计博物馆向西绕行。入宫参观可替换博物馆，留足去机场的时间。",
       "duration": "外观30分钟／室内1–1.5小时",
       "query": "Rosenborg Castle Copenhagen",
       "source": {
@@ -3234,8 +3177,7 @@
         }
       ],
       "description": [
-        "罗森堡宫始建于1606年，原本是 Christian IV 在当时城墙外的夏季居所，后来逐渐被城市包围。它与周边花园共同保留了王室生活、建筑与景观之间的联系，也能让人感受到哥本哈根扩展前后的空间变化。",
-        "外观适合留意红砖、铜顶、塔楼与水面的组合；如果参观室内，则可以把视线从王室器物转向房间尺度和装饰。冬季花园较为疏朗，反而更容易看清宫殿的完整轮廓与建筑细节。"
+        "城堡始建于 1606 年，曾是 Christian IV 在城墙外的夏宫。宫内可看王室器物和房间装饰。"
       ],
       "descriptionSources": [
         "https://www.kongehuset.dk/en/palaces-and-the-royal-yacht/rosenborg-palace/"
@@ -3245,7 +3187,7 @@
         "lines": [
           "2027年二月具体时段尚未公布；官网一般时段为每天 10:00–17:00。"
         ],
-        "note": "已公布的2026.11.2–12.23缩短为周二至周日10:00–16:00、周一闭馆，不能直接当作二月时间。请选定日期后复核。",
+        "note": "2026 年 11 月 2 日至 12 月 23 日为周二至周日 10:00–16:00，周一闭馆。二月时段待确认。",
         "sourceUrl": "https://denkongeligesamling.dk/en/rosenborg-castle/plan-your-visit/opening-hours/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3258,8 +3200,8 @@
       "name": "Rundetårn 圆塔",
       "score": 8.0,
       "days": [],
-      "summary": "老城高处视角，适合补一组城市屋顶照片。",
-      "route": "从罗森堡向购物街方向步行可接上；想登塔就缩短购物，不额外挤占16:30取行李时间。",
+      "summary": "沿螺旋坡道登塔，俯瞰老城屋顶。",
+      "route": "罗森堡往购物街方向，登塔需缩短购物时间。",
       "duration": "45–60分钟",
       "query": "Rundetaarn Copenhagen",
       "source": {
@@ -3279,8 +3221,7 @@
         }
       ],
       "description": [
-        "圆塔由 Christian IV 推动建设，1642年落成，与哥本哈根的天文观测历史紧密相关。塔内连续上升的螺旋坡道，使登高过程本身成为空间体验，而不是只有到达顶部才有看点。",
-        "可以留意转弯时光线、窗洞和墙面曲率如何变化，再把顶部的城市屋顶景观与这段上升过程联系起来。它既是一处老城地标，也保留了科学、建筑与公共文化曾经彼此交织的城市记忆。"
+        "圆塔由 Christian IV 推动修建，1642 年落成，曾用于天文观测。坡道沿途可见弧墙和窗洞。"
       ],
       "descriptionSources": [
         "https://www.rundetaarn.dk/en/article/the-observatory-through-time/"
@@ -3290,7 +3231,7 @@
         "lines": [
           "冬季（10月–3月）：周一、周二 10:00–21:00；周三至周日 10:00–18:00。"
         ],
-        "note": "天文观测通常周一、周二18:00–21:00，受天气影响；12月24–25日及1月1日闭馆。",
+        "note": "观星通常周一、周二 18:00–21:00，视天气而定。12 月 24–25 日和 1 月 1 日闭馆。",
         "sourceUrl": "https://www.rundetaarn.dk/en/visit-us/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3305,8 +3246,8 @@
       "days": [
         15
       ],
-      "summary": "丹麦家居与灯具，适合集中逛设计而不是漫无目的扫街。",
-      "route": "上午博物馆之后去Amagertorv 10的Illums Bolighus；与ILLUM百货不同，按实际购物兴趣控制时长。",
+      "summary": "集中看丹麦家居、灯具和日用品。",
+      "route": "上午参观博物馆后前往 Amagertorv 10。",
       "duration": "1–2小时，含周边散步",
       "query": "Illums Bolighus Amagertorv 10 Copenhagen",
       "source": {
@@ -3320,8 +3261,7 @@
         }
       ],
       "description": [
-        "Strøget 并不是单一一条街，而是一组连接广场与老城街道的步行购物区域。Illums Bolighus 则为这段散步提供了集中观察北欧家居与日用设计的机会，商业橱窗与城市公共空间在这里紧密相邻。",
-        "可以把购物街当成一条材料与生活方式的观察路线：石铺地、老立面、玻璃店窗与室内陈列不断切换。挑几件真正会使用的物品看尺寸、质地和搭配，比把全部店铺走遍，更容易带走对丹麦日常设计的印象。"
+        "Strøget 连接多个广场和老城步行街。Illums Bolighus 与 ILLUM 百货是两家店。"
       ],
       "descriptionSources": [
         "https://www.visitcopenhagen.com/copenhagen/planning/stroget-gdk414471"
@@ -3331,7 +3271,7 @@
         "lines": [
           "2027年二月门店时段尚未公布；官网当前一周每天 10:00–19:00，仅作参考。"
         ],
-        "note": "这是 Amagertorv 10 旗舰店，不是整条 Strøget 步行街的营业时间；官网按日期更新。",
+        "note": "仅限 Amagertorv 10 旗舰店，官网按日期更新。",
         "sourceUrl": "https://www.illumsbolighus.dk/on/demandware.store/Sites-illums_bolighus_dk-Site/da_DK/Stores-ShowStoreDetailsPage?sid=DK-AMT",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3344,8 +3284,8 @@
       "name": "Christiansborg 克里斯蒂安堡宫",
       "score": 8.0,
       "days": [],
-      "summary": "宫殿与岛上街景，适合去黑钻图书馆前看外观。",
-      "route": "从购物街向南到Slotsholmen，接着去黑钻；室内参观需另留时间，不建议临时增加完整宫殿游览。",
+      "summary": "宫殿广场、通道和 Slotsholmen 岛街景。",
+      "route": "从购物街向南看外观，再去黑钻图书馆。参观室内另留时间。",
       "duration": "外观20–30分钟",
       "query": "Christiansborg Palace Copenhagen",
       "source": {
@@ -3377,8 +3317,7 @@
         }
       ],
       "description": [
-        "克里斯蒂安堡所在的 Slotsholmen 拥有超过八百年的权力中心历史。今天宫殿中同时分布着议会、政府相关机构、最高法院与王室接待空间，使这处建筑不仅关乎王室过去，也关乎现代国家的运作。",
-        "从广场、立面和通道开始看，可以感受宫殿怎样与城市道路相接。若选择参观某一部分，先想清楚自己更想了解王室礼仪、历史遗迹还是政治空间；把建筑功能与城市历史联系起来，会比只把它当作另一座宫殿更有收获。"
+        "Slotsholmen 岛作为权力中心已有八百多年历史。宫内设议会、政府机构、最高法院和王室接待空间。"
       ],
       "descriptionSources": [
         "https://www.kongehuset.dk/en/palaces-and-the-royal-yacht/christiansborg-palace/"
@@ -3389,7 +3328,7 @@
           "冬季（11月2日–3月21日）：接待厅、遗址、皇家厨房周二至周日 10:00–17:00，周一闭馆。",
           "皇家马厩周二至周日 13:30–16:00；宫殿教堂仅周日 10:00–17:00。"
         ],
-        "note": "官方或王室活动可能临时关闭部分区域，需按所选参观区域复核。",
+        "note": "官方或王室活动期间，部分区域可能临时关闭。",
         "sourceUrl": "https://denkongeligesamling.dk/en/christiansborg-palace/plan-your-visit/opening-hours/",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3404,8 +3343,8 @@
       "days": [
         15
       ],
-      "summary": "黑色临水立面与中庭曲线，是建筑线的收尾重点。",
-      "route": "第15天下午到这里看公共区域；按原计划16:30前后结束并取行李，18:00到机场。",
+      "summary": "临港黑色斜墙与明亮的弧形中庭。",
+      "route": "市区购物后看公共区域，预留取行李和前往机场的时间。",
       "duration": "45–60分钟",
       "query": "The Black Diamond Soren Kierkegaards Plads 1 Copenhagen",
       "source": {
@@ -3448,8 +3387,7 @@
         }
       ],
       "description": [
-        "黑钻图书馆1999年开放，是皇家图书馆面向海港的新建筑，与1906年的旧馆相连。深色外墙、倾斜体量和明亮中庭，把知识空间与水岸城市景观结合起来。",
-        "这里适合观察从外部厚重轮廓到内部通透空间的反差，再看窗外海面如何进入室内视野。它与赫尔辛基 Oodi 可以形成很好的对照：同样是公共文化建筑，一座强调起伏木壳与城市客厅，另一座则以海港和新旧馆之间的连接组织体验。"
+        "皇家图书馆新馆于 1999 年开放，连接 1906 年建成的旧馆。中庭可看海面。"
       ],
       "descriptionSources": [
         "https://www.kb.dk/en/visit-us/black-diamond-copenhagen"
@@ -3459,7 +3397,7 @@
         "lines": [
           "公共建筑当前常规时间：周一至周五 08:00–20:00；周六 09:00–18:00；周日 10:00–16:00。"
         ],
-        "note": "图书馆官网按周更新；阅览室、展览与咖啡店时间可能不同，2027年二月时段仍需复核。",
+        "note": "官网按周更新，阅览室、展览和咖啡店时段各异。2027 年 2 月待确认。",
         "sourceUrl": "https://www.kb.dk/en/black-diamond-copenhagen/black-diamond",
         "checkedAt": "2026-11-11",
         "status": "reference"
@@ -3472,8 +3410,8 @@
       "name": "Louisiana 现代艺术博物馆",
       "score": 8.5,
       "days": [],
-      "summary": "艺术、建筑与海岸一起体验，适合专门留半天。",
-      "route": "位于Humlebæk，远离市中心步行线；原行程已明确不去，若想加入应替换大半天设计购物。",
+      "summary": "玻璃走廊串起展厅、雕塑园和海景。",
+      "route": "位于 Humlebæk，远离市中心。若去，需留出半天，缩短市区购物。",
       "duration": "至少半天，含往返交通",
       "query": "Louisiana Museum of Modern Art Humlebaek Denmark",
       "source": {
@@ -3487,8 +3425,7 @@
         }
       ],
       "description": [
-        "Louisiana 于1958年开放，由 Jørgen Bo 与 Vilhelm Wohlert 以旧别墅为基础逐步扩展。它的建筑不是用高大的体量突出自己，而是以低矮展厅、玻璃走廊和庭园，把艺术观看与周边自然联系起来。",
-        "值得留意的是展厅之间的过渡：看完作品转入有景的走廊，随后又回到另一处室内空间，视线始终与花园和海面保持联系。冬季树木轮廓、低光与雕塑会形成不同于夏天的气氛，适合真正留出半天慢慢体验。"
+        "博物馆于 1958 年开放，Jørgen Bo 与 Vilhelm Wohlert 从旧别墅向外扩建低矮展厅。"
       ],
       "descriptionSources": [
         "https://louisiana.dk/en/museum/architecture-and-history/"
@@ -3498,7 +3435,7 @@
         "lines": [
           "周二至周五 11:00–22:00；周六、周日 11:00–18:00；周一闭馆。"
         ],
-        "note": "节假日可能调整；咖啡店、雕塑公园同样需博物馆门票。",
+        "note": "节假日可能调整，进咖啡店和雕塑园均需门票。",
         "sourceUrl": "https://louisiana.dk/en/plan-your-visit/opening-hours/",
         "checkedAt": "2026-11-11",
         "status": "reference"
