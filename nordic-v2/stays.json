@@ -188,7 +188,19 @@
         ],
         "bookingCheckedAt": "2026-11-17",
         "bookedGuests": 2,
-        "bookingPlatform": "Airbnb"
+        "bookingPlatform": "Airbnb",
+        "access": {
+          "state": "easy",
+          "tag": "有电梯",
+          "floor": "楼层未确认",
+          "lift": "有电梯",
+          "note": "从 Puutarhakatu 一侧进 B 栋。楼内有无障碍入口，门槛高度未注明。",
+          "source": "https://www.etuovi.com/kohde/21110931"
+        },
+        "nearby": {
+          "text": "步行去 Oodi 图书馆，从三楼看议会大厦和广场。",
+          "query": "Oodi Helsinki Central Library Finland"
+        }
       }
     ]
   },
@@ -686,7 +698,18 @@
         "tabLabel": "两卧室公寓",
         "originalTotal": 7900,
         "currency": "NOK",
-        "priceNote": "共 7,900 NOK，含清洁费，约 ¥5,460。"
+        "priceNote": "共 7,900 NOK，含清洁费，约 ¥5,460。",
+        "access": {
+          "state": "easy",
+          "tag": "无需上楼",
+          "floor": "地面层",
+          "lift": "无电梯",
+          "note": "预订单注明整套可通行轮椅，两间卧室在同一层。"
+        },
+        "nearby": {
+          "text": "在屋前看 Ramfjorden 雪山倒影，入夜去火塘边等极光。",
+          "query": "Ramfjordbotn Tromso Norway"
+        }
       }
     ]
   },
@@ -853,7 +876,19 @@
         ],
         "bookingCheckedAt": "2026-11-17",
         "bookedGuests": 2,
-        "bookingPlatform": "Airbnb"
+        "bookingPlatform": "Airbnb",
+        "access": {
+          "state": "unknown",
+          "tag": "搬箱待确认",
+          "floor": "卧室楼层未注明",
+          "lift": "电梯未注明",
+          "note": "阁楼小床和地下室洗衣机都要换层，两间独立卧室是否需爬楼待确认。",
+          "source": "https://www.airbnb.com/rooms/1197235632451861936"
+        },
+        "nearby": {
+          "text": "在船屋烤火，或开车到 Botnhamn 渡口看车渡靠岸。",
+          "query": "Botnhamn ferjekai Senja Norway"
+        }
       }
     ]
   },
@@ -1097,7 +1132,19 @@
         "bookedGuests": 2,
         "bookingPlatform": "Booking",
         "roomType": "一卧室公寓",
-        "tabLabel": "一卧室公寓"
+        "tabLabel": "一卧室公寓",
+        "access": {
+          "state": "possible",
+          "tag": "上层需搬箱",
+          "floor": "楼层未确认",
+          "lift": "无电梯",
+          "note": "有地面层和楼上房源。这套一卧公寓可提前询问能否安排在地面层。",
+          "source": "https://www.expedia.co.nz/Vestvagy-Hotels-Solsiden-Brygge.h17100169.Hotel-Information"
+        },
+        "nearby": {
+          "text": "步行到码头的 Solsiden 餐厅，若营业可尝海鲜。",
+          "query": "Solsiden Lofoten Restaurant Ballstad Norway"
+        }
       }
     ],
     "backup": false
@@ -1262,7 +1309,19 @@
         "bookingPlatform": "Booking",
         "roomType": "一卧室公寓",
         "tabLabel": "一卧室公寓",
-        "priceNote": "应付 2,399 NOK，约 ¥1,658。"
+        "priceNote": "应付 2,399 NOK，约 ¥1,658。",
+        "access": {
+          "state": "possible",
+          "tag": "门口有台阶",
+          "floor": "楼层未确认",
+          "lift": "无电梯",
+          "note": "房源照片里，木平台和门前各有几级台阶。若住楼上，还要提箱爬楼。",
+          "source": "https://www.google.no/travel/hotels/entity/CiQI8u6-gpv9m-UEEIOQ0Yi8jO23sQEaDS9nLzExel80bDRfbTQQAg"
+        },
+        "nearby": {
+          "text": "沿港口走到 Skansen，拍老海关木屋和码头夜景。",
+          "query": "Skansen Tromsø Norway"
+        }
       }
     ]
   },
@@ -1365,7 +1424,19 @@
         "pricePending": true,
         "priceNote": "Trip 房价待核对，暂未计入预算。",
         "userNote": "2.14–2.15预订2套一卧室公寓：3人出行保留2套；2人出行退掉其中1套，仅保留1套。",
-        "bookingSource": "用户确认的最新住宿安排"
+        "bookingSource": "用户确认的最新住宿安排",
+        "access": {
+          "state": "possible",
+          "tag": "可能需搬箱",
+          "floor": "两套楼层待分配",
+          "lift": "部分楼栋有电梯",
+          "note": "两套公寓可能分在不同楼栋，需分别确认入口台阶和电梯。",
+          "source": "https://reykjavikresidence.is/one-bedroom-apartment/"
+        },
+        "nearby": {
+          "text": "顺路去 Sandholt 面包房挑酸种面包和糕点。",
+          "query": "Sandholt Bakery Reykjavik Iceland"
+        }
       }
     ],
     "previousOptions": [
@@ -2277,7 +2348,19 @@
         "tabRoomType": "豪华特大床一室公寓",
         "bedrooms": 0,
         "isStudio": true,
-        "priceNote": "原价 €369，优惠后 €336.25，约 ¥2,467.66。"
+        "priceNote": "原价 €369，优惠后 €336.25，约 ¥2,467.66。",
+        "access": {
+          "state": "possible",
+          "tag": "上层需搬箱",
+          "floor": "地面层或楼上",
+          "lift": "无电梯",
+          "note": "豪华特大床房分布在两层，具体楼层未定，可提前申请地面层。",
+          "source": "https://www.booking.com/hotel/is/black-beach-suites.en-gb.html"
+        },
+        "nearby": {
+          "text": "到镇上的 Icewear 挑冰岛羊毛衫和毛毯。",
+          "query": "Icewear Magasin Vik Iceland"
+        }
       },
       {
         "name": "Vík Apartments · 两卧室公寓",
@@ -2595,7 +2678,19 @@
         "hotelName": "Vík Apartments",
         "tabRoomType": "两卧室公寓",
         "bedrooms": 2,
-        "isStudio": false
+        "isStudio": false,
+        "access": {
+          "state": "possible",
+          "tag": "上层需搬箱",
+          "floor": "楼层未确认",
+          "lift": "无电梯",
+          "note": "两卧公寓未注明楼层，若分到楼上只能走楼梯。",
+          "source": "https://www.expedia.com/Vik-I-Myrdal-Hotels-Vik-Apartments.h29777191.Hotel-Information"
+        },
+        "nearby": {
+          "text": "去红顶教堂旁俯拍维克小镇和海岸线。",
+          "query": "Víkurkirkja Vík Iceland"
+        }
       }
     ]
   },
@@ -2619,7 +2714,7 @@
         "maxGuests": 2,
         "cancellation": "2027.2.9 23:59前免费取消",
         "notes": [
-          "16:00 后入住，11:00 前退房。已申请近电梯、非角落房，待酒店安排。",
+          "16:00 后入住，11:00 前退房。",
           "退房后去冰河湖和钻石沙滩，下午前往 REY Stays。"
         ],
         "photos": [
@@ -2997,7 +3092,19 @@
         "hotelName": "Hótel Jökulsárlón",
         "tabRoomType": "冰川景观双人间",
         "bedrooms": 1,
-        "isStudio": false
+        "isStudio": false,
+        "access": {
+          "state": "easy",
+          "tag": "有电梯",
+          "floor": "楼层待分配",
+          "lift": "有电梯",
+          "note": "已申请近电梯、非角落房，尚未确认。",
+          "source": "https://www.expedia.com/Reynivellir-Hotels-Hotel-Jokulsarlon.h104118613.Hotel-Information"
+        },
+        "nearby": {
+          "text": "在 Gunna á Leiti 尝冰岛羊肉或北极红点鲑。",
+          "query": "Gunna a Leiti Hotel Jokulsarlon Iceland"
+        }
       },
       {
         "name": "Hótel Jökulsárlón · 家庭套房",
@@ -3168,7 +3275,7 @@
         "addressSource": "Booking订单地址",
         "budgetSummary": "独立浴室和地标景观，不含餐。",
         "notes": [
-          "16:00 后入住，11:00 前退房。已申请靠近电梯，待酒店安排。",
+          "16:00 后入住，11:00 前退房。",
           "原 Booking 订单已取消。取消期限按酒店当地时间计算。"
         ],
         "householdFacilities": {
@@ -3212,7 +3319,19 @@
         "hotelName": "Hótel Jökulsárlón",
         "tabRoomType": "家庭套房",
         "bedrooms": 1,
-        "isStudio": false
+        "isStudio": false,
+        "access": {
+          "state": "easy",
+          "tag": "有电梯",
+          "floor": "酒店标注 1 楼",
+          "lift": "有电梯",
+          "note": "已申请靠近电梯，待酒店确认。",
+          "source": "https://hoteljokulsarlon.is/rooms/family-suite/"
+        },
+        "nearby": {
+          "text": "在 Gunna á Leiti 尝冰岛羊肉或北极红点鲑。",
+          "query": "Gunna a Leiti Hotel Jokulsarlon Iceland"
+        }
       }
     ]
   },
@@ -3487,7 +3606,19 @@
         "bookingTotal": 2119.65,
         "bookingOriginalTotal": 288.83,
         "priceNote": "已改至 2.17–2.18。含税 €300，扣除 Booking 补贴 €11.17，应付 €288.83（约 ¥2,120）。",
-        "pricePending": false
+        "pricePending": false,
+        "access": {
+          "state": "unknown",
+          "tag": "入口待确认",
+          "floor": "照片显示为单层",
+          "lift": "无电梯",
+          "note": "整屋照片中走廊和房间在同层，车位到门口是否有台阶未注明。",
+          "source": "https://www.google.is/travel/hotels/entity/CiUIvcOi7dKLs_bcARCOrYPhhIrW36kBGg0vZy8xMXp4dGgzdnJkEAI"
+        },
+        "nearby": {
+          "text": "开车到霍芬港，沿老仓库看彩色渔船和雪山。",
+          "query": "Gamlabúð Heppuvegur 1 Höfn Iceland"
+        }
       }
     ]
   },
@@ -3803,7 +3934,19 @@
         "tabRoomType": "双人间／双床间",
         "bedrooms": 1,
         "isStudio": false,
-        "priceNote": "原价 €247.50，扣除 Booking 补贴 €21.85，应付 €225.65（约 ¥1,655.99）。已付 €0，按订单自动扣款。"
+        "priceNote": "原价 €247.50，扣除 Booking 补贴 €21.85，应付 €225.65（约 ¥1,655.99）。已付 €0，按订单自动扣款。",
+        "access": {
+          "state": "easy",
+          "tag": "入口无台阶",
+          "floor": "酒店 1 楼",
+          "lift": "有电梯",
+          "note": "从入口到标准间通常不用提箱爬楼。",
+          "source": "https://www.hotelberg.is/en/standard-double-room.html"
+        },
+        "nearby": {
+          "text": "沿 Gróf 小艇港散步，在 Duus 博物馆旁拍老码头。",
+          "query": "Duus Museum Duusgata 2-8 Keflavík Iceland"
+        }
       },
       {
         "name": "Castle Inn Apartments · 市中心公寓",
@@ -4127,7 +4270,19 @@
         "hotelName": "Castle Inn Apartments",
         "tabRoomType": "两卧室公寓",
         "bedrooms": 2,
-        "isStudio": false
+        "isStudio": false,
+        "access": {
+          "state": "possible",
+          "tag": "可能需搬箱",
+          "floor": "楼层未确认",
+          "lift": "楼上仅楼梯",
+          "note": "有住客提到入口台阶，72㎡ 两卧公寓未注明在地面层。",
+          "source": "https://execstays.com/property/castle-inn-apartments-downtown-keflav%C3%ADk/BC-5304743"
+        },
+        "nearby": {
+          "text": "沿 Gróf 小艇港散步，在 Duus 博物馆旁拍老码头。",
+          "query": "Duus Museum Duusgata 2-8 Keflavík Iceland"
+        }
       }
     ]
   },
@@ -4331,7 +4486,6 @@
         ],
         "status": "已预订",
         "notes": [
-          "无电梯，楼层与布局以分房为准。",
           "Airbnb 已付 ¥2,674.24。"
         ],
         "roomLayout": "1卧室 · 1张双人床＋1张沙发床",
@@ -4392,7 +4546,19 @@
         "hotelName": "Aperon",
         "tabRoomType": "一卧室公寓",
         "bedrooms": 1,
-        "isStudio": false
+        "isStudio": false,
+        "access": {
+          "state": "stairs",
+          "tag": "需搬箱上楼",
+          "floor": "当地 1–3 楼",
+          "lift": "无电梯",
+          "note": "从地面层要爬 1–3 层，具体楼层待分房。寄存柜在地下室，还要下楼。",
+          "source": "https://www.airbnb.com/rooms/42501574"
+        },
+        "nearby": {
+          "text": "步行去 Torvehallerne 市集，尝 Hallernes 开放式三明治。",
+          "query": "Hallernes Smørrebrød Torvehallerne Copenhagen Denmark"
+        }
       },
       {
         "name": "Aperon · One-Bedroom Attic Apartment for 4",
@@ -4637,9 +4803,7 @@
           }
         ],
         "status": "已预订 · 备选",
-        "notes": [
-          "第二处睡眠区需走室内楼梯。"
-        ],
+        "notes": [],
         "roomLayout": "独立卧室＋阁楼睡眠区 · 2张双人床",
         "cancellation": "2027.2.14 15:00前免费取消",
         "budgetSummary": "三楼，室内楼梯通往阁楼睡眠区。",
@@ -4699,7 +4863,19 @@
         "hotelName": "Aperon",
         "tabRoomType": "一卧室阁楼公寓",
         "bedrooms": 2,
-        "isStudio": false
+        "isStudio": false,
+        "access": {
+          "state": "stairs",
+          "tag": "需搬箱上楼",
+          "floor": "当地 3 楼",
+          "lift": "无电梯",
+          "note": "提箱上 3 层，第二张床还要走室内楼梯。寄存柜在地下室。",
+          "source": "https://www.airbnb.com/rooms/42560289"
+        },
+        "nearby": {
+          "text": "步行去 Torvehallerne 市集，尝 Hallernes 开放式三明治。",
+          "query": "Hallernes Smørrebrød Torvehallerne Copenhagen Denmark"
+        }
       }
     ]
   },
@@ -4736,7 +4912,19 @@
         "notes": [
           "17:00–21:00 入住，07:00–11:00 退房。"
         ],
-        "photos": []
+        "photos": [],
+        "access": {
+          "state": "possible",
+          "tag": "可能需搬箱",
+          "floor": "住客提到二楼",
+          "lift": "楼上仅楼梯",
+          "note": "单人间未确认楼层，若分到二楼要提箱上一层。",
+          "source": "https://travelsometwosome.com/property/old-cottage-reynivellir-ii/BC-2023282"
+        },
+        "nearby": {
+          "text": "开车去杰古沙龙冰河湖，沿岸看浮冰、找海豹。",
+          "query": "Jökulsárlón Glacier Lagoon Iceland"
+        }
       }
     ]
   }

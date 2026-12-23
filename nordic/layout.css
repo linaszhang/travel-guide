@@ -340,3 +340,30 @@ body.budget-calculation-open{overflow:hidden}
   .airport-transfer{margin-left:-36px;padding:0 8px}
   .transfer-line{column-gap:4px}
 }
+
+/* Point and lodging notes */
+.visit-list{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px;align-items:baseline;margin:18px 0;padding:16px 0;border-block:1px solid var(--line);font-size:13px;line-height:1.8}
+.visit-list dt{color:var(--accent);font-size:12px;letter-spacing:.06em;font-weight:600}
+.visit-list dd{min-width:0;margin:0;color:#383b36;overflow-wrap:anywhere;text-wrap:pretty}
+.visit-list dd>strong{display:block;font-weight:600}
+.visit-list a.visit-link,.visit-list a.access-source{color:#305d4a;text-decoration:underline dotted #8fa599;text-underline-offset:4px}
+.visit-list a:hover,.visit-list a:focus-visible{text-decoration-style:solid}
+.visit-link span,.access-source{white-space:nowrap}
+.visit-stay{display:block;margin:0 0 16px;font-size:12px;color:var(--accent);text-decoration:none}
+.visit-stay>span:last-child{display:inline-block;margin-top:5px}
+.stay-visit{margin:16px 0 20px;gap:13px 16px}
+.access-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;margin-top:8px;white-space:normal;color:#555c56;font-size:12px;line-height:1.65}
+.stay-visit .access-line,.visit-stay .access-line{margin:0}
+.access-line .access-tag{flex:none;font-size:11px;line-height:1.6;letter-spacing:.01em;font-weight:600;border-radius:5px;padding:2px 7px;background:#ecece8;color:#535954}
+.access-line[data-access="easy"] .access-tag{background:#e4f0e7;color:#275744}
+.access-line[data-access="possible"] .access-tag{background:#fbefd8;color:#795018}
+.access-line[data-access="stairs"] .access-tag{background:#fae3d8;color:#913c1a}
+.access-note{display:block;margin-top:5px}
+.access-source{font-size:11px}
+@media(max-width:480px){
+  .visit-list{gap:10px 12px;padding:13px 0}
+  .stay-budget-description .access-line{font-size:11px}
+}
+@media(max-width:360px){
+  .stay-visit .access-line{gap:4px}
+}
