@@ -1336,122 +1336,17 @@
     "nights": 1,
     "options": [
       {
-        "name": "Reykjavik Residence Hotel · 雷克雅未克公寓酒店 · 一卧室公寓 × 2套",
-        "features": "两套独立公寓 · 不保证同栋或相邻",
-        "description": "面积、床型和餐食待逐套核对 Trip 订单。",
+        "name": "Reykjavik Residence Hotel · 一室房",
+        "features": "26㎡ · 城景 · 私人小厨房 · 不含餐",
+        "description": "客房分布在多栋建筑，照片为同房型参考。",
         "url": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html?checkin=2027-02-14&checkout=2027-02-15&group_adults=2&no_rooms=1&selected_currency=CNY",
-        "total": null,
-        "originalTotal": null,
+        "total": 1580.28,
+        "originalTotal": 1580.28,
         "currency": "CNY",
         "estimated": false,
         "status": "已预订 · Trip",
-        "roomLayout": "2套独立一卧室公寓 · 每套1卧室",
-        "cancellation": "新订单取消期限待核对Trip；确定2人出行后，在免费取消期限内退掉1套",
-        "photos": [],
-        "budgetSummary": "两人留 1 套，三人留 2 套。房价与取消期限待核对。",
-        "checkInTime": "15:00后",
-        "checkOutTime": "11:00前",
-        "address": "Vatnsstígur 2, 101 Reykjavík, Iceland",
-        "addressNote": "酒店接待处；客房分布于附近多栋建筑，实际入住门牌以分配为准。前台位于步行街，公共停车另计。",
-        "addressSource": "https://www.floracollection.is/hotels/reykjavik-residence",
-        "addressCheckedAt": "2026-11-15",
-        "maxGuests": 4,
-        "capacitySource": "用户指定：3人住2套／2人保留1套",
-        "capacityCheckedAt": "2026-11-19",
-        "galleryCheckedAt": null,
-        "gallerySource": "已移除旧一室房照片；新一卧室公寓的对应相册待核对",
-        "notes": [
-          "15:00 后入住，11:00 前退房。",
-          "晚间步行往返 ÆGIR 101 Bar。次日 07:15 退房去黄金圈，行李随车。"
-        ],
-        "householdFacilities": {
-          "kitchen": {
-            "status": "待核对",
-            "detail": ""
-          },
-          "washer": {
-            "status": "待核对",
-            "detail": ""
-          },
-          "dryer": {
-            "status": "待核对",
-            "detail": ""
-          },
-          "charging": {
-            "status": "未确认",
-            "detail": ""
-          },
-          "notes": [
-            "按两套公寓各自的 Trip 订单核对设施。"
-          ],
-          "sources": [],
-          "checked": "2026-11-19"
-        },
-        "hotelFacilities": [
-          {
-            "name": "24小时前台",
-            "detail": "Vatnsstígur 2"
-          },
-          {
-            "name": "洗衣设施",
-            "detail": "共用，位置及使用方式咨询前台"
-          },
-          {
-            "name": "早餐",
-            "detail": "可另购早餐篮，是否含早以 Trip 订单为准"
-          },
-          {
-            "name": "停车",
-            "detail": "无专属车位，附近公共停车收费"
-          },
-          {
-            "name": "桑拿／泡池／充电",
-            "detail": "待确认"
-          }
-        ],
-        "bookingCheckedAt": "2026-11-19",
-        "bookedGuests": null,
-        "bookingPlatform": "Trip",
-        "tabLabel": "Reykjavik Residence Hotel · 一卧室公寓 × 2套",
-        "hotelKey": "reykjavik-residence",
-        "hotelName": "Reykjavik Residence Hotel",
-        "tabRoomType": "一卧室公寓 × 2套",
-        "bedrooms": 1,
-        "isStudio": false,
-        "roomType": "一卧室公寓",
-        "roomCount": 2,
-        "capacityLabel": "3人出行住2套；2人出行保留1套",
-        "pricePending": true,
-        "priceNote": "Trip 房价待核对，暂未计入预算。",
-        "userNote": "2.14–2.15预订2套一卧室公寓：3人出行保留2套；2人出行退掉其中1套，仅保留1套。",
-        "bookingSource": "用户确认的最新住宿安排",
-        "access": {
-          "state": "possible",
-          "tag": "可能需搬箱",
-          "floor": "两套楼层待分配",
-          "lift": "部分楼栋有电梯",
-          "note": "两套公寓可能分在不同楼栋，需分别确认入口台阶和电梯。",
-          "source": "https://reykjavikresidence.is/one-bedroom-apartment/"
-        },
-        "nearby": {
-          "text": "顺路去 Sandholt 面包房挑酸种面包和糕点。",
-          "query": "Sandholt Bakery Reykjavik Iceland"
-        }
-      }
-    ],
-    "previousOptions": [
-      {
-        "name": "Reykjavik Residence Hotel · 雷克雅未克公寓酒店 · 一室房",
-        "features": "26㎡一室房 · 私人小厨房 · 2位成人 · 不含早餐 · 市中心步行往返酒吧",
-        "description": "雷克雅未克市中心的公寓式酒店，客房分布在多栋历史建筑中。一室房设私人小厨房与浴室；2月14日晚步行到ÆGIR 101 Bar，结束后步行回酒店。",
-        "url": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html?checkin=2027-02-14&checkout=2027-02-15&group_adults=2&no_rooms=1&selected_currency=CNY",
-        "total": 1686.48,
-        "originalTotal": 1686.48,
-        "currency": "CNY",
-        "estimated": false,
-        "status": "已预订 · Trip",
-        "roomLayout": "26㎡ · 2张单人床或1张特大床",
-        "cancellation": "2027.2.12 23:59前免费取消（酒店当地时间）",
+        "roomLayout": "26㎡ · 2 张单人床或 1 张特大床",
+        "cancellation": "不可修改，取消不退款",
         "photos": [
           {
             "src": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634814.jpg?k=fde63df6267703dc8b52406002c8177b77483916e5dc31ddd93361dcd5ff0923&o=",
@@ -1514,7 +1409,7 @@
             "source": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html#RD27118801"
           }
         ],
-        "budgetSummary": "配私人小厨房，位于市中心步行街，不含早餐。",
+        "budgetSummary": "已付款 · 两人分摊，每人 ¥790.14。",
         "checkInTime": "15:00后",
         "checkOutTime": "11:00前",
         "address": "Vatnsstígur 2, 101 Reykjavík, Iceland",
@@ -1523,18 +1418,12 @@
         "addressCheckedAt": "2026-11-15",
         "maxGuests": 2,
         "capacitySource": "Trip预订房型：2位成人、一室房",
-        "capacityCheckedAt": "2026-11-15",
+        "capacityCheckedAt": "2026-12-24",
         "galleryCheckedAt": "2026-11-15",
         "gallerySource": "Booking一室公寓（Studio）相册；已剔除近似局部照片。实际楼栋、布局以酒店分配为准。",
         "notes": [
-          "2027年2月14日入住、2月15日退房；2位成人、1间一室房（Studio）、1晚，不含餐食。",
-          "Trip已支付人民币¥1,686.48，含全部订单税费；其中税费¥206.12。",
-          "入住15:00后，退房11:00前；2月15日07:15退房后出发去黄金圈，行李随车携带。",
-          "2027年2月12日23:59前可免费取消，以酒店当地时间为准。",
-          "接待处位于Vatnsstígur 2。酒店客房分布在附近多栋建筑中，实际入住楼栋及门牌以酒店分配为准。",
-          "Vatnsstígur 2位于步行街，普通车辆不能开到前台门口；在附近合法公共收费车位停车后步行办理入住。酒店无专属停车场。",
-          "床型为2张单人床或1张特大床，具体安排以酒店确认为准。Trip订单面积26㎡；Booking同名一室公寓页面标24㎡，照片仅作Studio房型参考，实际布局随楼栋不同。",
-          "2月14日19:30–21:30到ÆGIR 101 Bar；从酒吧沿Laugavegur步行约300米、4分钟到酒店接待处，实际房间位置以分配楼栋为准。"
+          "15:00 后入住，11:00 前退房。",
+          "晚间步行往返 ÆGIR 101 Bar。次日 07:15 退房去黄金圈，行李随车。"
         ],
         "householdFacilities": {
           "kitchen": {
@@ -1543,19 +1432,17 @@
           },
           "washer": {
             "status": "共用",
-            "detail": "酒店提供共用洗衣设施；所订Studio未列房内洗衣机"
+            "detail": "酒店共用洗衣设施"
           },
           "dryer": {
             "status": "未确认",
-            "detail": "所订Studio及公开房源未明确烘干机配置"
+            "detail": ""
           },
           "charging": {
             "status": "未确认",
-            "detail": "未确认酒店专属充电设施；周边公共停车及充电另查"
+            "detail": ""
           },
-          "notes": [
-            "共用洗衣设施不等同于房内独立洗烘机。"
-          ],
+          "notes": [],
           "sources": [
             {
               "label": "Booking房型与设施",
@@ -1571,35 +1458,226 @@
         "hotelFacilities": [
           {
             "name": "24小时前台",
-            "detail": "在Vatnsstígur 2接待；房间分布在附近多栋建筑"
+            "detail": "Vatnsstígur 2"
           },
           {
             "name": "洗衣设施",
-            "detail": "共用设施，具体位置及使用安排入住时询问前台"
+            "detail": "共用，位置及使用方式咨询前台"
           },
           {
             "name": "早餐",
-            "detail": "可另购早餐篮，本订单不含早餐"
+            "detail": "不含早餐，可另购早餐篮"
           },
           {
             "name": "停车",
-            "detail": "无酒店专属停车场；附近公共收费停车，前台门口为步行街"
+            "detail": "无专属车位，附近公共停车收费"
           },
           {
             "name": "桑拿／泡池／充电",
-            "detail": "未确认，当前订单不按包含此类设施展示"
+            "detail": "待确认"
           }
         ],
-        "bookingCheckedAt": "2026-11-17",
+        "bookingCheckedAt": "2026-12-24",
         "bookedGuests": 2,
         "bookingPlatform": "Trip",
         "tabLabel": "Reykjavik Residence Hotel · 一室房",
         "hotelKey": "reykjavik-residence",
         "hotelName": "Reykjavik Residence Hotel",
-        "tabRoomType": "一室房",
+        "tabRoomType": "一室房 · 不可退",
         "bedrooms": 0,
-        "isStudio": true
+        "isStudio": true,
+        "roomCount": 1,
+        "priceDigits": 2,
+        "roomType": "一室房",
+        "priceNote": "Trip 已付 ¥1,580.28，含税费 ¥216.71。",
+        "userNote": "两人住这间。若只住 1 间，留意备选房的免费取消期限。",
+        "nearby": {
+          "text": "顺路去 Sandholt 面包房挑酸种面包和糕点。",
+          "query": "Sandholt Bakery Reykjavik Iceland"
+        },
+        "bookingSource": "Trip 已确认订单详情",
+        "access": {
+          "state": "possible",
+          "tag": "可能需搬箱",
+          "floor": "1–4 楼，待分配",
+          "lift": "部分楼栋有电梯",
+          "note": "入住前确认楼栋入口台阶和电梯。",
+          "source": "https://www.floracollection.is/hotels/reykjavik-residence"
+        }
       },
+      {
+        "name": "Reykjavik Residence Hotel · 一室房（第 2 间）",
+        "features": "26㎡ · 城景 · 私人小厨房 · 不含餐",
+        "description": "客房分布在多栋建筑，照片为同房型参考。",
+        "url": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html?checkin=2027-02-14&checkout=2027-02-15&group_adults=2&no_rooms=1&selected_currency=CNY",
+        "total": 1686.48,
+        "originalTotal": 1686.48,
+        "currency": "CNY",
+        "estimated": false,
+        "status": "已预订 · Trip · 备选",
+        "roomLayout": "26㎡ · 2 张单人床或 1 张特大床",
+        "cancellation": "2027.2.12 23:59 前免费取消（酒店当地时间）",
+        "photos": [
+          {
+            "src": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634814.jpg?k=fde63df6267703dc8b52406002c8177b77483916e5dc31ddd93361dcd5ff0923&o=",
+            "thumb": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634814.jpg?k=fde63df6267703dc8b52406002c8177b77483916e5dc31ddd93361dcd5ff0923&o=",
+            "label": "一室房（Studio） · 卧室",
+            "caption": "Booking一室公寓房型 · 卧室",
+            "category": "卧室",
+            "bookingPhotoId": "647634814",
+            "roomName": "一室公寓（Studio）",
+            "source": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html#RD27118801"
+          },
+          {
+            "src": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/224698515.jpg?k=4624fb2b8ad6e7f34ace6d4ad1e7a1017008b1fc7cd4f943b7c1abc7b9fc1181&o=",
+            "thumb": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/224698515.jpg?k=4624fb2b8ad6e7f34ace6d4ad1e7a1017008b1fc7cd4f943b7c1abc7b9fc1181&o=",
+            "label": "一室房（Studio） · 客房",
+            "caption": "Booking一室公寓房型 · 客房",
+            "category": "客房",
+            "bookingPhotoId": "224698515",
+            "roomName": "一室公寓（Studio）",
+            "source": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html#RD27118801"
+          },
+          {
+            "src": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/224698536.jpg?k=8cb1a08cb65f1bbbf4dcd5adf5af382f3b18420ee016a4a08b6e0d53c953a276&o=",
+            "thumb": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/224698536.jpg?k=8cb1a08cb65f1bbbf4dcd5adf5af382f3b18420ee016a4a08b6e0d53c953a276&o=",
+            "label": "一室房（Studio） · 厨房",
+            "caption": "Booking一室公寓房型 · 厨房",
+            "category": "厨房",
+            "bookingPhotoId": "224698536",
+            "roomName": "一室公寓（Studio）",
+            "source": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html#RD27118801"
+          },
+          {
+            "src": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634804.jpg?k=2786fba6672691702dbc0b4d841183b3f4738231082c03c2d0a494d1f4dd41b2&o=",
+            "thumb": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634804.jpg?k=2786fba6672691702dbc0b4d841183b3f4738231082c03c2d0a494d1f4dd41b2&o=",
+            "label": "一室房（Studio） · 卧室",
+            "caption": "Booking一室公寓房型 · 卧室",
+            "category": "卧室",
+            "bookingPhotoId": "647634804",
+            "roomName": "一室公寓（Studio）",
+            "source": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html#RD27118801"
+          },
+          {
+            "src": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634806.jpg?k=854918fbfc2cef8ed6954c75f003db455fc392d0c0a35b73373f1241ff10e822&o=",
+            "thumb": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/647634806.jpg?k=854918fbfc2cef8ed6954c75f003db455fc392d0c0a35b73373f1241ff10e822&o=",
+            "label": "一室房（Studio） · 厨房",
+            "caption": "Booking一室公寓房型 · 厨房",
+            "category": "厨房",
+            "bookingPhotoId": "647634806",
+            "roomName": "一室公寓（Studio）",
+            "source": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html#RD27118801"
+          },
+          {
+            "src": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/224698532.jpg?k=48d9938c87187c3668503852a37909e4ef39ac124cf6b0f664d4ef286d2fcfc0&o=",
+            "thumb": "https://ac-a.static.booking.cn/xdata/images/hotel/max1024x768/224698532.jpg?k=48d9938c87187c3668503852a37909e4ef39ac124cf6b0f664d4ef286d2fcfc0&o=",
+            "label": "一室房（Studio） · 厨房",
+            "caption": "Booking一室公寓房型 · 厨房",
+            "category": "厨房",
+            "bookingPhotoId": "224698532",
+            "roomName": "一室公寓（Studio）",
+            "source": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html#RD27118801"
+          }
+        ],
+        "budgetSummary": "已付款 · 第 3 人加入时，两间房费由 3 人均摊。",
+        "checkInTime": "15:00后",
+        "checkOutTime": "11:00前",
+        "address": "Vatnsstígur 2, 101 Reykjavík, Iceland",
+        "addressNote": "酒店接待处；客房分布于附近多栋建筑，实际入住门牌以分配为准。前台位于步行街，公共停车另计。",
+        "addressSource": "https://www.floracollection.is/hotels/reykjavik-residence",
+        "addressCheckedAt": "2026-11-15",
+        "maxGuests": 2,
+        "capacitySource": "Trip预订房型：2位成人、一室房",
+        "capacityCheckedAt": "2026-12-24",
+        "galleryCheckedAt": "2026-11-15",
+        "gallerySource": "Booking一室公寓（Studio）相册；已剔除近似局部照片。实际楼栋、布局以酒店分配为准。",
+        "notes": [
+          "15:00 后入住，11:00 前退房。",
+          "晚间步行往返 ÆGIR 101 Bar。次日 07:15 退房去黄金圈，行李随车。"
+        ],
+        "householdFacilities": {
+          "kitchen": {
+            "status": "有",
+            "detail": "房内私人小厨房，含炉灶、冰箱、微波炉、烤面包机及咖啡机"
+          },
+          "washer": {
+            "status": "共用",
+            "detail": "酒店共用洗衣设施"
+          },
+          "dryer": {
+            "status": "未确认",
+            "detail": ""
+          },
+          "charging": {
+            "status": "未确认",
+            "detail": ""
+          },
+          "notes": [],
+          "sources": [
+            {
+              "label": "Booking房型与设施",
+              "url": "https://www.booking.com/hotel/is/reykjavik-residence.zh-cn.html"
+            },
+            {
+              "label": "酒店官网",
+              "url": "https://www.floracollection.is/hotels/reykjavik-residence"
+            }
+          ],
+          "checked": "2026-11-15"
+        },
+        "hotelFacilities": [
+          {
+            "name": "24小时前台",
+            "detail": "Vatnsstígur 2"
+          },
+          {
+            "name": "洗衣设施",
+            "detail": "共用，位置及使用方式咨询前台"
+          },
+          {
+            "name": "早餐",
+            "detail": "不含早餐，可另购早餐篮"
+          },
+          {
+            "name": "停车",
+            "detail": "无专属车位，附近公共停车收费"
+          },
+          {
+            "name": "桑拿／泡池／充电",
+            "detail": "待确认"
+          }
+        ],
+        "bookingCheckedAt": "2026-12-24",
+        "bookedGuests": 2,
+        "bookingPlatform": "Trip",
+        "tabLabel": "Reykjavik Residence Hotel · 一室房",
+        "hotelKey": "reykjavik-residence",
+        "hotelName": "Reykjavik Residence Hotel",
+        "tabRoomType": "一室房 · 限时可退",
+        "bedrooms": 0,
+        "isStudio": true,
+        "roomCount": 1,
+        "priceDigits": 2,
+        "roomType": "一室房",
+        "priceNote": "Trip 已付 ¥1,686.48，含税费 ¥206.12。",
+        "userNote": "仅计入三人方案，两间房不保证相邻。",
+        "nearby": {
+          "text": "顺路去 Sandholt 面包房挑酸种面包和糕点。",
+          "query": "Sandholt Bakery Reykjavik Iceland"
+        },
+        "bookingSource": "Trip 已确认订单详情",
+        "access": {
+          "state": "possible",
+          "tag": "可能需搬箱",
+          "floor": "1–4 楼，待分配",
+          "lift": "部分楼栋有电梯",
+          "note": "入住前确认楼栋入口台阶和电梯。",
+          "source": "https://www.floracollection.is/hotels/reykjavik-residence"
+        },
+        "optionId": "reykjavik-extra"
+      }
+    ],
+    "previousOptions": [
       {
         "name": "Hlemmur Suites · 豪华两卧室公寓",
         "optionId": "reykjavik-hlemmur",
